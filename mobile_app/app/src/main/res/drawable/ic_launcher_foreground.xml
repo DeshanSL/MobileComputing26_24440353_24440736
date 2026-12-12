@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Receipt icon: white bill shape with green transaction lines inside -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Receipt body: rounded top corners, jagged perforated bottom -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,16 L74,16 Q79,16 79,21 L79,85
+            L75,81 L71,85 L67,81 L63,85 L59,81 L55,85
+            L51,81 L47,85 L43,81 L39,85 L35,81 L29,85
+            L29,21 Q29,16 34,16 Z"/>
+
+    <!-- Header line (full width) -->
+    <path android:fillColor="#059669"
+        android:pathData="M37,29 L71,29 L71,34 L37,34 Z"/>
+
+    <!-- Item row 1: label + amount -->
+    <path android:fillColor="#059669"
+        android:pathData="M37,41 L58,41 L58,46 L37,46 Z"/>
+    <path android:fillColor="#059669"
+        android:pathData="M63,41 L71,41 L71,46 L63,46 Z"/>
+
+    <!-- Item row 2: label + amount -->
+    <path android:fillColor="#059669"
+        android:pathData="M37,52 L54,52 L54,57 L37,57 Z"/>
+    <path android:fillColor="#059669"
+        android:pathData="M61,52 L71,52 L71,57 L61,57 Z"/>
+
+    <!-- Divider line -->
+    <path android:fillColor="#059669"
+        android:pathData="M37,62 L71,62 L71,63.5 L37,63.5 Z"/>
+
+    <!-- Total row (bold): label + amount -->
+    <path android:fillColor="#059669"
+        android:pathData="M37,67 L55,67 L55,72 L37,72 Z"/>
+    <path android:fillColor="#059669"
+        android:pathData="M60,67 L71,67 L71,72 L60,72 Z"/>
+</vector>

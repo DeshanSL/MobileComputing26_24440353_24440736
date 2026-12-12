@@ -1,0 +1,2 @@
+-keep class com.budgetlk.app.data.remote.** { *; }
+-keepclassmembers class com.budgetlk.app.data.remote.** { *; }

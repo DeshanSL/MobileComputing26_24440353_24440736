@@ -1,0 +1,23 @@
+# Secrets / local config (never commit)
+.env
+**/.env
+**/google-services.json
+**/firebase-service-account.json
+*.json.key
+local.properties
+
+# Build output and caches
+build/
+.gradle/
+node_modules/
+dist/
+.idea/
+*.iml
+__pycache__/
+.venv/
+
+# Real (un-anonymised) SMS exports must never be committed
+experiments/data/raw_private/
+
+# Experiment logs (regenerated every run)
+experiments/results/_logs/

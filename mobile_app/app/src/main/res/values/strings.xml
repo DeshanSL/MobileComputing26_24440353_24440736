@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SpendTracked</string>
+
+    <!--
+        Web Client ID from Google Cloud Console:
+        APIs & Services → Credentials → OAuth 2.0 Client IDs → Web client (auto created by Google Service)
+        This is the SERVER's Web Client ID, not the Android Client ID.
+    -->
+    <string name="web_client_id">391632978347-3hcr5bub1gch1iajoig7ffv2c72gkkon.apps.googleusercontent.com</string>
+</resources>
