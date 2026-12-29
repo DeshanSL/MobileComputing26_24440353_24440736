@@ -15,11 +15,11 @@ We treat the existing app as a baseline and evaluate it as a distributed mobile 
 |---|---|
 | Baseline | Without protection, 11% of real transactions (11 to 16 of 121) are silently lost on unusable LLM output; a hung LLM call blocks a request for 30 s. |
 | E1 resilience | Strict parsing turns silent loss into a retryable error and, with retries, stores 100% (from 89.0%). A 10 s timeout cuts p99 from 30 s to 10 s. Single-flight halves duplicate LLM calls (338 to 169). Server retries help in one provider model and cause a retry storm in another. A circuit breaker needed a fix found by measuring. |
-| E2 batching and battery | Built and dry-run; the unplugged battery sessions are **pending**. |
+| E2 batching and battery | Batching cut requests from about 41 to about 4 per 40-SMS repeat and modelled radio energy by about 91%; the measured charge counter fell 28.1 mAh (A0) to 16.1 mAh (120 s) and 8.0 mAh (300 s). Cost: transactions appear about 200 to 380 s late (p50) and up to 1,018 s, far above the configured window, because Android defers the flush job. |
 | E5 security | 4 of 22 probes secure before, 22 of 22 after, with no loss of valid transactions. SMS filter loss on real-looking alerts 9.4% to 0%. |
 | E6 pagination and summary | At 100,000 stored records, page cost 362 ms and 100,000 reads falls to 1.5 ms and 51 reads; summary 400 ms to 2.3 ms. |
 | E7 offline cache and delta sync | Server protocol done: refreshing a cache after 10 changes at 10,000 records costs 6 KB instead of 5.2 MB; 0 mismatches in 2,400 random operations. App side written, phone measurement **pending**. |
-| E3, E4, E8, E9 (UI), U1 | Not done yet (section 11). |
+| E3, E4, E8, E9 (UI) | Not done yet (section 11). U1/U1a (UI redesign with budgets) was cancelled. |
 
 ---
 
@@ -167,7 +167,7 @@ Caveats: the breaker needs 5 calls to each wait the full 10 s timeout before it 
 
 ---
 
-## 7. E2: batching and battery (Week 5 and 3), built, measurement pending
+## 7. E2: batching and battery (Week 5 and 3) (`results/e2/`)
 
 **Question.** Does sending SMS in batches cut radio bursts and energy compared with one request per SMS, and what does it cost in staleness (time until the transaction appears)?
 
@@ -187,7 +187,19 @@ Caveats: the breaker needs 5 calls to each wait the full 10 s timeout before it 
 
 **Design bugs found while building:** the size trigger replaced a running flush and drained in small rounds (fixed: it keeps the running one, one batch per flush, leftovers re-enqueued); Doze would throttle normal exact alarms (fixed by `setAlarmClock`).
 
-**Pending.** The three unplugged sessions (A0, A1 window 120 s, A1 window 300 s), 3 repeats of the 40-message trace each, about 47 to 52 minutes per session. See section 11 for the exact procedure.
+**Results (three unplugged sessions, one build, 40 SMS x 3 repeats each, 2026-12-30).**
+
+| Session | Requests per repeat | Bursts per repeat | Modelled energy per repeat (J) | Staleness p50 / p95 / max (s) | Charge counter drop |
+|---|---|---|---|---|---|
+| A0 | 42, 40, 42 | 21, 23, 20 | 294, 324, 318 | 1.3 / 2 to 22 / 6 to 62 | 28.1 mAh |
+| A1, 120 s | 4, 4, 5 | 2, 2, 4 | 21, 21, 41 | about 200 / 365 to 756 / 371 to 772 | 16.1 mAh |
+| A1, 300 s | 3, 4, 5 | 2, 2, 4 | 21, 21, 41 | 200 to 378 / 349 to 655 / 621 to 1,018 | 8.0 mAh |
+
+- No message was lost in any session (0 unanswered of 360). Injection lateness was the same in all three (p95 about 7 s), so the trace player does not bias the comparison.
+- **Batching works as the model predicts:** about 10 times fewer requests and about 91% less modelled radio energy (311.8 J to 27.7 J per repeat).
+- **The measured energy agrees in direction but not in size** (43% and 71% less, not 91%): the model counts only radio, while the phone's idle and wake-up floor is the same in every session. The charge counter has about 4 mAh steps and one reading per session, so the 120 s versus 300 s gap is within noise.
+- **The window is not a delay guarantee.** The flush is a WorkManager job; in the battery history the app's jobs ran about every 9 to 10 minutes while the device was in light or deep idle, which matches Doze and standby-quota deferral. The user saw a transaction a median of 200 s late for a 120 s window and up to 1,018 s late at worst. For a budgeting app this is acceptable; for anything urgent it would need an expedited job or a foreground flush. This is the freshness-versus-energy trade-off of Week 5, measured.
+- **Method control found on the way:** after about a day idle the app fell into the "rare" standby bucket and its jobs did not run at all; every session therefore started with the app opened once (active bucket).
 
 ---
 
@@ -292,7 +304,7 @@ Delta cost grows with the number of changes, not with history. One-time first sy
 
 Everything in this section is missing from the results above. Items marked **needs the phone** cannot be done without it. Commands are in `docs/mock-stack.md`.
 
-### 11.1 E2: unplugged battery sessions (needs the phone, about 3 x 50 min, scheduled for tonight)
+### 11.1 E2: unplugged battery sessions (DONE 2026-12-30; kept here as the procedure)
 Three sessions, all with the **same app build** (do not install a new build before they finish):
 1. **A0** (one POST per SMS): `e2_session.py start --label A0 --variant A0 --window 0 --repeats 3 --gap 150 --delay 90`
 2. **A1, 120 s window**: `--variant A1 --window 120 --gap 150`
@@ -319,9 +331,9 @@ RTT, throughput, loss and handover effects (Wi-Fi to cellular during an upload, 
 
 ### 11.5 E9: tests
 - Backend unit tests: **done**, 36 pass (coverage of tested modules: resilience 97%, security 81%, llm 69%, store 50%; the E7 delta store is covered by 11 tests and mutation-checked).
-- **Pending:** UI tests, Android unit tests (needs JUnit and an approval to add a dependency), and **dashboard frame timing** on the phone. Best done before and after the UI redesign (U1) so the redesign has a measured effect.
+- **Pending:** UI tests, Android unit tests (needs JUnit and an approval to add a dependency), and **dashboard frame timing** on the phone. Best done once on the final UI (the U1 redesign was cancelled) so the redesign has a measured effect.
 
-### 11.6 U1 / U1a: UI redesign with budgets (code and phone)
+### 11.6 U1 / U1a: UI redesign with budgets (CANCELLED 2026-12-29, not part of the project)
 Light redesign of the dashboard and transaction list with budget cards (per-category bars, "left to spend", day-grouped list, sync status line), plus a backend budget limit per category and summary endpoint. Own colours, wording and assets (layout ideas only). Needs a plan to be confirmed before many Android files change. Frame timing before and after is the measured part.
 
 ### 11.7 Gaps in what is already measured
@@ -347,7 +359,8 @@ Light redesign of the dashboard and transaction list with budget cards (per-cate
 2. **Fixes are not free and not universal.** Strict parsing costs about 10% more LLM calls; retries help under one provider rule and hurt under another; jitter helped little at our load; breakers trade success for provider protection. State the regime each result holds in.
 3. **Cost metric choice.** For storage the useful metric is documents read (billing), not milliseconds on a laptop; for sync it is bytes and requests; for energy it is radio bursts and tail time. Explain why each was chosen.
 4. **Honest limits.** Mock LLM and in-memory store (relative results only), assumed latency profile, synthetic dataset, n = 3, one phone, one network. Emulator-style results are not absolute device numbers.
-5. **What transfers to a real deployment** (Firestore reads, retry policy, idempotency, tombstones) versus what does not (absolute milliseconds).
+5. **A knob is not a guarantee (E2).** A 120 s batching window produced a median 200 s delay on the phone because the OS decides when background jobs run; the model predicted 91% energy savings, the counter showed 43% to 71%. Report both and explain the gap (radio-only model versus whole-device floor, 4 mAh counter steps, n = 1 per condition).
+6. **What transfers to a real deployment** (Firestore reads, retry policy, idempotency, tombstones) versus what does not (absolute milliseconds).
 
 ## 13. Where the evidence is
 

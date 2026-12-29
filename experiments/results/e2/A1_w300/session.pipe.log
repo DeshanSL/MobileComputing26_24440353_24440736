@@ -1,0 +1,687 @@
+ev=trace_armed id=- wall=1798576328941 mono=107560190 variant=A1 window_s=300 max_batch=20 n=40 repeats=3 gap_s=330 start_wall=1798576418941 duration_s=737
+ev=trace_rep_start id=- wall=1798576425340 mono=107656589 rep=1
+ev=trace_inject id=- wall=1798576425341 mono=107656590 rep=1 idx=0 late_ms=1399
+ev=received id=507c197abd24 wall=1798576425342 mono=107656590 source=trace body_chars=97
+ev=filter id=507c197abd24 wall=1798576425342 mono=107656591 forward=true
+ev=outboxed id=507c197abd24 wall=1798576425348 mono=107656597 pending=1
+ev=trace_inject id=- wall=1798576430361 mono=107661609 rep=1 idx=1 late_ms=5819
+ev=received id=18a3b01b2785 wall=1798576430362 mono=107661611 source=trace body_chars=107
+ev=filter id=18a3b01b2785 wall=1798576430362 mono=107661611 forward=true
+ev=outboxed id=18a3b01b2785 wall=1798576430367 mono=107661616 pending=2
+ev=trace_inject id=- wall=1798576452343 mono=107683592 rep=1 idx=2 late_ms=1103
+ev=received id=650a84c7c8c4 wall=1798576452344 mono=107683593 source=trace body_chars=88
+ev=filter id=650a84c7c8c4 wall=1798576452344 mono=107683593 forward=true
+ev=outboxed id=650a84c7c8c4 wall=1798576452348 mono=107683597 pending=3
+ev=trace_inject id=- wall=1798576489344 mono=107720592 rep=1 idx=3 late_ms=802
+ev=received id=b1132f905d3c wall=1798576489344 mono=107720593 source=trace body_chars=110
+ev=filter id=b1132f905d3c wall=1798576489345 mono=107720594 forward=true
+ev=outboxed id=b1132f905d3c wall=1798576489347 mono=107720596 pending=4
+ev=trace_inject id=- wall=1798576505338 mono=107736587 rep=1 idx=4 late_ms=1397
+ev=received id=c6d0f8cf718e wall=1798576505339 mono=107736588 source=trace body_chars=71
+ev=filter id=c6d0f8cf718e wall=1798576505339 mono=107736588 forward=true
+ev=outboxed id=c6d0f8cf718e wall=1798576505342 mono=107736591 pending=5
+ev=trace_inject id=- wall=1798576519337 mono=107750586 rep=1 idx=5 late_ms=1196
+ev=received id=5bc2b6d80470 wall=1798576519337 mono=107750586 source=trace body_chars=78
+ev=filter id=5bc2b6d80470 wall=1798576519337 mono=107750586 forward=true
+ev=outboxed id=5bc2b6d80470 wall=1798576519339 mono=107750588 pending=6
+ev=trace_inject id=- wall=1798576538857 mono=107770106 rep=1 idx=6 late_ms=16
+ev=received id=6a86f7273448 wall=1798576538858 mono=107770107 source=trace body_chars=140
+ev=filter id=6a86f7273448 wall=1798576538859 mono=107770108 forward=true
+ev=outboxed id=6a86f7273448 wall=1798576538861 mono=107770110 pending=7
+ev=trace_inject id=- wall=1798576552333 mono=107783582 rep=1 idx=7 late_ms=992
+ev=received id=cfdf347c782f wall=1798576552334 mono=107783582 source=trace body_chars=74
+ev=filter id=cfdf347c782f wall=1798576552334 mono=107783583 forward=true
+ev=outboxed id=cfdf347c782f wall=1798576552336 mono=107783585 pending=8
+ev=trace_inject id=- wall=1798576572749 mono=107803998 rep=1 idx=8 late_ms=8
+ev=received id=da214a86d900 wall=1798576572751 mono=107803999 source=trace body_chars=90
+ev=filter id=da214a86d900 wall=1798576572751 mono=107804000 forward=true
+ev=outboxed id=da214a86d900 wall=1798576572756 mono=107804005 pending=9
+ev=trace_inject id=- wall=1798576580250 mono=107811499 rep=1 idx=9 late_ms=9
+ev=received id=f60534871d43 wall=1798576580252 mono=107811500 source=trace body_chars=94
+ev=filter id=f60534871d43 wall=1798576580252 mono=107811501 forward=true
+ev=outboxed id=f60534871d43 wall=1798576580257 mono=107811506 pending=10
+ev=trace_inject id=- wall=1798576587957 mono=107819206 rep=1 idx=10 late_ms=15
+ev=received id=e34bf45ecb0b wall=1798576587958 mono=107819207 source=trace body_chars=68
+ev=filter id=e34bf45ecb0b wall=1798576587959 mono=107819208 forward=true
+ev=outboxed id=e34bf45ecb0b wall=1798576587966 mono=107819215 pending=11
+ev=trace_inject id=- wall=1798576610337 mono=107841585 rep=1 idx=11 late_ms=495
+ev=received id=2e14066e78e1 wall=1798576610337 mono=107841586 source=trace body_chars=138
+ev=filter id=2e14066e78e1 wall=1798576610338 mono=107841586 forward=true
+ev=outboxed id=2e14066e78e1 wall=1798576610341 mono=107841590 pending=12
+ev=trace_inject id=- wall=1798576621276 mono=107852524 rep=1 idx=12 late_ms=34
+ev=received id=27e2e0e47e78 wall=1798576621277 mono=107852526 source=trace body_chars=75
+ev=filter id=27e2e0e47e78 wall=1798576621278 mono=107852527 forward=true
+ev=outboxed id=27e2e0e47e78 wall=1798576621286 mono=107852535 pending=13
+ev=trace_inject id=- wall=1798576644853 mono=107876102 rep=1 idx=13 late_ms=12
+ev=received id=a500c5cb03fb wall=1798576644854 mono=107876103 source=trace body_chars=95
+ev=filter id=a500c5cb03fb wall=1798576644855 mono=107876104 forward=true
+ev=outboxed id=a500c5cb03fb wall=1798576644860 mono=107876109 pending=14
+ev=trace_inject id=- wall=1798576651329 mono=107882578 rep=1 idx=14 late_ms=5388
+ev=received id=a8f5b36f3adb wall=1798576651330 mono=107882579 source=trace body_chars=61
+ev=filter id=a8f5b36f3adb wall=1798576651330 mono=107882579 forward=true
+ev=outboxed id=a8f5b36f3adb wall=1798576651332 mono=107882581 pending=15
+ev=trace_inject id=- wall=1798576707319 mono=107938568 rep=1 idx=15 late_ms=978
+ev=received id=507c2ff4c354 wall=1798576707320 mono=107938569 source=trace body_chars=96
+ev=filter id=507c2ff4c354 wall=1798576707320 mono=107938569 forward=true
+ev=outboxed id=507c2ff4c354 wall=1798576707322 mono=107938571 pending=16
+ev=trace_inject id=- wall=1798576713346 mono=107944595 rep=1 idx=16 late_ms=2605
+ev=received id=9417b6051092 wall=1798576713347 mono=107944596 source=trace body_chars=86
+ev=filter id=9417b6051092 wall=1798576713348 mono=107944597 forward=true
+ev=outboxed id=9417b6051092 wall=1798576713350 mono=107944599 pending=17
+ev=trace_inject id=- wall=1798576730252 mono=107961501 rep=1 idx=17 late_ms=11
+ev=received id=33127b29c764 wall=1798576730253 mono=107961502 source=trace body_chars=98
+ev=filter id=33127b29c764 wall=1798576730254 mono=107961503 forward=true
+ev=outboxed id=33127b29c764 wall=1798576730257 mono=107961506 pending=18
+ev=trace_inject id=- wall=1798576770660 mono=108001909 rep=1 idx=18 late_ms=19
+ev=received id=200c6296abf1 wall=1798576770662 mono=108001911 source=trace body_chars=102
+ev=filter id=200c6296abf1 wall=1798576770664 mono=108001912 forward=true
+ev=outboxed id=200c6296abf1 wall=1798576770673 mono=108001921 pending=19
+ev=batch_attempt id=507c197abd24 wall=1798576773542 mono=108004791 run_attempt=1 round=1 size=19 reason=window oldest_age_ms=348200
+ev=batch_http id=507c197abd24 wall=1798576779784 mono=108011033 code=200 ms=6241 size=19 payload_chars=2465
+ev=http id=507c197abd24 wall=1798576779785 mono=108011034 code=201 ms=6241 batched=true
+ev=http id=18a3b01b2785 wall=1798576779785 mono=108011034 code=201 ms=6241 batched=true
+ev=http id=650a84c7c8c4 wall=1798576779786 mono=108011035 code=201 ms=6241 batched=true
+ev=http id=b1132f905d3c wall=1798576779786 mono=108011035 code=201 ms=6241 batched=true
+ev=http id=c6d0f8cf718e wall=1798576779786 mono=108011035 code=201 ms=6241 batched=true
+ev=http id=5bc2b6d80470 wall=1798576779787 mono=108011035 code=201 ms=6241 batched=true
+ev=http id=6a86f7273448 wall=1798576779787 mono=108011036 code=201 ms=6241 batched=true
+ev=http id=cfdf347c782f wall=1798576779787 mono=108011036 code=201 ms=6241 batched=true
+ev=http id=da214a86d900 wall=1798576779787 mono=108011036 code=201 ms=6241 batched=true
+ev=http id=f60534871d43 wall=1798576779788 mono=108011036 code=201 ms=6241 batched=true
+ev=http id=e34bf45ecb0b wall=1798576779788 mono=108011037 code=201 ms=6241 batched=true
+ev=http id=2e14066e78e1 wall=1798576779788 mono=108011037 code=201 ms=6241 batched=true
+ev=http id=27e2e0e47e78 wall=1798576779788 mono=108011037 code=201 ms=6241 batched=true
+ev=http id=a500c5cb03fb wall=1798576779789 mono=108011038 code=201 ms=6241 batched=true
+ev=http id=a8f5b36f3adb wall=1798576779789 mono=108011038 code=201 ms=6241 batched=true
+ev=http id=507c2ff4c354 wall=1798576779789 mono=108011038 code=201 ms=6241 batched=true
+ev=http id=9417b6051092 wall=1798576779789 mono=108011038 code=201 ms=6241 batched=true
+ev=http id=33127b29c764 wall=1798576779790 mono=108011039 code=201 ms=6241 batched=true
+ev=http id=200c6296abf1 wall=1798576779790 mono=108011039 code=201 ms=6241 batched=true
+ev=trace_inject id=- wall=1798576789253 mono=108020501 rep=1 idx=19 late_ms=11
+ev=received id=c32207c0ecd0 wall=1798576789255 mono=108020503 source=trace body_chars=81
+ev=filter id=c32207c0ecd0 wall=1798576789255 mono=108020504 forward=true
+ev=outboxed id=c32207c0ecd0 wall=1798576789259 mono=108020508 pending=1
+ev=trace_inject id=- wall=1798576794273 mono=108025522 rep=1 idx=20 late_ms=1631
+ev=received id=5e5ca14af279 wall=1798576794275 mono=108025523 source=trace body_chars=96
+ev=filter id=5e5ca14af279 wall=1798576794275 mono=108025524 forward=true
+ev=outboxed id=5e5ca14af279 wall=1798576794283 mono=108025532 pending=2
+ev=trace_inject id=- wall=1798576799293 mono=108030542 rep=1 idx=21 late_ms=4552
+ev=received id=5245411a690a wall=1798576799294 mono=108030543 source=trace body_chars=87
+ev=filter id=5245411a690a wall=1798576799295 mono=108030543 forward=true
+ev=outboxed id=5245411a690a wall=1798576799302 mono=108030550 pending=3
+ev=trace_inject id=- wall=1798576804316 mono=108035564 rep=1 idx=22 late_ms=6874
+ev=received id=0944c13cf5cf wall=1798576804317 mono=108035566 source=trace body_chars=95
+ev=filter id=0944c13cf5cf wall=1798576804319 mono=108035568 forward=true
+ev=outboxed id=0944c13cf5cf wall=1798576804325 mono=108035574 pending=4
+ev=trace_inject id=- wall=1798576814332 mono=108045581 rep=1 idx=23 late_ms=991
+ev=received id=a463a1c622e5 wall=1798576814333 mono=108045581 source=trace body_chars=97
+ev=filter id=a463a1c622e5 wall=1798576814333 mono=108045582 forward=true
+ev=outboxed id=a463a1c622e5 wall=1798576814335 mono=108045584 pending=5
+ev=trace_inject id=- wall=1798576844329 mono=108075578 rep=1 idx=24 late_ms=788
+ev=received id=864b57f7870b wall=1798576844329 mono=108075578 source=trace body_chars=100
+ev=filter id=864b57f7870b wall=1798576844330 mono=108075578 forward=true
+ev=outboxed id=864b57f7870b wall=1798576844331 mono=108075580 pending=6
+ev=trace_inject id=- wall=1798576850326 mono=108081574 rep=1 idx=25 late_ms=5784
+ev=received id=ee20d0b147c6 wall=1798576850326 mono=108081575 source=trace body_chars=85
+ev=filter id=ee20d0b147c6 wall=1798576850326 mono=108081575 forward=true
+ev=outboxed id=ee20d0b147c6 wall=1798576850328 mono=108081577 pending=7
+ev=trace_inject id=- wall=1798576856322 mono=108087571 rep=1 idx=26 late_ms=6881
+ev=received id=eca0e34a8546 wall=1798576856323 mono=108087572 source=trace body_chars=90
+ev=filter id=eca0e34a8546 wall=1798576856323 mono=108087572 forward=true
+ev=outboxed id=eca0e34a8546 wall=1798576856325 mono=108087574 pending=8
+ev=trace_inject id=- wall=1798576869324 mono=108100572 rep=1 idx=27 late_ms=1682
+ev=received id=2c1b3fd21445 wall=1798576869324 mono=108100573 source=trace body_chars=99
+ev=filter id=2c1b3fd21445 wall=1798576869324 mono=108100573 forward=true
+ev=outboxed id=2c1b3fd21445 wall=1798576869326 mono=108100575 pending=9
+ev=trace_inject id=- wall=1798576963331 mono=108194580 rep=1 idx=28 late_ms=990
+ev=received id=651c1cc15245 wall=1798576963331 mono=108194580 source=trace body_chars=89
+ev=filter id=651c1cc15245 wall=1798576963332 mono=108194580 forward=true
+ev=outboxed id=651c1cc15245 wall=1798576963333 mono=108194582 pending=10
+ev=trace_inject id=- wall=1798577012326 mono=108243575 rep=1 idx=29 late_ms=1185
+ev=received id=101ecdd07ec9 wall=1798577012326 mono=108243575 source=trace body_chars=98
+ev=filter id=101ecdd07ec9 wall=1798577012327 mono=108243576 forward=true
+ev=outboxed id=101ecdd07ec9 wall=1798577012329 mono=108243577 pending=11
+ev=trace_inject id=- wall=1798577051326 mono=108282575 rep=1 idx=30 late_ms=1585
+ev=received id=e5f4d235bc3a wall=1798577051327 mono=108282575 source=trace body_chars=98
+ev=filter id=e5f4d235bc3a wall=1798577051327 mono=108282576 forward=true
+ev=outboxed id=e5f4d235bc3a wall=1798577051329 mono=108282578 pending=12
+ev=trace_inject id=- wall=1798577059323 mono=108290572 rep=1 idx=31 late_ms=1682
+ev=received id=63e241c944b9 wall=1798577059324 mono=108290573 source=trace body_chars=99
+ev=filter id=63e241c944b9 wall=1798577059324 mono=108290573 forward=true
+ev=outboxed id=63e241c944b9 wall=1798577059326 mono=108290575 pending=13
+ev=trace_inject id=- wall=1798577069327 mono=108300576 rep=1 idx=32 late_ms=1286
+ev=received id=17881bcbc58b wall=1798577069328 mono=108300576 source=trace body_chars=74
+ev=filter id=17881bcbc58b wall=1798577069328 mono=108300577 forward=true
+ev=outboxed id=17881bcbc58b wall=1798577069330 mono=108300579 pending=14
+ev=trace_inject id=- wall=1798577075332 mono=108306581 rep=1 idx=33 late_ms=6291
+ev=received id=b25a2f1b84e8 wall=1798577075333 mono=108306582 source=trace body_chars=94
+ev=filter id=b25a2f1b84e8 wall=1798577075333 mono=108306582 forward=true
+ev=outboxed id=b25a2f1b84e8 wall=1798577075335 mono=108306584 pending=15
+ev=trace_inject id=- wall=1798577081324 mono=108312573 rep=1 idx=34 late_ms=1383
+ev=received id=6ee79930dc43 wall=1798577081325 mono=108312574 source=trace body_chars=84
+ev=filter id=6ee79930dc43 wall=1798577081325 mono=108312574 forward=true
+ev=outboxed id=6ee79930dc43 wall=1798577081327 mono=108312576 pending=16
+ev=trace_inject id=- wall=1798577093328 mono=108324577 rep=1 idx=35 late_ms=1187
+ev=received id=eeb31433a743 wall=1798577093328 mono=108324577 source=trace body_chars=71
+ev=filter id=eeb31433a743 wall=1798577093329 mono=108324577 forward=true
+ev=outboxed id=eeb31433a743 wall=1798577093330 mono=108324579 pending=17
+ev=trace_inject id=- wall=1798577098338 mono=108329587 rep=1 idx=36 late_ms=4597
+ev=received id=1454ce79e2d9 wall=1798577098339 mono=108329588 source=trace body_chars=89
+ev=filter id=1454ce79e2d9 wall=1798577098340 mono=108329589 forward=true
+ev=outboxed id=1454ce79e2d9 wall=1798577098346 mono=108329595 pending=18
+ev=trace_inject id=- wall=1798577104321 mono=108335570 rep=1 idx=37 late_ms=1980
+ev=received id=bc7012b63d3c wall=1798577104321 mono=108335570 source=trace body_chars=64
+ev=filter id=bc7012b63d3c wall=1798577104322 mono=108335571 forward=true
+ev=outboxed id=bc7012b63d3c wall=1798577104324 mono=108335572 pending=19
+ev=trace_inject id=- wall=1798577126326 mono=108357574 rep=1 idx=38 late_ms=1485
+ev=received id=c4ad72c5ee48 wall=1798577126326 mono=108357575 source=trace body_chars=81
+ev=filter id=c4ad72c5ee48 wall=1798577126326 mono=108357575 forward=true
+ev=outboxed id=c4ad72c5ee48 wall=1798577126328 mono=108357577 pending=20
+ev=batch_attempt id=c32207c0ecd0 wall=1798577126343 mono=108357592 run_attempt=1 round=1 size=20 reason=window oldest_age_ms=337087
+ev=batch_attempt id=c32207c0ecd0 wall=1798577126345 mono=108357593 run_attempt=1 round=1 size=20 reason=size oldest_age_ms=337089
+ev=batch_http id=c32207c0ecd0 wall=1798577131817 mono=108363066 code=200 ms=5474 size=20 payload_chars=2498
+ev=http id=c32207c0ecd0 wall=1798577131817 mono=108363066 code=201 ms=5474 batched=true
+ev=http id=5e5ca14af279 wall=1798577131818 mono=108363066 code=201 ms=5474 batched=true
+ev=http id=5245411a690a wall=1798577131818 mono=108363067 code=201 ms=5474 batched=true
+ev=http id=0944c13cf5cf wall=1798577131818 mono=108363067 code=201 ms=5474 batched=true
+ev=http id=a463a1c622e5 wall=1798577131818 mono=108363067 code=201 ms=5474 batched=true
+ev=http id=864b57f7870b wall=1798577131818 mono=108363067 code=201 ms=5474 batched=true
+ev=http id=ee20d0b147c6 wall=1798577131818 mono=108363067 code=201 ms=5474 batched=true
+ev=http id=eca0e34a8546 wall=1798577131818 mono=108363067 code=201 ms=5474 batched=true
+ev=http id=2c1b3fd21445 wall=1798577131818 mono=108363067 code=201 ms=5474 batched=true
+ev=http id=651c1cc15245 wall=1798577131818 mono=108363067 code=201 ms=5474 batched=true
+ev=batch_http id=c32207c0ecd0 wall=1798577131818 mono=108363067 code=200 ms=5473 size=20 payload_chars=2498
+ev=http id=101ecdd07ec9 wall=1798577131818 mono=108363067 code=201 ms=5474 batched=true
+ev=http id=c32207c0ecd0 wall=1798577131818 mono=108363067 code=201 ms=5473 batched=true
+ev=http id=e5f4d235bc3a wall=1798577131818 mono=108363067 code=201 ms=5474 batched=true
+ev=http id=5e5ca14af279 wall=1798577131818 mono=108363067 code=201 ms=5473 batched=true
+ev=http id=63e241c944b9 wall=1798577131818 mono=108363067 code=201 ms=5474 batched=true
+ev=http id=5245411a690a wall=1798577131819 mono=108363067 code=201 ms=5473 batched=true
+ev=http id=17881bcbc58b wall=1798577131819 mono=108363067 code=201 ms=5474 batched=true
+ev=http id=0944c13cf5cf wall=1798577131819 mono=108363067 code=201 ms=5473 batched=true
+ev=http id=b25a2f1b84e8 wall=1798577131819 mono=108363068 code=201 ms=5474 batched=true
+ev=http id=a463a1c622e5 wall=1798577131819 mono=108363068 code=201 ms=5473 batched=true
+ev=http id=6ee79930dc43 wall=1798577131819 mono=108363068 code=201 ms=5474 batched=true
+ev=http id=864b57f7870b wall=1798577131819 mono=108363068 code=201 ms=5473 batched=true
+ev=http id=eeb31433a743 wall=1798577131819 mono=108363068 code=201 ms=5474 batched=true
+ev=http id=ee20d0b147c6 wall=1798577131819 mono=108363068 code=201 ms=5473 batched=true
+ev=http id=1454ce79e2d9 wall=1798577131819 mono=108363068 code=201 ms=5474 batched=true
+ev=http id=eca0e34a8546 wall=1798577131819 mono=108363068 code=201 ms=5473 batched=true
+ev=http id=bc7012b63d3c wall=1798577131819 mono=108363068 code=201 ms=5474 batched=true
+ev=http id=2c1b3fd21445 wall=1798577131819 mono=108363068 code=201 ms=5473 batched=true
+ev=http id=c4ad72c5ee48 wall=1798577131819 mono=108363068 code=201 ms=5474 batched=true
+ev=http id=651c1cc15245 wall=1798577131819 mono=108363068 code=201 ms=5473 batched=true
+ev=http id=101ecdd07ec9 wall=1798577131819 mono=108363068 code=201 ms=5473 batched=true
+ev=http id=e5f4d235bc3a wall=1798577131819 mono=108363068 code=201 ms=5473 batched=true
+ev=http id=63e241c944b9 wall=1798577131819 mono=108363068 code=201 ms=5473 batched=true
+ev=http id=17881bcbc58b wall=1798577131819 mono=108363068 code=201 ms=5473 batched=true
+ev=http id=b25a2f1b84e8 wall=1798577131820 mono=108363068 code=201 ms=5473 batched=true
+ev=http id=6ee79930dc43 wall=1798577131820 mono=108363069 code=201 ms=5473 batched=true
+ev=http id=eeb31433a743 wall=1798577131820 mono=108363069 code=201 ms=5473 batched=true
+ev=http id=1454ce79e2d9 wall=1798577131820 mono=108363069 code=201 ms=5473 batched=true
+ev=http id=bc7012b63d3c wall=1798577131820 mono=108363069 code=201 ms=5473 batched=true
+ev=http id=c4ad72c5ee48 wall=1798577131820 mono=108363069 code=201 ms=5473 batched=true
+ev=trace_inject id=- wall=1798577157328 mono=108388577 rep=1 idx=39 late_ms=887
+ev=received id=1314720beb1d wall=1798577157328 mono=108388577 source=trace body_chars=76
+ev=filter id=1314720beb1d wall=1798577157329 mono=108388577 forward=true
+ev=outboxed id=1314720beb1d wall=1798577157330 mono=108388579 pending=1
+ev=trace_rep_start id=- wall=1798577492333 mono=108723582 rep=2
+ev=trace_inject id=- wall=1798577492334 mono=108723582 rep=2 idx=0 late_ms=892
+ev=received id=af4ed3bd4226 wall=1798577492334 mono=108723583 source=trace body_chars=97
+ev=filter id=af4ed3bd4226 wall=1798577492335 mono=108723584 forward=true
+ev=outboxed id=af4ed3bd4226 wall=1798577492339 mono=108723587 pending=2
+ev=trace_inject id=- wall=1798577497353 mono=108728601 rep=2 idx=1 late_ms=5311
+ev=received id=4716ec28f798 wall=1798577497354 mono=108728603 source=trace body_chars=107
+ev=filter id=4716ec28f798 wall=1798577497355 mono=108728604 forward=true
+ev=outboxed id=4716ec28f798 wall=1798577497362 mono=108728611 pending=3
+ev=trace_inject id=- wall=1798577520326 mono=108751575 rep=2 idx=2 late_ms=1586
+ev=received id=ca3817924406 wall=1798577520327 mono=108751576 source=trace body_chars=88
+ev=filter id=ca3817924406 wall=1798577520327 mono=108751576 forward=true
+ev=outboxed id=ca3817924406 wall=1798577520331 mono=108751580 pending=4
+ev=trace_inject id=- wall=1798577557322 mono=108788571 rep=2 idx=3 late_ms=1281
+ev=received id=2a6dda082570 wall=1798577557323 mono=108788572 source=trace body_chars=110
+ev=filter id=2a6dda082570 wall=1798577557323 mono=108788572 forward=true
+ev=outboxed id=2a6dda082570 wall=1798577557325 mono=108788574 pending=5
+ev=trace_inject id=- wall=1798577572319 mono=108803568 rep=2 idx=4 late_ms=878
+ev=received id=8bbcf70b8382 wall=1798577572320 mono=108803568 source=trace body_chars=71
+ev=filter id=8bbcf70b8382 wall=1798577572320 mono=108803569 forward=true
+ev=outboxed id=8bbcf70b8382 wall=1798577572322 mono=108803570 pending=6
+ev=trace_inject id=- wall=1798577587324 mono=108818572 rep=2 idx=5 late_ms=1682
+ev=received id=167e5e76ba25 wall=1798577587324 mono=108818573 source=trace body_chars=78
+ev=filter id=167e5e76ba25 wall=1798577587324 mono=108818573 forward=true
+ev=outboxed id=167e5e76ba25 wall=1798577587326 mono=108818575 pending=7
+ev=trace_inject id=- wall=1798577607330 mono=108838579 rep=2 idx=6 late_ms=989
+ev=received id=c789dadac470 wall=1798577607331 mono=108838580 source=trace body_chars=140
+ev=filter id=c789dadac470 wall=1798577607331 mono=108838580 forward=true
+ev=outboxed id=c789dadac470 wall=1798577607335 mono=108838584 pending=8
+ev=trace_inject id=- wall=1798577620322 mono=108851571 rep=2 idx=7 late_ms=1481
+ev=received id=b5df2ec59f2d wall=1798577620323 mono=108851572 source=trace body_chars=74
+ev=filter id=b5df2ec59f2d wall=1798577620323 mono=108851572 forward=true
+ev=outboxed id=b5df2ec59f2d wall=1798577620326 mono=108851574 pending=9
+ev=trace_inject id=- wall=1798577641332 mono=108872581 rep=2 idx=8 late_ms=1091
+ev=received id=ec995ea30045 wall=1798577641333 mono=108872582 source=trace body_chars=90
+ev=filter id=ec995ea30045 wall=1798577641333 mono=108872582 forward=true
+ev=outboxed id=ec995ea30045 wall=1798577641335 mono=108872584 pending=10
+ev=trace_inject id=- wall=1798577649327 mono=108880576 rep=2 idx=9 late_ms=1586
+ev=received id=4d0d6eeba1ab wall=1798577649327 mono=108880576 source=trace body_chars=94
+ev=filter id=4d0d6eeba1ab wall=1798577649328 mono=108880577 forward=true
+ev=outboxed id=4d0d6eeba1ab wall=1798577649329 mono=108880578 pending=11
+ev=trace_inject id=- wall=1798577656325 mono=108887574 rep=2 idx=10 late_ms=884
+ev=received id=d603f24133a9 wall=1798577656325 mono=108887574 source=trace body_chars=68
+ev=filter id=d603f24133a9 wall=1798577656326 mono=108887575 forward=true
+ev=outboxed id=d603f24133a9 wall=1798577656327 mono=108887576 pending=12
+ev=trace_inject id=- wall=1798577678317 mono=108909566 rep=2 idx=11 late_ms=976
+ev=received id=413a34b73cd9 wall=1798577678317 mono=108909566 source=trace body_chars=138
+ev=filter id=413a34b73cd9 wall=1798577678318 mono=108909566 forward=true
+ev=outboxed id=413a34b73cd9 wall=1798577678319 mono=108909568 pending=13
+ev=trace_inject id=- wall=1798577689320 mono=108920569 rep=2 idx=12 late_ms=579
+ev=received id=5b40c24eef9e wall=1798577689320 mono=108920569 source=trace body_chars=75
+ev=filter id=5b40c24eef9e wall=1798577689321 mono=108920569 forward=true
+ev=outboxed id=5b40c24eef9e wall=1798577689322 mono=108920571 pending=14
+ev=trace_inject id=- wall=1798577713319 mono=108944568 rep=2 idx=13 late_ms=978
+ev=received id=2a04c97e9910 wall=1798577713319 mono=108944568 source=trace body_chars=95
+ev=filter id=2a04c97e9910 wall=1798577713320 mono=108944568 forward=true
+ev=outboxed id=2a04c97e9910 wall=1798577713321 mono=108944570 pending=15
+ev=trace_inject id=- wall=1798577719323 mono=108950572 rep=2 idx=14 late_ms=5882
+ev=received id=6fbcdd810a7d wall=1798577719324 mono=108950573 source=trace body_chars=61
+ev=filter id=6fbcdd810a7d wall=1798577719324 mono=108950573 forward=true
+ev=outboxed id=6fbcdd810a7d wall=1798577719325 mono=108950574 pending=16
+ev=trace_inject id=- wall=1798577775328 mono=109006577 rep=2 idx=15 late_ms=1487
+ev=received id=d800d953f2f3 wall=1798577775329 mono=109006578 source=trace body_chars=96
+ev=filter id=d800d953f2f3 wall=1798577775329 mono=109006578 forward=true
+ev=outboxed id=d800d953f2f3 wall=1798577775331 mono=109006580 pending=17
+ev=trace_inject id=- wall=1798577781323 mono=109012571 rep=2 idx=16 late_ms=3081
+ev=received id=0a0576c2fd5b wall=1798577781323 mono=109012572 source=trace body_chars=86
+ev=filter id=0a0576c2fd5b wall=1798577781324 mono=109012572 forward=true
+ev=outboxed id=0a0576c2fd5b wall=1798577781325 mono=109012574 pending=18
+ev=trace_inject id=- wall=1798577797757 mono=109029006 rep=2 idx=17 late_ms=16
+ev=received id=3e1e7d642f46 wall=1798577797759 mono=109029008 source=trace body_chars=98
+ev=filter id=3e1e7d642f46 wall=1798577797760 mono=109029009 forward=true
+ev=outboxed id=3e1e7d642f46 wall=1798577797765 mono=109029014 pending=19
+ev=trace_inject id=- wall=1798577839327 mono=109070576 rep=2 idx=18 late_ms=1186
+ev=received id=7f747debd48f wall=1798577839328 mono=109070577 source=trace body_chars=102
+ev=filter id=7f747debd48f wall=1798577839329 mono=109070578 forward=true
+ev=outboxed id=7f747debd48f wall=1798577839332 mono=109070581 pending=20
+ev=batch_attempt id=1314720beb1d wall=1798577839356 mono=109070605 run_attempt=1 round=1 size=20 reason=window oldest_age_ms=682027
+ev=batch_attempt id=1314720beb1d wall=1798577839356 mono=109070605 run_attempt=1 round=1 size=20 reason=size oldest_age_ms=682027
+ev=batch_http id=1314720beb1d wall=1798577856745 mono=109087994 code=-1 ms=17389 size=20 error=SocketException
+ev=batch_http id=1314720beb1d wall=1798577856746 mono=109087995 code=-1 ms=17390 size=20 error=SocketException
+ev=trace_inject id=- wall=1798577856750 mono=109087999 rep=2 idx=19 late_ms=9
+ev=received id=f4c3b3436bf5 wall=1798577856752 mono=109088001 source=trace body_chars=81
+ev=filter id=f4c3b3436bf5 wall=1798577856753 mono=109088001 forward=true
+ev=outboxed id=f4c3b3436bf5 wall=1798577856757 mono=109088006 pending=21
+ev=trace_inject id=- wall=1798577862328 mono=109093577 rep=2 idx=20 late_ms=2187
+ev=received id=b96ed2f44339 wall=1798577862328 mono=109093577 source=trace body_chars=96
+ev=filter id=b96ed2f44339 wall=1798577862329 mono=109093578 forward=true
+ev=outboxed id=b96ed2f44339 wall=1798577862331 mono=109093580 pending=22
+ev=trace_inject id=- wall=1798577868329 mono=109099578 rep=2 idx=21 late_ms=6088
+ev=received id=f3ff410dad83 wall=1798577868329 mono=109099578 source=trace body_chars=87
+ev=filter id=f3ff410dad83 wall=1798577868330 mono=109099579 forward=true
+ev=outboxed id=f3ff410dad83 wall=1798577868332 mono=109099581 pending=23
+ev=trace_inject id=- wall=1798577873345 mono=109104594 rep=2 idx=22 late_ms=8404
+ev=received id=3061ed7f4861 wall=1798577873346 mono=109104595 source=trace body_chars=95
+ev=filter id=3061ed7f4861 wall=1798577873347 mono=109104596 forward=true
+ev=outboxed id=3061ed7f4861 wall=1798577873351 mono=109104600 pending=24
+ev=trace_inject id=- wall=1798577881858 mono=109113107 rep=2 idx=23 late_ms=1017
+ev=received id=3eede73e5a9a wall=1798577881859 mono=109113108 source=trace body_chars=97
+ev=filter id=3eede73e5a9a wall=1798577881859 mono=109113108 forward=true
+ev=outboxed id=3eede73e5a9a wall=1798577881861 mono=109113110 pending=25
+ev=trace_inject id=- wall=1798577912329 mono=109143578 rep=2 idx=24 late_ms=1288
+ev=received id=55684f95fa96 wall=1798577912330 mono=109143579 source=trace body_chars=100
+ev=filter id=55684f95fa96 wall=1798577912330 mono=109143579 forward=true
+ev=outboxed id=55684f95fa96 wall=1798577912332 mono=109143581 pending=26
+ev=trace_inject id=- wall=1798577918334 mono=109149583 rep=2 idx=25 late_ms=6293
+ev=received id=6803a869001b wall=1798577918335 mono=109149584 source=trace body_chars=85
+ev=filter id=6803a869001b wall=1798577918335 mono=109149584 forward=true
+ev=outboxed id=6803a869001b wall=1798577918337 mono=109149586 pending=27
+ev=trace_inject id=- wall=1798577924320 mono=109155569 rep=2 idx=26 late_ms=7379
+ev=received id=e82bc2980d69 wall=1798577924321 mono=109155570 source=trace body_chars=90
+ev=filter id=e82bc2980d69 wall=1798577924321 mono=109155570 forward=true
+ev=outboxed id=e82bc2980d69 wall=1798577924323 mono=109155572 pending=28
+ev=trace_inject id=- wall=1798577935153 mono=109166402 rep=2 idx=27 late_ms=12
+ev=received id=dea526852f1b wall=1798577935154 mono=109166403 source=trace body_chars=99
+ev=filter id=dea526852f1b wall=1798577935154 mono=109166403 forward=true
+ev=outboxed id=dea526852f1b wall=1798577935159 mono=109166408 pending=29
+ev=trace_inject id=- wall=1798578031326 mono=109262574 rep=2 idx=28 late_ms=1485
+ev=received id=18b276e6f0f9 wall=1798578031326 mono=109262575 source=trace body_chars=89
+ev=filter id=18b276e6f0f9 wall=1798578031326 mono=109262575 forward=true
+ev=outboxed id=18b276e6f0f9 wall=1798578031328 mono=109262577 pending=30
+ev=trace_inject id=- wall=1798578079320 mono=109310569 rep=2 idx=29 late_ms=679
+ev=received id=9c00fdb60df9 wall=1798578079321 mono=109310570 source=trace body_chars=98
+ev=filter id=9c00fdb60df9 wall=1798578079321 mono=109310570 forward=true
+ev=outboxed id=9c00fdb60df9 wall=1798578079322 mono=109310571 pending=31
+ev=trace_inject id=- wall=1798578118325 mono=109349574 rep=2 idx=30 late_ms=1084
+ev=received id=628fc2e68445 wall=1798578118325 mono=109349574 source=trace body_chars=98
+ev=filter id=628fc2e68445 wall=1798578118326 mono=109349574 forward=true
+ev=outboxed id=628fc2e68445 wall=1798578118327 mono=109349576 pending=32
+ev=trace_inject id=- wall=1798578126334 mono=109357583 rep=2 idx=31 late_ms=1193
+ev=received id=97cd7a42829a wall=1798578126335 mono=109357584 source=trace body_chars=99
+ev=filter id=97cd7a42829a wall=1798578126335 mono=109357584 forward=true
+ev=outboxed id=97cd7a42829a wall=1798578126338 mono=109357586 pending=33
+ev=trace_inject id=- wall=1798578136331 mono=109367580 rep=2 idx=32 late_ms=790
+ev=received id=6b2a4a82b49f wall=1798578136331 mono=109367580 source=trace body_chars=74
+ev=filter id=6b2a4a82b49f wall=1798578136332 mono=109367580 forward=true
+ev=outboxed id=6b2a4a82b49f wall=1798578136333 mono=109367582 pending=34
+ev=trace_inject id=- wall=1798578142319 mono=109373568 rep=2 idx=33 late_ms=5778
+ev=received id=bca9a4933138 wall=1798578142320 mono=109373569 source=trace body_chars=94
+ev=filter id=bca9a4933138 wall=1798578142320 mono=109373569 forward=true
+ev=outboxed id=bca9a4933138 wall=1798578142321 mono=109373570 pending=35
+ev=trace_inject id=- wall=1798578148320 mono=109379569 rep=2 idx=34 late_ms=879
+ev=received id=2418873bb79c wall=1798578148321 mono=109379570 source=trace body_chars=84
+ev=filter id=2418873bb79c wall=1798578148321 mono=109379570 forward=true
+ev=outboxed id=2418873bb79c wall=1798578148323 mono=109379572 pending=36
+ev=trace_inject id=- wall=1798578160316 mono=109391565 rep=2 idx=35 late_ms=675
+ev=received id=c44878988be8 wall=1798578160316 mono=109391565 source=trace body_chars=71
+ev=filter id=c44878988be8 wall=1798578160317 mono=109391565 forward=true
+ev=outboxed id=c44878988be8 wall=1798578160318 mono=109391567 pending=37
+ev=trace_inject id=- wall=1798578166316 mono=109397565 rep=2 idx=36 late_ms=5075
+ev=received id=e9fe98657d2b wall=1798578166316 mono=109397565 source=trace body_chars=89
+ev=filter id=e9fe98657d2b wall=1798578166317 mono=109397566 forward=true
+ev=outboxed id=e9fe98657d2b wall=1798578166319 mono=109397568 pending=38
+ev=batch_attempt id=1314720beb1d wall=1798578166343 mono=109397592 run_attempt=2 round=1 size=38 reason=window oldest_age_ms=1009014
+ev=trace_inject id=- wall=1798578171332 mono=109402581 rep=2 idx=37 late_ms=1491
+ev=received id=12d0df47cc3d wall=1798578171334 mono=109402583 source=trace body_chars=64
+ev=filter id=12d0df47cc3d wall=1798578171335 mono=109402584 forward=true
+ev=outboxed id=12d0df47cc3d wall=1798578171338 mono=109402587 pending=39
+ev=batch_attempt id=1314720beb1d wall=1798578174875 mono=109406124 run_attempt=2 round=1 size=39 reason=size oldest_age_ms=1017546
+ev=batch_http id=1314720beb1d wall=1798578175753 mono=109407002 code=200 ms=9408 size=38 payload_chars=4857
+ev=http id=1314720beb1d wall=1798578175753 mono=109407002 code=201 ms=9408 batched=true
+ev=http id=af4ed3bd4226 wall=1798578175754 mono=109407003 code=201 ms=9408 batched=true
+ev=http id=4716ec28f798 wall=1798578175754 mono=109407003 code=201 ms=9408 batched=true
+ev=http id=ca3817924406 wall=1798578175754 mono=109407003 code=201 ms=9408 batched=true
+ev=http id=2a6dda082570 wall=1798578175754 mono=109407003 code=201 ms=9408 batched=true
+ev=http id=8bbcf70b8382 wall=1798578175755 mono=109407003 code=201 ms=9408 batched=true
+ev=http id=167e5e76ba25 wall=1798578175755 mono=109407004 code=201 ms=9408 batched=true
+ev=http id=c789dadac470 wall=1798578175755 mono=109407004 code=201 ms=9408 batched=true
+ev=http id=b5df2ec59f2d wall=1798578175755 mono=109407004 code=201 ms=9408 batched=true
+ev=http id=ec995ea30045 wall=1798578175755 mono=109407004 code=201 ms=9408 batched=true
+ev=http id=4d0d6eeba1ab wall=1798578175756 mono=109407004 code=201 ms=9408 batched=true
+ev=http id=d603f24133a9 wall=1798578175756 mono=109407005 code=201 ms=9408 batched=true
+ev=http id=413a34b73cd9 wall=1798578175756 mono=109407005 code=201 ms=9408 batched=true
+ev=http id=5b40c24eef9e wall=1798578175756 mono=109407005 code=201 ms=9408 batched=true
+ev=http id=2a04c97e9910 wall=1798578175756 mono=109407005 code=201 ms=9408 batched=true
+ev=http id=6fbcdd810a7d wall=1798578175757 mono=109407005 code=201 ms=9408 batched=true
+ev=http id=d800d953f2f3 wall=1798578175757 mono=109407006 code=201 ms=9408 batched=true
+ev=http id=0a0576c2fd5b wall=1798578175757 mono=109407006 code=201 ms=9408 batched=true
+ev=http id=3e1e7d642f46 wall=1798578175757 mono=109407006 code=201 ms=9408 batched=true
+ev=http id=7f747debd48f wall=1798578175757 mono=109407006 code=201 ms=9408 batched=true
+ev=http id=f4c3b3436bf5 wall=1798578175758 mono=109407007 code=201 ms=9408 batched=true
+ev=http id=b96ed2f44339 wall=1798578175758 mono=109407007 code=201 ms=9408 batched=true
+ev=http id=f3ff410dad83 wall=1798578175758 mono=109407007 code=201 ms=9408 batched=true
+ev=http id=3061ed7f4861 wall=1798578175758 mono=109407007 code=201 ms=9408 batched=true
+ev=http id=3eede73e5a9a wall=1798578175758 mono=109407007 code=201 ms=9408 batched=true
+ev=http id=55684f95fa96 wall=1798578175759 mono=109407008 code=201 ms=9408 batched=true
+ev=http id=6803a869001b wall=1798578175759 mono=109407008 code=201 ms=9408 batched=true
+ev=http id=e82bc2980d69 wall=1798578175759 mono=109407008 code=201 ms=9408 batched=true
+ev=http id=dea526852f1b wall=1798578175759 mono=109407008 code=201 ms=9408 batched=true
+ev=http id=18b276e6f0f9 wall=1798578175759 mono=109407008 code=201 ms=9408 batched=true
+ev=http id=9c00fdb60df9 wall=1798578175760 mono=109407009 code=201 ms=9408 batched=true
+ev=http id=628fc2e68445 wall=1798578175760 mono=109407009 code=201 ms=9408 batched=true
+ev=http id=97cd7a42829a wall=1798578175760 mono=109407009 code=201 ms=9408 batched=true
+ev=http id=6b2a4a82b49f wall=1798578175760 mono=109407009 code=201 ms=9408 batched=true
+ev=http id=bca9a4933138 wall=1798578175761 mono=109407009 code=201 ms=9408 batched=true
+ev=http id=2418873bb79c wall=1798578175761 mono=109407010 code=201 ms=9408 batched=true
+ev=http id=c44878988be8 wall=1798578175761 mono=109407010 code=201 ms=9408 batched=true
+ev=http id=e9fe98657d2b wall=1798578175761 mono=109407010 code=201 ms=9408 batched=true
+ev=batch_http id=1314720beb1d wall=1798578176042 mono=109407290 code=200 ms=1165 size=39 payload_chars=4960
+ev=http id=1314720beb1d wall=1798578176042 mono=109407291 code=200 ms=1165 batched=true
+ev=http id=af4ed3bd4226 wall=1798578176043 mono=109407292 code=200 ms=1165 batched=true
+ev=http id=4716ec28f798 wall=1798578176043 mono=109407292 code=200 ms=1165 batched=true
+ev=http id=ca3817924406 wall=1798578176044 mono=109407292 code=200 ms=1165 batched=true
+ev=http id=2a6dda082570 wall=1798578176044 mono=109407293 code=200 ms=1165 batched=true
+ev=http id=8bbcf70b8382 wall=1798578176044 mono=109407293 code=200 ms=1165 batched=true
+ev=http id=167e5e76ba25 wall=1798578176044 mono=109407293 code=200 ms=1165 batched=true
+ev=http id=c789dadac470 wall=1798578176045 mono=109407294 code=200 ms=1165 batched=true
+ev=http id=b5df2ec59f2d wall=1798578176045 mono=109407294 code=200 ms=1165 batched=true
+ev=http id=ec995ea30045 wall=1798578176045 mono=109407294 code=200 ms=1165 batched=true
+ev=http id=4d0d6eeba1ab wall=1798578176046 mono=109407294 code=200 ms=1165 batched=true
+ev=http id=d603f24133a9 wall=1798578176046 mono=109407295 code=200 ms=1165 batched=true
+ev=http id=413a34b73cd9 wall=1798578176046 mono=109407295 code=200 ms=1165 batched=true
+ev=http id=5b40c24eef9e wall=1798578176046 mono=109407295 code=200 ms=1165 batched=true
+ev=http id=2a04c97e9910 wall=1798578176046 mono=109407295 code=200 ms=1165 batched=true
+ev=http id=6fbcdd810a7d wall=1798578176047 mono=109407295 code=200 ms=1165 batched=true
+ev=http id=d800d953f2f3 wall=1798578176047 mono=109407296 code=200 ms=1165 batched=true
+ev=http id=0a0576c2fd5b wall=1798578176047 mono=109407296 code=200 ms=1165 batched=true
+ev=http id=3e1e7d642f46 wall=1798578176047 mono=109407296 code=200 ms=1165 batched=true
+ev=http id=7f747debd48f wall=1798578176047 mono=109407296 code=200 ms=1165 batched=true
+ev=http id=f4c3b3436bf5 wall=1798578176048 mono=109407296 code=200 ms=1165 batched=true
+ev=http id=b96ed2f44339 wall=1798578176048 mono=109407297 code=200 ms=1165 batched=true
+ev=http id=f3ff410dad83 wall=1798578176048 mono=109407297 code=200 ms=1165 batched=true
+ev=http id=3061ed7f4861 wall=1798578176048 mono=109407297 code=200 ms=1165 batched=true
+ev=http id=3eede73e5a9a wall=1798578176048 mono=109407297 code=200 ms=1165 batched=true
+ev=http id=55684f95fa96 wall=1798578176049 mono=109407297 code=200 ms=1165 batched=true
+ev=http id=6803a869001b wall=1798578176049 mono=109407298 code=200 ms=1165 batched=true
+ev=http id=e82bc2980d69 wall=1798578176049 mono=109407298 code=200 ms=1165 batched=true
+ev=http id=dea526852f1b wall=1798578176049 mono=109407298 code=200 ms=1165 batched=true
+ev=http id=18b276e6f0f9 wall=1798578176049 mono=109407298 code=200 ms=1165 batched=true
+ev=http id=9c00fdb60df9 wall=1798578176050 mono=109407299 code=200 ms=1165 batched=true
+ev=http id=628fc2e68445 wall=1798578176050 mono=109407299 code=200 ms=1165 batched=true
+ev=http id=97cd7a42829a wall=1798578176050 mono=109407299 code=200 ms=1165 batched=true
+ev=http id=6b2a4a82b49f wall=1798578176050 mono=109407299 code=200 ms=1165 batched=true
+ev=http id=bca9a4933138 wall=1798578176051 mono=109407299 code=200 ms=1165 batched=true
+ev=http id=2418873bb79c wall=1798578176051 mono=109407300 code=201 ms=1165 batched=true
+ev=http id=c44878988be8 wall=1798578176051 mono=109407300 code=201 ms=1165 batched=true
+ev=http id=e9fe98657d2b wall=1798578176051 mono=109407300 code=201 ms=1165 batched=true
+ev=http id=12d0df47cc3d wall=1798578176051 mono=109407300 code=201 ms=1165 batched=true
+ev=trace_inject id=- wall=1798578192350 mono=109423599 rep=2 idx=38 late_ms=9
+ev=received id=30e75f384e7e wall=1798578192351 mono=109423600 source=trace body_chars=81
+ev=filter id=30e75f384e7e wall=1798578192352 mono=109423601 forward=true
+ev=outboxed id=30e75f384e7e wall=1798578192355 mono=109423604 pending=1
+ev=trace_inject id=- wall=1798578225316 mono=109456565 rep=2 idx=39 late_ms=1375
+ev=received id=0e66fb68b328 wall=1798578225317 mono=109456566 source=trace body_chars=76
+ev=filter id=0e66fb68b328 wall=1798578225317 mono=109456566 forward=true
+ev=outboxed id=0e66fb68b328 wall=1798578225318 mono=109456567 pending=2
+ev=trace_rep_start id=- wall=1798578560319 mono=109791568 rep=3
+ev=trace_inject id=- wall=1798578560320 mono=109791569 rep=3 idx=0 late_ms=1378
+ev=received id=82e171a42dc8 wall=1798578560320 mono=109791569 source=trace body_chars=97
+ev=filter id=82e171a42dc8 wall=1798578560320 mono=109791569 forward=true
+ev=outboxed id=82e171a42dc8 wall=1798578560322 mono=109791571 pending=3
+ev=trace_inject id=- wall=1798578566316 mono=109797565 rep=3 idx=1 late_ms=6775
+ev=received id=6ed619419c8e wall=1798578566316 mono=109797565 source=trace body_chars=107
+ev=filter id=6ed619419c8e wall=1798578566317 mono=109797566 forward=true
+ev=outboxed id=6ed619419c8e wall=1798578566318 mono=109797567 pending=4
+ev=trace_inject id=- wall=1798578587317 mono=109818566 rep=3 idx=2 late_ms=1077
+ev=received id=00df716cc62e wall=1798578587318 mono=109818567 source=trace body_chars=88
+ev=filter id=00df716cc62e wall=1798578587318 mono=109818567 forward=true
+ev=outboxed id=00df716cc62e wall=1798578587319 mono=109818568 pending=5
+ev=trace_inject id=- wall=1798578624311 mono=109855560 rep=3 idx=3 late_ms=770
+ev=received id=b6e796c9cf7b wall=1798578624312 mono=109855561 source=trace body_chars=110
+ev=filter id=b6e796c9cf7b wall=1798578624312 mono=109855561 forward=true
+ev=outboxed id=b6e796c9cf7b wall=1798578624313 mono=109855562 pending=6
+ev=trace_inject id=- wall=1798578640314 mono=109871563 rep=3 idx=4 late_ms=1373
+ev=received id=8f5aee516823 wall=1798578640315 mono=109871564 source=trace body_chars=71
+ev=filter id=8f5aee516823 wall=1798578640315 mono=109871564 forward=true
+ev=outboxed id=8f5aee516823 wall=1798578640317 mono=109871566 pending=7
+ev=batch_attempt id=30e75f384e7e wall=1798578650434 mono=109881682 run_attempt=1 round=1 size=7 reason=leftover oldest_age_ms=458082
+ev=batch_http id=30e75f384e7e wall=1798578652406 mono=109883655 code=200 ms=1972 size=7 payload_chars=881
+ev=http id=30e75f384e7e wall=1798578652407 mono=109883656 code=201 ms=1972 batched=true
+ev=http id=0e66fb68b328 wall=1798578652407 mono=109883656 code=201 ms=1972 batched=true
+ev=http id=82e171a42dc8 wall=1798578652407 mono=109883656 code=201 ms=1972 batched=true
+ev=http id=6ed619419c8e wall=1798578652407 mono=109883656 code=201 ms=1972 batched=true
+ev=http id=00df716cc62e wall=1798578652408 mono=109883656 code=201 ms=1972 batched=true
+ev=http id=b6e796c9cf7b wall=1798578652408 mono=109883657 code=201 ms=1972 batched=true
+ev=http id=8f5aee516823 wall=1798578652408 mono=109883657 code=201 ms=1972 batched=true
+ev=trace_inject id=- wall=1798578653150 mono=109884399 rep=3 idx=5 late_ms=9
+ev=received id=0ad590bd28d9 wall=1798578653152 mono=109884401 source=trace body_chars=78
+ev=filter id=0ad590bd28d9 wall=1798578653153 mono=109884402 forward=true
+ev=outboxed id=0ad590bd28d9 wall=1798578653156 mono=109884405 pending=1
+ev=trace_inject id=- wall=1798578674320 mono=109905569 rep=3 idx=6 late_ms=479
+ev=received id=685b689ca2aa wall=1798578674321 mono=109905570 source=trace body_chars=140
+ev=filter id=685b689ca2aa wall=1798578674322 mono=109905570 forward=true
+ev=outboxed id=685b689ca2aa wall=1798578674323 mono=109905572 pending=2
+ev=trace_inject id=- wall=1798578686349 mono=109917598 rep=3 idx=7 late_ms=8
+ev=received id=805d174bc45c wall=1798578686350 mono=109917599 source=trace body_chars=74
+ev=filter id=805d174bc45c wall=1798578686350 mono=109917599 forward=true
+ev=outboxed id=805d174bc45c wall=1798578686353 mono=109917601 pending=3
+ev=trace_inject id=- wall=1798578708309 mono=109939558 rep=3 idx=8 late_ms=568
+ev=received id=e4930d3b03a9 wall=1798578708310 mono=109939559 source=trace body_chars=90
+ev=filter id=e4930d3b03a9 wall=1798578708310 mono=109939559 forward=true
+ev=outboxed id=e4930d3b03a9 wall=1798578708311 mono=109939560 pending=4
+ev=trace_inject id=- wall=1798578715450 mono=109946699 rep=3 idx=9 late_ms=209
+ev=received id=1db9ec980f2b wall=1798578715452 mono=109946701 source=trace body_chars=94
+ev=filter id=1db9ec980f2b wall=1798578715453 mono=109946701 forward=true
+ev=outboxed id=1db9ec980f2b wall=1798578715454 mono=109946703 pending=5
+ev=trace_inject id=- wall=1798578724309 mono=109955558 rep=3 idx=10 late_ms=1368
+ev=received id=af00af697392 wall=1798578724309 mono=109955558 source=trace body_chars=68
+ev=filter id=af00af697392 wall=1798578724310 mono=109955559 forward=true
+ev=outboxed id=af00af697392 wall=1798578724311 mono=109955560 pending=6
+ev=trace_inject id=- wall=1798578746299 mono=109977548 rep=3 idx=11 late_ms=1457
+ev=received id=0dc9f9ceb6f0 wall=1798578746301 mono=109977549 source=trace body_chars=138
+ev=filter id=0dc9f9ceb6f0 wall=1798578746301 mono=109977550 forward=true
+ev=outboxed id=0dc9f9ceb6f0 wall=1798578746305 mono=109977554 pending=7
+ev=trace_inject id=- wall=1798578757316 mono=109988565 rep=3 idx=12 late_ms=1075
+ev=received id=5595e1fcb496 wall=1798578757317 mono=109988566 source=trace body_chars=75
+ev=filter id=5595e1fcb496 wall=1798578757317 mono=109988566 forward=true
+ev=outboxed id=5595e1fcb496 wall=1798578757318 mono=109988567 pending=8
+ev=trace_inject id=- wall=1798578779851 mono=110011100 rep=3 idx=13 late_ms=10
+ev=received id=3ec82f2546c2 wall=1798578779853 mono=110011102 source=trace body_chars=95
+ev=filter id=3ec82f2546c2 wall=1798578779854 mono=110011103 forward=true
+ev=outboxed id=3ec82f2546c2 wall=1798578779858 mono=110011107 pending=9
+ev=trace_inject id=- wall=1798578786314 mono=110017563 rep=3 idx=14 late_ms=5373
+ev=received id=9391f38784a1 wall=1798578786315 mono=110017564 source=trace body_chars=61
+ev=filter id=9391f38784a1 wall=1798578786315 mono=110017564 forward=true
+ev=outboxed id=9391f38784a1 wall=1798578786316 mono=110017565 pending=10
+ev=trace_inject id=- wall=1798578842307 mono=110073556 rep=3 idx=15 late_ms=966
+ev=received id=175e2552c26b wall=1798578842307 mono=110073556 source=trace body_chars=96
+ev=filter id=175e2552c26b wall=1798578842308 mono=110073556 forward=true
+ev=outboxed id=175e2552c26b wall=1798578842309 mono=110073558 pending=11
+ev=trace_inject id=- wall=1798578848307 mono=110079556 rep=3 idx=16 late_ms=2566
+ev=received id=7ae2e62b2664 wall=1798578848308 mono=110079557 source=trace body_chars=86
+ev=filter id=7ae2e62b2664 wall=1798578848308 mono=110079557 forward=true
+ev=outboxed id=7ae2e62b2664 wall=1798578848309 mono=110079558 pending=12
+ev=trace_inject id=- wall=1798578866312 mono=110097560 rep=3 idx=17 late_ms=1070
+ev=received id=2d30c8d0f287 wall=1798578866312 mono=110097561 source=trace body_chars=98
+ev=filter id=2d30c8d0f287 wall=1798578866313 mono=110097562 forward=true
+ev=outboxed id=2d30c8d0f287 wall=1798578866314 mono=110097563 pending=13
+ev=trace_inject id=- wall=1798578907308 mono=110138556 rep=3 idx=18 late_ms=1666
+ev=received id=9593285e551a wall=1798578907309 mono=110138557 source=trace body_chars=102
+ev=filter id=9593285e551a wall=1798578907309 mono=110138558 forward=true
+ev=outboxed id=9593285e551a wall=1798578907310 mono=110138559 pending=14
+ev=trace_inject id=- wall=1798578925307 mono=110156556 rep=3 idx=19 late_ms=1066
+ev=received id=0685c22b9a01 wall=1798578925307 mono=110156556 source=trace body_chars=81
+ev=filter id=0685c22b9a01 wall=1798578925308 mono=110156556 forward=true
+ev=outboxed id=0685c22b9a01 wall=1798578925309 mono=110156557 pending=15
+ev=trace_inject id=- wall=1798578931314 mono=110162563 rep=3 idx=20 late_ms=3673
+ev=received id=55b68cf493b8 wall=1798578931314 mono=110162563 source=trace body_chars=96
+ev=filter id=55b68cf493b8 wall=1798578931315 mono=110162564 forward=true
+ev=outboxed id=55b68cf493b8 wall=1798578931316 mono=110162565 pending=16
+ev=trace_inject id=- wall=1798578937312 mono=110168561 rep=3 idx=21 late_ms=7571
+ev=received id=ece021d1369b wall=1798578937313 mono=110168562 source=trace body_chars=87
+ev=filter id=ece021d1369b wall=1798578937313 mono=110168562 forward=true
+ev=outboxed id=ece021d1369b wall=1798578937314 mono=110168563 pending=17
+ev=trace_inject id=- wall=1798578943310 mono=110174559 rep=3 idx=22 late_ms=10869
+ev=received id=4595b5d6de82 wall=1798578943311 mono=110174559 source=trace body_chars=95
+ev=filter id=4595b5d6de82 wall=1798578943311 mono=110174560 forward=true
+ev=outboxed id=4595b5d6de82 wall=1798578943312 mono=110174561 pending=18
+ev=trace_inject id=- wall=1798578949310 mono=110180559 rep=3 idx=23 late_ms=969
+ev=received id=1ab3c69a7656 wall=1798578949310 mono=110180559 source=trace body_chars=97
+ev=filter id=1ab3c69a7656 wall=1798578949310 mono=110180559 forward=true
+ev=outboxed id=1ab3c69a7656 wall=1798578949312 mono=110180560 pending=19
+ev=trace_inject id=- wall=1798578979306 mono=110210555 rep=3 idx=24 late_ms=765
+ev=received id=785ec606dd29 wall=1798578979307 mono=110210556 source=trace body_chars=100
+ev=filter id=785ec606dd29 wall=1798578979307 mono=110210556 forward=true
+ev=outboxed id=785ec606dd29 wall=1798578979308 mono=110210557 pending=20
+ev=batch_attempt id=0ad590bd28d9 wall=1798578979324 mono=110210573 run_attempt=1 round=1 size=20 reason=window oldest_age_ms=326170
+ev=batch_attempt id=0ad590bd28d9 wall=1798578979325 mono=110210574 run_attempt=1 round=1 size=20 reason=size oldest_age_ms=326171
+ev=batch_http id=0ad590bd28d9 wall=1798578985302 mono=110216551 code=-1 ms=5978 size=20 error=SocketException
+ev=batch_http id=0ad590bd28d9 wall=1798578985302 mono=110216551 code=-1 ms=5977 size=20 error=SocketException
+ev=trace_inject id=- wall=1798578985308 mono=110216557 rep=3 idx=25 late_ms=5767
+ev=received id=a9b15a7ebab3 wall=1798578985308 mono=110216557 source=trace body_chars=85
+ev=filter id=a9b15a7ebab3 wall=1798578985309 mono=110216557 forward=true
+ev=outboxed id=a9b15a7ebab3 wall=1798578985309 mono=110216558 pending=21
+ev=trace_inject id=- wall=1798578991309 mono=110222558 rep=3 idx=26 late_ms=6868
+ev=received id=58a2b26c0a04 wall=1798578991310 mono=110222559 source=trace body_chars=90
+ev=filter id=58a2b26c0a04 wall=1798578991310 mono=110222559 forward=true
+ev=outboxed id=58a2b26c0a04 wall=1798578991311 mono=110222560 pending=22
+ev=trace_inject id=- wall=1798579003317 mono=110234566 rep=3 idx=27 late_ms=675
+ev=received id=a636350fb375 wall=1798579003317 mono=110234566 source=trace body_chars=99
+ev=filter id=a636350fb375 wall=1798579003318 mono=110234567 forward=true
+ev=outboxed id=a636350fb375 wall=1798579003319 mono=110234568 pending=23
+ev=trace_inject id=- wall=1798579098307 mono=110329556 rep=3 idx=28 late_ms=966
+ev=received id=8432961b07fe wall=1798579098308 mono=110329557 source=trace body_chars=89
+ev=filter id=8432961b07fe wall=1798579098308 mono=110329557 forward=true
+ev=outboxed id=8432961b07fe wall=1798579098309 mono=110329558 pending=24
+ev=trace_inject id=- wall=1798579147301 mono=110378550 rep=3 idx=29 late_ms=1159
+ev=received id=1ece8efabdc9 wall=1798579147301 mono=110378550 source=trace body_chars=98
+ev=filter id=1ece8efabdc9 wall=1798579147301 mono=110378550 forward=true
+ev=outboxed id=1ece8efabdc9 wall=1798579147303 mono=110378552 pending=25
+ev=trace_inject id=- wall=1798579186308 mono=110417557 rep=3 idx=30 late_ms=1567
+ev=received id=63f90350034a wall=1798579186308 mono=110417557 source=trace body_chars=98
+ev=filter id=63f90350034a wall=1798579186309 mono=110417558 forward=true
+ev=outboxed id=63f90350034a wall=1798579186310 mono=110417559 pending=26
+ev=batch_attempt id=0ad590bd28d9 wall=1798579186349 mono=110417598 run_attempt=2 round=1 size=26 reason=window oldest_age_ms=533195
+ev=batch_http id=0ad590bd28d9 wall=1798579188030 mono=110419279 code=200 ms=1681 size=26 payload_chars=3358
+ev=http id=0ad590bd28d9 wall=1798579188031 mono=110419280 code=200 ms=1681 batched=true
+ev=http id=685b689ca2aa wall=1798579188032 mono=110419281 code=200 ms=1681 batched=true
+ev=http id=805d174bc45c wall=1798579188032 mono=110419281 code=200 ms=1681 batched=true
+ev=http id=e4930d3b03a9 wall=1798579188032 mono=110419281 code=200 ms=1681 batched=true
+ev=http id=1db9ec980f2b wall=1798579188032 mono=110419281 code=200 ms=1681 batched=true
+ev=http id=af00af697392 wall=1798579188033 mono=110419282 code=200 ms=1681 batched=true
+ev=http id=0dc9f9ceb6f0 wall=1798579188033 mono=110419282 code=200 ms=1681 batched=true
+ev=http id=5595e1fcb496 wall=1798579188033 mono=110419282 code=200 ms=1681 batched=true
+ev=http id=3ec82f2546c2 wall=1798579188034 mono=110419283 code=200 ms=1681 batched=true
+ev=http id=9391f38784a1 wall=1798579188034 mono=110419283 code=200 ms=1681 batched=true
+ev=http id=175e2552c26b wall=1798579188034 mono=110419283 code=200 ms=1681 batched=true
+ev=http id=7ae2e62b2664 wall=1798579188035 mono=110419284 code=200 ms=1681 batched=true
+ev=http id=2d30c8d0f287 wall=1798579188035 mono=110419284 code=200 ms=1681 batched=true
+ev=http id=9593285e551a wall=1798579188035 mono=110419284 code=200 ms=1681 batched=true
+ev=http id=0685c22b9a01 wall=1798579188036 mono=110419284 code=200 ms=1681 batched=true
+ev=http id=55b68cf493b8 wall=1798579188036 mono=110419285 code=200 ms=1681 batched=true
+ev=http id=ece021d1369b wall=1798579188036 mono=110419285 code=200 ms=1681 batched=true
+ev=http id=4595b5d6de82 wall=1798579188036 mono=110419285 code=200 ms=1681 batched=true
+ev=http id=1ab3c69a7656 wall=1798579188037 mono=110419286 code=200 ms=1681 batched=true
+ev=http id=785ec606dd29 wall=1798579188037 mono=110419286 code=200 ms=1681 batched=true
+ev=http id=a9b15a7ebab3 wall=1798579188037 mono=110419286 code=201 ms=1681 batched=true
+ev=http id=58a2b26c0a04 wall=1798579188038 mono=110419287 code=201 ms=1681 batched=true
+ev=http id=a636350fb375 wall=1798579188038 mono=110419287 code=201 ms=1681 batched=true
+ev=http id=8432961b07fe wall=1798579188038 mono=110419287 code=201 ms=1681 batched=true
+ev=http id=1ece8efabdc9 wall=1798579188038 mono=110419287 code=201 ms=1681 batched=true
+ev=http id=63f90350034a wall=1798579188039 mono=110419288 code=201 ms=1681 batched=true
+ev=trace_inject id=- wall=1798579192648 mono=110423897 rep=3 idx=31 late_ms=7
+ev=received id=60e05ce762b3 wall=1798579192649 mono=110423898 source=trace body_chars=99
+ev=filter id=60e05ce762b3 wall=1798579192649 mono=110423898 forward=true
+ev=outboxed id=60e05ce762b3 wall=1798579192652 mono=110423901 pending=1
+ev=trace_inject id=- wall=1798579203051 mono=110434300 rep=3 idx=32 late_ms=10
+ev=received id=370ed3696271 wall=1798579203053 mono=110434302 source=trace body_chars=74
+ev=filter id=370ed3696271 wall=1798579203055 mono=110434304 forward=true
+ev=outboxed id=370ed3696271 wall=1798579203062 mono=110434311 pending=2
+ev=trace_inject id=- wall=1798579208072 mono=110439321 rep=3 idx=33 late_ms=4031
+ev=received id=03b4cc9db4b3 wall=1798579208074 mono=110439323 source=trace body_chars=94
+ev=filter id=03b4cc9db4b3 wall=1798579208074 mono=110439323 forward=true
+ev=outboxed id=03b4cc9db4b3 wall=1798579208082 mono=110439331 pending=3
+ev=trace_inject id=- wall=1798579214953 mono=110446202 rep=3 idx=34 late_ms=12
+ev=received id=b4e5e0ae62e6 wall=1798579214955 mono=110446204 source=trace body_chars=84
+ev=filter id=b4e5e0ae62e6 wall=1798579214955 mono=110446204 forward=true
+ev=outboxed id=b4e5e0ae62e6 wall=1798579214960 mono=110446209 pending=4
+ev=trace_inject id=- wall=1798579227153 mono=110458402 rep=3 idx=35 late_ms=12
+ev=received id=23de8cd3f424 wall=1798579227154 mono=110458403 source=trace body_chars=71
+ev=filter id=23de8cd3f424 wall=1798579227155 mono=110458404 forward=true
+ev=outboxed id=23de8cd3f424 wall=1798579227159 mono=110458408 pending=5
+ev=trace_inject id=- wall=1798579232172 mono=110463421 rep=3 idx=36 late_ms=3430
+ev=received id=d310c49e988e wall=1798579232174 mono=110463423 source=trace body_chars=89
+ev=filter id=d310c49e988e wall=1798579232174 mono=110463423 forward=true
+ev=outboxed id=d310c49e988e wall=1798579232179 mono=110463428 pending=6
+ev=trace_inject id=- wall=1798579237353 mono=110468602 rep=3 idx=37 late_ms=12
+ev=received id=35c75d179e0a wall=1798579237355 mono=110468604 source=trace body_chars=64
+ev=filter id=35c75d179e0a wall=1798579237356 mono=110468604 forward=true
+ev=outboxed id=35c75d179e0a wall=1798579237360 mono=110468609 pending=7
+ev=trace_inject id=- wall=1798579261304 mono=110492553 rep=3 idx=38 late_ms=1463
+ev=received id=41d8c4bca3e2 wall=1798579261305 mono=110492554 source=trace body_chars=81
+ev=filter id=41d8c4bca3e2 wall=1798579261305 mono=110492554 forward=true
+ev=outboxed id=41d8c4bca3e2 wall=1798579261306 mono=110492555 pending=8
+ev=trace_inject id=- wall=1798579292305 mono=110523554 rep=3 idx=39 late_ms=864
+ev=received id=aca91b909ff3 wall=1798579292306 mono=110523555 source=trace body_chars=76
+ev=filter id=aca91b909ff3 wall=1798579292306 mono=110523555 forward=true
+ev=outboxed id=aca91b909ff3 wall=1798579292307 mono=110523556 pending=9
+ev=trace_done id=- wall=1798579292308 mono=110523557 total=120
+ev=batch_attempt id=60e05ce762b3 wall=1798579809954 mono=111041203 run_attempt=1 round=1 size=9 reason=window oldest_age_ms=617304
+ev=batch_http id=60e05ce762b3 wall=1798579813309 mono=111044558 code=200 ms=3354 size=9 payload_chars=1062
+ev=http id=60e05ce762b3 wall=1798579813309 mono=111044558 code=201 ms=3354 batched=true
+ev=http id=370ed3696271 wall=1798579813309 mono=111044558 code=201 ms=3354 batched=true
+ev=http id=03b4cc9db4b3 wall=1798579813309 mono=111044558 code=201 ms=3354 batched=true
+ev=http id=b4e5e0ae62e6 wall=1798579813309 mono=111044558 code=201 ms=3354 batched=true
+ev=http id=23de8cd3f424 wall=1798579813309 mono=111044558 code=201 ms=3354 batched=true
+ev=http id=d310c49e988e wall=1798579813309 mono=111044558 code=201 ms=3354 batched=true
+ev=http id=35c75d179e0a wall=1798579813309 mono=111044558 code=201 ms=3354 batched=true
+ev=http id=41d8c4bca3e2 wall=1798579813309 mono=111044558 code=201 ms=3354 batched=true
+ev=http id=aca91b909ff3 wall=1798579813310 mono=111044558 code=201 ms=3354 batched=true

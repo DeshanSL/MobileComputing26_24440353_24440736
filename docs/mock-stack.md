@@ -65,7 +65,9 @@ Rules: fresh stack per run, at least 3 repeats, one variable at a time, report p
 - **Trace player:** `src/exp/assets/trace.jsonl` (40 messages, Poisson gaps with mean 20 s, 737 s long, seed 26, made by `make_trace.py`; compressed compared with a real day, 14 of 39 gaps are under the 10 s radio tail) is replayed by the phone itself from `setAlarmClock` alarms, so the cable can be unplugged during a run. Not throttled by Doze, like a real SMS arrival.
 - **Scripts:** `e2_session.py start|collect` (link check, reset stats, arm trace, then pull logcat and `batterystats` into `experiments/results/e2/<label>/`); `analyze_e2.py <dir>` (requests, radio bursts, staleness, modelled energy with the Week 5 parameters, injection lateness).
 - **Network for phone tests:** the laptop's own hotspot (`192.168.137.1`). The router's Wi-Fi lost 15 to 45% of packets in our tests. Run `adb shell ping -c 30 192.168.137.1` first; `e2_session.py start` refuses to run above 2% loss.
-- **Same app build for every E2 session** (A0, A1 120 s, A1 300 s); do not install another build between them.
+- **Same app build for every E2 session** (A0, A1 120 s, A1 300 s); do not install another build between them. The three sessions are finished, so a new build may now be installed.
+- **Open the `.exp` app once before each session.** After about a day idle Android puts it in the "rare" standby bucket (`adb shell am get-standby-bucket com.budgetlk.app.exp` returns 40) and WorkManager jobs stay pending until the app is opened (bucket 10).
+- Run `adb` by full path (`%LOCALAPPDATA%\Android\Sdk\platform-tools\adb.exe`); it is not on PATH. In Git Bash prefix `MSYS_NO_PATHCONV=1` when passing `/sdcard/...` paths.
 - **Build:** the `profile` variant needs `-x lintVitalAnalyzeProfile -x lintVitalReportProfile -x lintVitalProfile` when building offline. Do not build during a measurement run: it slows the laptop that hosts the mock server.
 
 ## E5 (security) additions

@@ -1,0 +1,712 @@
+--------- beginning of main
+12-30 01:01:50.637 24358 24358 I BLK_PIPE: ev=trace_armed id=- wall=1798572710637 mono=103941886 variant=A1 window_s=120 max_batch=20 n=40 repeats=3 gap_s=150 start_wall=1798572800637 duration_s=737
+12-30 01:03:25.651 24358 24358 I BLK_PIPE: ev=trace_rep_start id=- wall=1798572805651 mono=104036900 rep=1
+12-30 01:03:25.652 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798572805652 mono=104036901 rep=1 idx=0 late_ms=14
+12-30 01:03:25.653 24358 24358 I BLK_PIPE: ev=received id=e47a95c2cffd wall=1798572805653 mono=104036902 source=trace body_chars=97
+12-30 01:03:25.653 24358 24358 I BLK_PIPE: ev=filter id=e47a95c2cffd wall=1798572805653 mono=104036902 forward=true
+12-30 01:03:25.663 24358 24358 I BLK_PIPE: ev=outboxed id=e47a95c2cffd wall=1798572805663 mono=104036912 pending=1
+12-30 01:03:31.380 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798572811380 mono=104042628 rep=1 idx=1 late_ms=5142
+12-30 01:03:31.380 24358 24358 I BLK_PIPE: ev=received id=77ba5bb0bf51 wall=1798572811380 mono=104042629 source=trace body_chars=107
+12-30 01:03:31.381 24358 24358 I BLK_PIPE: ev=filter id=77ba5bb0bf51 wall=1798572811381 mono=104042630 forward=true
+12-30 01:03:31.385 24358 24358 I BLK_PIPE: ev=outboxed id=77ba5bb0bf51 wall=1798572811385 mono=104042634 pending=2
+12-30 01:03:54.371 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798572834371 mono=104065620 rep=1 idx=2 late_ms=1435
+12-30 01:03:54.371 24358 24358 I BLK_PIPE: ev=received id=db60ea61c0d6 wall=1798572834371 mono=104065620 source=trace body_chars=88
+12-30 01:03:54.372 24358 24358 I BLK_PIPE: ev=filter id=db60ea61c0d6 wall=1798572834372 mono=104065620 forward=true
+12-30 01:03:54.373 24358 24358 I BLK_PIPE: ev=outboxed id=db60ea61c0d6 wall=1798572834373 mono=104065622 pending=3
+12-30 01:04:31.366 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798572871366 mono=104102615 rep=1 idx=3 late_ms=1129
+12-30 01:04:31.367 24358 24358 I BLK_PIPE: ev=received id=c86e8d7baf3b wall=1798572871367 mono=104102615 source=trace body_chars=110
+12-30 01:04:31.367 24358 24358 I BLK_PIPE: ev=filter id=c86e8d7baf3b wall=1798572871367 mono=104102616 forward=true
+12-30 01:04:31.369 24358 24358 I BLK_PIPE: ev=outboxed id=c86e8d7baf3b wall=1798572871369 mono=104102618 pending=4
+12-30 01:04:47.370 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798572887370 mono=104118619 rep=1 idx=4 late_ms=1733
+12-30 01:04:47.371 24358 24358 I BLK_PIPE: ev=received id=ee79f61a9b11 wall=1798572887371 mono=104118620 source=trace body_chars=71
+12-30 01:04:47.371 24358 24358 I BLK_PIPE: ev=filter id=ee79f61a9b11 wall=1798572887371 mono=104118620 forward=true
+12-30 01:04:47.373 24358 24358 I BLK_PIPE: ev=outboxed id=ee79f61a9b11 wall=1798572887373 mono=104118622 pending=5
+12-30 01:05:01.370 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798572901370 mono=104132618 rep=1 idx=5 late_ms=1532
+12-30 01:05:01.370 24358 24358 I BLK_PIPE: ev=received id=681d81f63ffb wall=1798572901370 mono=104132619 source=trace body_chars=78
+12-30 01:05:01.370 24358 24358 I BLK_PIPE: ev=filter id=681d81f63ffb wall=1798572901370 mono=104132619 forward=true
+12-30 01:05:01.372 24358 24358 I BLK_PIPE: ev=outboxed id=681d81f63ffb wall=1798572901372 mono=104132621 pending=6
+12-30 01:05:21.351 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798572921351 mono=104152600 rep=1 idx=6 late_ms=814
+12-30 01:05:21.351 24358 24358 I BLK_PIPE: ev=received id=3aa1bc35c619 wall=1798572921351 mono=104152600 source=trace body_chars=140
+12-30 01:05:21.352 24358 24358 I BLK_PIPE: ev=filter id=3aa1bc35c619 wall=1798572921352 mono=104152600 forward=true
+12-30 01:05:21.353 24358 24358 I BLK_PIPE: ev=outboxed id=3aa1bc35c619 wall=1798572921353 mono=104152602 pending=7
+12-30 01:05:34.373 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798572934373 mono=104165622 rep=1 idx=7 late_ms=1336
+12-30 01:05:34.374 24358 24358 I BLK_PIPE: ev=received id=2ca107ccb243 wall=1798572934374 mono=104165623 source=trace body_chars=74
+12-30 01:05:34.374 24358 24358 I BLK_PIPE: ev=filter id=2ca107ccb243 wall=1798572934374 mono=104165623 forward=true
+12-30 01:05:34.377 24358 24358 I BLK_PIPE: ev=outboxed id=2ca107ccb243 wall=1798572934377 mono=104165626 pending=8
+12-30 01:05:55.376 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798572955376 mono=104186625 rep=1 idx=8 late_ms=939
+12-30 01:05:55.377 24358 24358 I BLK_PIPE: ev=received id=ff1c9b88ae4f wall=1798572955377 mono=104186626 source=trace body_chars=90
+12-30 01:05:55.377 24358 24358 I BLK_PIPE: ev=filter id=ff1c9b88ae4f wall=1798572955377 mono=104186626 forward=true
+12-30 01:05:55.382 24358 24358 I BLK_PIPE: ev=outboxed id=ff1c9b88ae4f wall=1798572955381 mono=104186630 pending=9
+12-30 01:06:03.381 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798572963381 mono=104194630 rep=1 idx=9 late_ms=1444
+12-30 01:06:03.382 24358 24358 I BLK_PIPE: ev=received id=07bc7ce9933c wall=1798572963382 mono=104194631 source=trace body_chars=94
+12-30 01:06:03.382 24358 24358 I BLK_PIPE: ev=filter id=07bc7ce9933c wall=1798572963382 mono=104194631 forward=true
+12-30 01:06:03.386 24358 24358 I BLK_PIPE: ev=outboxed id=07bc7ce9933c wall=1798572963386 mono=104194635 pending=10
+12-30 01:06:11.358 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798572971358 mono=104202607 rep=1 idx=10 late_ms=1721
+12-30 01:06:11.359 24358 24358 I BLK_PIPE: ev=received id=ebb5c295ff08 wall=1798572971359 mono=104202608 source=trace body_chars=68
+12-30 01:06:11.359 24358 24358 I BLK_PIPE: ev=filter id=ebb5c295ff08 wall=1798572971359 mono=104202608 forward=true
+12-30 01:06:11.361 24358 24358 I BLK_PIPE: ev=outboxed id=ebb5c295ff08 wall=1798572971361 mono=104202609 pending=11
+12-30 01:06:32.370 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798572992370 mono=104223619 rep=1 idx=11 late_ms=833
+12-30 01:06:32.371 24358 24358 I BLK_PIPE: ev=received id=3bd68f85af8b wall=1798572992371 mono=104223620 source=trace body_chars=138
+12-30 01:06:32.372 24358 24358 I BLK_PIPE: ev=filter id=3bd68f85af8b wall=1798572992372 mono=104223621 forward=true
+12-30 01:06:32.376 24358 24358 I BLK_PIPE: ev=outboxed id=3bd68f85af8b wall=1798572992376 mono=104223625 pending=12
+12-30 01:06:44.364 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798573004364 mono=104235613 rep=1 idx=12 late_ms=1427
+12-30 01:06:44.365 24358 24358 I BLK_PIPE: ev=received id=dc17aae221de wall=1798573004365 mono=104235614 source=trace body_chars=75
+12-30 01:06:44.365 24358 24358 I BLK_PIPE: ev=filter id=dc17aae221de wall=1798573004365 mono=104235614 forward=true
+12-30 01:06:44.367 24358 24358 I BLK_PIPE: ev=outboxed id=dc17aae221de wall=1798573004367 mono=104235616 pending=13
+12-30 01:07:07.363 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798573027363 mono=104258611 rep=1 idx=13 late_ms=825
+12-30 01:07:07.363 24358 24358 I BLK_PIPE: ev=received id=66361d9a86d9 wall=1798573027363 mono=104258612 source=trace body_chars=95
+12-30 01:07:07.364 24358 24358 I BLK_PIPE: ev=filter id=66361d9a86d9 wall=1798573027364 mono=104258613 forward=true
+12-30 01:07:07.366 24358 24358 I BLK_PIPE: ev=outboxed id=66361d9a86d9 wall=1798573027366 mono=104258615 pending=14
+12-30 01:07:13.368 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798573033368 mono=104264617 rep=1 idx=14 late_ms=5731
+12-30 01:07:13.369 24358 24358 I BLK_PIPE: ev=received id=809d693d5989 wall=1798573033369 mono=104264618 source=trace body_chars=61
+12-30 01:07:13.369 24358 24358 I BLK_PIPE: ev=filter id=809d693d5989 wall=1798573033369 mono=104264618 forward=true
+12-30 01:07:13.371 24358 24358 I BLK_PIPE: ev=outboxed id=809d693d5989 wall=1798573033371 mono=104264620 pending=15
+12-30 01:08:09.370 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798573089370 mono=104320619 rep=1 idx=15 late_ms=1333
+12-30 01:08:09.370 24358 24358 I BLK_PIPE: ev=received id=b9e68679e56f wall=1798573089370 mono=104320619 source=trace body_chars=96
+12-30 01:08:09.371 24358 24358 I BLK_PIPE: ev=filter id=b9e68679e56f wall=1798573089371 mono=104320620 forward=true
+12-30 01:08:09.374 24358 24358 I BLK_PIPE: ev=outboxed id=b9e68679e56f wall=1798573089374 mono=104320623 pending=16
+12-30 01:08:14.392 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798573094392 mono=104325641 rep=1 idx=16 late_ms=1955
+12-30 01:08:14.394 24358 24358 I BLK_PIPE: ev=received id=938fa1d74cb1 wall=1798573094394 mono=104325643 source=trace body_chars=86
+12-30 01:08:14.395 24358 24358 I BLK_PIPE: ev=filter id=938fa1d74cb1 wall=1798573094395 mono=104325643 forward=true
+12-30 01:08:14.401 24358 24358 I BLK_PIPE: ev=outboxed id=938fa1d74cb1 wall=1798573094401 mono=104325650 pending=17
+12-30 01:08:33.379 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798573113379 mono=104344628 rep=1 idx=17 late_ms=1442
+12-30 01:08:33.380 24358 24358 I BLK_PIPE: ev=received id=e7449b7c8e3b wall=1798573113380 mono=104344629 source=trace body_chars=98
+12-30 01:08:33.381 24358 24358 I BLK_PIPE: ev=filter id=e7449b7c8e3b wall=1798573113381 mono=104344629 forward=true
+12-30 01:08:33.385 24358 24358 I BLK_PIPE: ev=outboxed id=e7449b7c8e3b wall=1798573113385 mono=104344634 pending=18
+12-30 01:09:13.361 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798573153361 mono=104384610 rep=1 idx=18 late_ms=1024
+12-30 01:09:13.361 24358 24358 I BLK_PIPE: ev=received id=018d570af491 wall=1798573153361 mono=104384610 source=trace body_chars=102
+12-30 01:09:13.362 24358 24358 I BLK_PIPE: ev=filter id=018d570af491 wall=1798573153362 mono=104384610 forward=true
+12-30 01:09:13.363 24358 24358 I BLK_PIPE: ev=outboxed id=018d570af491 wall=1798573153363 mono=104384612 pending=19
+12-30 01:09:32.368 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798573172368 mono=104403617 rep=1 idx=19 late_ms=1431
+12-30 01:09:32.368 24358 24358 I BLK_PIPE: ev=received id=71bf5fb7648f wall=1798573172368 mono=104403617 source=trace body_chars=81
+12-30 01:09:32.369 24358 24358 I BLK_PIPE: ev=filter id=71bf5fb7648f wall=1798573172369 mono=104403617 forward=true
+12-30 01:09:32.370 24358 24358 I BLK_PIPE: ev=outboxed id=71bf5fb7648f wall=1798573172370 mono=104403619 pending=20
+12-30 01:09:32.388 24358 30891 I BLK_PIPE: ev=batch_attempt id=e47a95c2cffd wall=1798573172388 mono=104403637 run_attempt=1 round=1 size=20 reason=window oldest_age_ms=366732
+12-30 01:09:32.389 24358 27325 I BLK_PIPE: ev=batch_attempt id=e47a95c2cffd wall=1798573172389 mono=104403638 run_attempt=1 round=1 size=20 reason=size oldest_age_ms=366733
+12-30 01:09:37.931 24358 30891 I BLK_PIPE: ev=batch_http id=e47a95c2cffd wall=1798573177931 mono=104409180 code=200 ms=5542 size=20 payload_chars=2580
+12-30 01:09:37.931 24358 27324 I BLK_PIPE: ev=batch_http id=e47a95c2cffd wall=1798573177931 mono=104409180 code=200 ms=5542 size=20 payload_chars=2580
+12-30 01:09:37.932 24358 30891 I BLK_PIPE: ev=http id=e47a95c2cffd wall=1798573177932 mono=104409181 code=201 ms=5542 batched=true
+12-30 01:09:37.932 24358 27324 I BLK_PIPE: ev=http id=e47a95c2cffd wall=1798573177932 mono=104409181 code=201 ms=5542 batched=true
+12-30 01:09:37.932 24358 30891 I BLK_PIPE: ev=http id=77ba5bb0bf51 wall=1798573177932 mono=104409181 code=201 ms=5542 batched=true
+12-30 01:09:37.932 24358 30891 I BLK_PIPE: ev=http id=db60ea61c0d6 wall=1798573177932 mono=104409181 code=201 ms=5542 batched=true
+12-30 01:09:37.932 24358 30891 I BLK_PIPE: ev=http id=c86e8d7baf3b wall=1798573177932 mono=104409181 code=201 ms=5542 batched=true
+12-30 01:09:37.932 24358 30891 I BLK_PIPE: ev=http id=ee79f61a9b11 wall=1798573177932 mono=104409181 code=201 ms=5542 batched=true
+12-30 01:09:37.932 24358 27324 I BLK_PIPE: ev=http id=77ba5bb0bf51 wall=1798573177932 mono=104409181 code=201 ms=5542 batched=true
+12-30 01:09:37.932 24358 27324 I BLK_PIPE: ev=http id=db60ea61c0d6 wall=1798573177932 mono=104409181 code=201 ms=5542 batched=true
+12-30 01:09:37.932 24358 30891 I BLK_PIPE: ev=http id=681d81f63ffb wall=1798573177932 mono=104409181 code=201 ms=5542 batched=true
+12-30 01:09:37.933 24358 27324 I BLK_PIPE: ev=http id=c86e8d7baf3b wall=1798573177932 mono=104409181 code=201 ms=5542 batched=true
+12-30 01:09:37.933 24358 30891 I BLK_PIPE: ev=http id=3aa1bc35c619 wall=1798573177933 mono=104409182 code=201 ms=5542 batched=true
+12-30 01:09:37.933 24358 30891 I BLK_PIPE: ev=http id=2ca107ccb243 wall=1798573177933 mono=104409182 code=201 ms=5542 batched=true
+12-30 01:09:37.933 24358 30891 I BLK_PIPE: ev=http id=ff1c9b88ae4f wall=1798573177933 mono=104409182 code=201 ms=5542 batched=true
+12-30 01:09:37.933 24358 27324 I BLK_PIPE: ev=http id=ee79f61a9b11 wall=1798573177933 mono=104409182 code=201 ms=5542 batched=true
+12-30 01:09:37.933 24358 27324 I BLK_PIPE: ev=http id=681d81f63ffb wall=1798573177933 mono=104409182 code=201 ms=5542 batched=true
+12-30 01:09:37.933 24358 27324 I BLK_PIPE: ev=http id=3aa1bc35c619 wall=1798573177933 mono=104409182 code=201 ms=5542 batched=true
+12-30 01:09:37.933 24358 27324 I BLK_PIPE: ev=http id=2ca107ccb243 wall=1798573177933 mono=104409182 code=201 ms=5542 batched=true
+12-30 01:09:37.933 24358 27324 I BLK_PIPE: ev=http id=ff1c9b88ae4f wall=1798573177933 mono=104409182 code=201 ms=5542 batched=true
+12-30 01:09:37.933 24358 27324 I BLK_PIPE: ev=http id=07bc7ce9933c wall=1798573177933 mono=104409182 code=201 ms=5542 batched=true
+12-30 01:09:37.934 24358 27324 I BLK_PIPE: ev=http id=ebb5c295ff08 wall=1798573177934 mono=104409182 code=201 ms=5542 batched=true
+12-30 01:09:37.934 24358 27324 I BLK_PIPE: ev=http id=3bd68f85af8b wall=1798573177934 mono=104409182 code=201 ms=5542 batched=true
+12-30 01:09:37.934 24358 27324 I BLK_PIPE: ev=http id=dc17aae221de wall=1798573177934 mono=104409183 code=201 ms=5542 batched=true
+12-30 01:09:37.934 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798573177934 mono=104409183 rep=1 idx=20 late_ms=3597
+12-30 01:09:37.934 24358 27324 I BLK_PIPE: ev=http id=66361d9a86d9 wall=1798573177934 mono=104409183 code=201 ms=5542 batched=true
+12-30 01:09:37.934 24358 30891 I BLK_PIPE: ev=http id=07bc7ce9933c wall=1798573177934 mono=104409183 code=201 ms=5542 batched=true
+12-30 01:09:37.934 24358 27324 I BLK_PIPE: ev=http id=809d693d5989 wall=1798573177934 mono=104409183 code=201 ms=5542 batched=true
+12-30 01:09:37.934 24358 27324 I BLK_PIPE: ev=http id=b9e68679e56f wall=1798573177934 mono=104409183 code=201 ms=5542 batched=true
+12-30 01:09:37.934 24358 27324 I BLK_PIPE: ev=http id=938fa1d74cb1 wall=1798573177934 mono=104409183 code=201 ms=5542 batched=true
+12-30 01:09:37.934 24358 30891 I BLK_PIPE: ev=http id=ebb5c295ff08 wall=1798573177934 mono=104409183 code=201 ms=5542 batched=true
+12-30 01:09:37.934 24358 27324 I BLK_PIPE: ev=http id=e7449b7c8e3b wall=1798573177934 mono=104409183 code=201 ms=5542 batched=true
+12-30 01:09:37.934 24358 30891 I BLK_PIPE: ev=http id=3bd68f85af8b wall=1798573177934 mono=104409183 code=201 ms=5542 batched=true
+12-30 01:09:37.934 24358 30891 I BLK_PIPE: ev=http id=dc17aae221de wall=1798573177934 mono=104409183 code=201 ms=5542 batched=true
+12-30 01:09:37.934 24358 30891 I BLK_PIPE: ev=http id=66361d9a86d9 wall=1798573177934 mono=104409183 code=201 ms=5542 batched=true
+12-30 01:09:37.934 24358 24358 I BLK_PIPE: ev=received id=9f3d96a82797 wall=1798573177934 mono=104409183 source=trace body_chars=96
+12-30 01:09:37.935 24358 30891 I BLK_PIPE: ev=http id=809d693d5989 wall=1798573177935 mono=104409183 code=201 ms=5542 batched=true
+12-30 01:09:37.935 24358 27324 I BLK_PIPE: ev=http id=018d570af491 wall=1798573177935 mono=104409184 code=201 ms=5542 batched=true
+12-30 01:09:37.935 24358 27324 I BLK_PIPE: ev=http id=71bf5fb7648f wall=1798573177935 mono=104409184 code=201 ms=5542 batched=true
+12-30 01:09:37.935 24358 30891 I BLK_PIPE: ev=http id=b9e68679e56f wall=1798573177935 mono=104409184 code=201 ms=5542 batched=true
+12-30 01:09:37.935 24358 24358 I BLK_PIPE: ev=filter id=9f3d96a82797 wall=1798573177935 mono=104409184 forward=true
+12-30 01:09:37.935 24358 30891 I BLK_PIPE: ev=http id=938fa1d74cb1 wall=1798573177935 mono=104409184 code=201 ms=5542 batched=true
+12-30 01:09:37.935 24358 30891 I BLK_PIPE: ev=http id=e7449b7c8e3b wall=1798573177935 mono=104409184 code=201 ms=5542 batched=true
+12-30 01:09:37.935 24358 30891 I BLK_PIPE: ev=http id=018d570af491 wall=1798573177935 mono=104409184 code=201 ms=5542 batched=true
+12-30 01:09:37.935 24358 30891 I BLK_PIPE: ev=http id=71bf5fb7648f wall=1798573177935 mono=104409184 code=201 ms=5542 batched=true
+12-30 01:09:37.937 24358 24358 I BLK_PIPE: ev=outboxed id=9f3d96a82797 wall=1798573177937 mono=104409186 pending=1
+12-30 01:09:43.366 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798573183366 mono=104414614 rep=1 idx=21 late_ms=6928
+12-30 01:09:43.366 24358 24358 I BLK_PIPE: ev=received id=d642e1f73c82 wall=1798573183366 mono=104414615 source=trace body_chars=87
+12-30 01:09:43.366 24358 24358 I BLK_PIPE: ev=filter id=d642e1f73c82 wall=1798573183366 mono=104414615 forward=true
+12-30 01:09:43.368 24358 24358 I BLK_PIPE: ev=outboxed id=d642e1f73c82 wall=1798573183368 mono=104414617 pending=2
+12-30 01:09:49.381 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798573189381 mono=104420630 rep=1 idx=22 late_ms=10244
+12-30 01:09:49.382 24358 24358 I BLK_PIPE: ev=received id=959c40acec9a wall=1798573189382 mono=104420631 source=trace body_chars=95
+12-30 01:09:49.383 24358 24358 I BLK_PIPE: ev=filter id=959c40acec9a wall=1798573189383 mono=104420632 forward=true
+12-30 01:09:49.385 24358 24358 I BLK_PIPE: ev=outboxed id=959c40acec9a wall=1798573189385 mono=104420634 pending=3
+12-30 01:09:56.378 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798573196378 mono=104427627 rep=1 idx=23 late_ms=1341
+12-30 01:09:56.379 24358 24358 I BLK_PIPE: ev=received id=8189b01afd94 wall=1798573196379 mono=104427628 source=trace body_chars=97
+12-30 01:09:56.379 24358 24358 I BLK_PIPE: ev=filter id=8189b01afd94 wall=1798573196379 mono=104427628 forward=true
+12-30 01:09:56.383 24358 24358 I BLK_PIPE: ev=outboxed id=8189b01afd94 wall=1798573196383 mono=104427632 pending=4
+12-30 01:10:26.371 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798573226371 mono=104457620 rep=1 idx=24 late_ms=1134
+12-30 01:10:26.371 24358 24358 I BLK_PIPE: ev=received id=35f7829aac8c wall=1798573226371 mono=104457620 source=trace body_chars=100
+12-30 01:10:26.372 24358 24358 I BLK_PIPE: ev=filter id=35f7829aac8c wall=1798573226372 mono=104457621 forward=true
+12-30 01:10:26.374 24358 24358 I BLK_PIPE: ev=outboxed id=35f7829aac8c wall=1798573226374 mono=104457623 pending=5
+12-30 01:10:32.361 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798573232361 mono=104463610 rep=1 idx=25 late_ms=6124
+12-30 01:10:32.361 24358 24358 I BLK_PIPE: ev=received id=f51c5e37770c wall=1798573232361 mono=104463610 source=trace body_chars=85
+12-30 01:10:32.362 24358 24358 I BLK_PIPE: ev=filter id=f51c5e37770c wall=1798573232362 mono=104463610 forward=true
+12-30 01:10:32.363 24358 24358 I BLK_PIPE: ev=outboxed id=f51c5e37770c wall=1798573232363 mono=104463612 pending=6
+12-30 01:10:38.366 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798573238366 mono=104469615 rep=1 idx=26 late_ms=7229
+12-30 01:10:38.367 24358 24358 I BLK_PIPE: ev=received id=46e3e23f0d25 wall=1798573238367 mono=104469616 source=trace body_chars=90
+12-30 01:10:38.367 24358 24358 I BLK_PIPE: ev=filter id=46e3e23f0d25 wall=1798573238367 mono=104469616 forward=true
+12-30 01:10:38.376 24358 24358 I BLK_PIPE: ev=outboxed id=46e3e23f0d25 wall=1798573238376 mono=104469625 pending=7
+12-30 01:10:49.347 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798573249347 mono=104480595 rep=1 idx=27 late_ms=9
+12-30 01:10:49.348 24358 24358 I BLK_PIPE: ev=received id=51c4d377d786 wall=1798573249348 mono=104480597 source=trace body_chars=99
+12-30 01:10:49.348 24358 24358 I BLK_PIPE: ev=filter id=51c4d377d786 wall=1798573249348 mono=104480597 forward=true
+12-30 01:10:49.352 24358 24358 I BLK_PIPE: ev=outboxed id=51c4d377d786 wall=1798573249352 mono=104480601 pending=8
+12-30 01:12:25.369 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798573345369 mono=104576618 rep=1 idx=28 late_ms=1332
+12-30 01:12:25.370 24358 24358 I BLK_PIPE: ev=received id=03f901fc28b6 wall=1798573345370 mono=104576619 source=trace body_chars=89
+12-30 01:12:25.370 24358 24358 I BLK_PIPE: ev=filter id=03f901fc28b6 wall=1798573345370 mono=104576619 forward=true
+12-30 01:12:25.374 24358 24358 I BLK_PIPE: ev=outboxed id=03f901fc28b6 wall=1798573345374 mono=104576623 pending=9
+12-30 01:13:14.371 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798573394371 mono=104625620 rep=1 idx=29 late_ms=1534
+12-30 01:13:14.371 24358 24358 I BLK_PIPE: ev=received id=2625bbc9ba5a wall=1798573394371 mono=104625620 source=trace body_chars=98
+12-30 01:13:14.372 24358 24358 I BLK_PIPE: ev=filter id=2625bbc9ba5a wall=1798573394372 mono=104625620 forward=true
+12-30 01:13:14.375 24358 24358 I BLK_PIPE: ev=outboxed id=2625bbc9ba5a wall=1798573394375 mono=104625624 pending=10
+12-30 01:13:52.366 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798573432366 mono=104663615 rep=1 idx=30 late_ms=929
+12-30 01:13:52.367 24358 24358 I BLK_PIPE: ev=received id=672802bedbde wall=1798573432367 mono=104663616 source=trace body_chars=98
+12-30 01:13:52.367 24358 24358 I BLK_PIPE: ev=filter id=672802bedbde wall=1798573432367 mono=104663616 forward=true
+12-30 01:13:52.371 24358 24358 I BLK_PIPE: ev=outboxed id=672802bedbde wall=1798573432371 mono=104663620 pending=11
+12-30 01:14:00.365 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798573440365 mono=104671613 rep=1 idx=31 late_ms=1027
+12-30 01:14:00.365 24358 24358 I BLK_PIPE: ev=received id=1ef502acbc31 wall=1798573440365 mono=104671614 source=trace body_chars=99
+12-30 01:14:00.365 24358 24358 I BLK_PIPE: ev=filter id=1ef502acbc31 wall=1798573440365 mono=104671614 forward=true
+12-30 01:14:00.368 24358 24358 I BLK_PIPE: ev=outboxed id=1ef502acbc31 wall=1798573440368 mono=104671617 pending=12
+12-30 01:14:11.365 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798573451365 mono=104682613 rep=1 idx=32 late_ms=1627
+12-30 01:14:11.365 24358 24358 I BLK_PIPE: ev=received id=470de68c6d49 wall=1798573451365 mono=104682614 source=trace body_chars=74
+12-30 01:14:11.365 24358 24358 I BLK_PIPE: ev=filter id=470de68c6d49 wall=1798573451365 mono=104682614 forward=true
+12-30 01:14:11.367 24358 24358 I BLK_PIPE: ev=outboxed id=470de68c6d49 wall=1798573451367 mono=104682616 pending=13
+12-30 01:14:17.366 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798573457366 mono=104688615 rep=1 idx=33 late_ms=6629
+12-30 01:14:17.367 24358 24358 I BLK_PIPE: ev=received id=8c75fe0a7ee1 wall=1798573457367 mono=104688616 source=trace body_chars=94
+12-30 01:14:17.367 24358 24358 I BLK_PIPE: ev=filter id=8c75fe0a7ee1 wall=1798573457367 mono=104688616 forward=true
+12-30 01:14:17.370 24358 24358 I BLK_PIPE: ev=outboxed id=8c75fe0a7ee1 wall=1798573457370 mono=104688619 pending=14
+12-30 01:14:23.375 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798573463375 mono=104694623 rep=1 idx=34 late_ms=1737
+12-30 01:14:23.375 24358 24358 I BLK_PIPE: ev=received id=692708aa080e wall=1798573463375 mono=104694624 source=trace body_chars=84
+12-30 01:14:23.376 24358 24358 I BLK_PIPE: ev=filter id=692708aa080e wall=1798573463376 mono=104694625 forward=true
+12-30 01:14:23.378 24358 24358 I BLK_PIPE: ev=outboxed id=692708aa080e wall=1798573463378 mono=104694627 pending=15
+12-30 01:14:35.366 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798573475366 mono=104706614 rep=1 idx=35 late_ms=1528
+12-30 01:14:35.366 24358 24358 I BLK_PIPE: ev=received id=633129444aa0 wall=1798573475366 mono=104706615 source=trace body_chars=71
+12-30 01:14:35.366 24358 24358 I BLK_PIPE: ev=filter id=633129444aa0 wall=1798573475366 mono=104706615 forward=true
+12-30 01:14:35.368 24358 24358 I BLK_PIPE: ev=outboxed id=633129444aa0 wall=1798573475368 mono=104706617 pending=16
+12-30 01:14:40.811 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798573480811 mono=104712060 rep=1 idx=36 late_ms=5374
+12-30 01:14:40.811 24358 24358 I BLK_PIPE: ev=received id=cf1661b9020e wall=1798573480811 mono=104712060 source=trace body_chars=89
+12-30 01:14:40.812 24358 24358 I BLK_PIPE: ev=filter id=cf1661b9020e wall=1798573480812 mono=104712060 forward=true
+12-30 01:14:40.813 24358 24358 I BLK_PIPE: ev=outboxed id=cf1661b9020e wall=1798573480813 mono=104712062 pending=17
+12-30 01:14:45.825 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798573485825 mono=104717074 rep=1 idx=37 late_ms=1787
+12-30 01:14:45.827 24358 24358 I BLK_PIPE: ev=received id=b6038497f8c8 wall=1798573485827 mono=104717076 source=trace body_chars=64
+12-30 01:14:45.827 24358 24358 I BLK_PIPE: ev=filter id=b6038497f8c8 wall=1798573485827 mono=104717076 forward=true
+12-30 01:14:45.835 24358 24358 I BLK_PIPE: ev=outboxed id=b6038497f8c8 wall=1798573485835 mono=104717084 pending=18
+12-30 01:15:07.362 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798573507362 mono=104738611 rep=1 idx=38 late_ms=825
+12-30 01:15:07.363 24358 24358 I BLK_PIPE: ev=received id=413b97d51dea wall=1798573507363 mono=104738612 source=trace body_chars=81
+12-30 01:15:07.363 24358 24358 I BLK_PIPE: ev=filter id=413b97d51dea wall=1798573507363 mono=104738612 forward=true
+12-30 01:15:07.365 24358 24358 I BLK_PIPE: ev=outboxed id=413b97d51dea wall=1798573507365 mono=104738614 pending=19
+12-30 01:15:39.364 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798573539364 mono=104770613 rep=1 idx=39 late_ms=1227
+12-30 01:15:39.365 24358 24358 I BLK_PIPE: ev=received id=e5326cc4d858 wall=1798573539365 mono=104770614 source=trace body_chars=76
+12-30 01:15:39.365 24358 24358 I BLK_PIPE: ev=filter id=e5326cc4d858 wall=1798573539365 mono=104770614 forward=true
+12-30 01:15:39.367 24358 24358 I BLK_PIPE: ev=outboxed id=e5326cc4d858 wall=1798573539367 mono=104770616 pending=20
+12-30 01:15:39.386 24358 27324 I BLK_PIPE: ev=batch_attempt id=9f3d96a82797 wall=1798573539386 mono=104770635 run_attempt=1 round=1 size=20 reason=size oldest_age_ms=361451
+12-30 01:15:39.386 24358 30891 I BLK_PIPE: ev=batch_attempt id=9f3d96a82797 wall=1798573539386 mono=104770635 run_attempt=1 round=1 size=20 reason=window oldest_age_ms=361451
+12-30 01:15:44.946 24358 27325 I BLK_PIPE: ev=batch_http id=9f3d96a82797 wall=1798573544946 mono=104776195 code=200 ms=5560 size=20 payload_chars=2494
+12-30 01:15:44.946 24358 27325 I BLK_PIPE: ev=http id=9f3d96a82797 wall=1798573544946 mono=104776195 code=201 ms=5560 batched=true
+12-30 01:15:44.946 24358 27325 I BLK_PIPE: ev=http id=d642e1f73c82 wall=1798573544946 mono=104776195 code=201 ms=5560 batched=true
+12-30 01:15:44.946 24358 27325 I BLK_PIPE: ev=http id=959c40acec9a wall=1798573544946 mono=104776195 code=201 ms=5560 batched=true
+12-30 01:15:44.946 24358 27325 I BLK_PIPE: ev=http id=8189b01afd94 wall=1798573544946 mono=104776195 code=201 ms=5560 batched=true
+12-30 01:15:44.946 24358 27325 I BLK_PIPE: ev=http id=35f7829aac8c wall=1798573544946 mono=104776195 code=201 ms=5560 batched=true
+12-30 01:15:44.946 24358 27325 I BLK_PIPE: ev=http id=f51c5e37770c wall=1798573544946 mono=104776195 code=201 ms=5560 batched=true
+12-30 01:15:44.947 24358 27325 I BLK_PIPE: ev=http id=46e3e23f0d25 wall=1798573544947 mono=104776195 code=201 ms=5560 batched=true
+12-30 01:15:44.947 24358 27325 I BLK_PIPE: ev=http id=51c4d377d786 wall=1798573544947 mono=104776196 code=201 ms=5560 batched=true
+12-30 01:15:44.947 24358 27325 I BLK_PIPE: ev=http id=03f901fc28b6 wall=1798573544947 mono=104776196 code=201 ms=5560 batched=true
+12-30 01:15:44.947 24358 27325 I BLK_PIPE: ev=http id=2625bbc9ba5a wall=1798573544947 mono=104776196 code=201 ms=5560 batched=true
+12-30 01:15:44.947 24358 27325 I BLK_PIPE: ev=http id=672802bedbde wall=1798573544947 mono=104776196 code=201 ms=5560 batched=true
+12-30 01:15:44.947 24358 27325 I BLK_PIPE: ev=http id=1ef502acbc31 wall=1798573544947 mono=104776196 code=201 ms=5560 batched=true
+12-30 01:15:44.947 24358 27325 I BLK_PIPE: ev=http id=470de68c6d49 wall=1798573544947 mono=104776196 code=201 ms=5560 batched=true
+12-30 01:15:44.947 24358 27325 I BLK_PIPE: ev=http id=8c75fe0a7ee1 wall=1798573544947 mono=104776196 code=201 ms=5560 batched=true
+12-30 01:15:44.947 24358 27325 I BLK_PIPE: ev=http id=692708aa080e wall=1798573544947 mono=104776196 code=201 ms=5560 batched=true
+12-30 01:15:44.947 24358 27325 I BLK_PIPE: ev=http id=633129444aa0 wall=1798573544947 mono=104776196 code=201 ms=5560 batched=true
+12-30 01:15:44.947 24358 27325 I BLK_PIPE: ev=http id=cf1661b9020e wall=1798573544947 mono=104776196 code=201 ms=5560 batched=true
+12-30 01:15:44.947 24358 27325 I BLK_PIPE: ev=http id=b6038497f8c8 wall=1798573544947 mono=104776196 code=201 ms=5560 batched=true
+12-30 01:15:44.947 24358 27325 I BLK_PIPE: ev=http id=413b97d51dea wall=1798573544947 mono=104776196 code=201 ms=5560 batched=true
+12-30 01:15:44.947 24358 27325 I BLK_PIPE: ev=http id=e5326cc4d858 wall=1798573544947 mono=104776196 code=201 ms=5560 batched=true
+12-30 01:15:45.033 24358 27325 I BLK_PIPE: ev=batch_http id=9f3d96a82797 wall=1798573545033 mono=104776282 code=200 ms=5645 size=20 payload_chars=2494
+12-30 01:15:45.033 24358 27325 I BLK_PIPE: ev=http id=9f3d96a82797 wall=1798573545033 mono=104776282 code=201 ms=5645 batched=true
+12-30 01:15:45.034 24358 27325 I BLK_PIPE: ev=http id=d642e1f73c82 wall=1798573545034 mono=104776283 code=201 ms=5645 batched=true
+12-30 01:15:45.034 24358 27325 I BLK_PIPE: ev=http id=959c40acec9a wall=1798573545034 mono=104776283 code=201 ms=5645 batched=true
+12-30 01:15:45.034 24358 27325 I BLK_PIPE: ev=http id=8189b01afd94 wall=1798573545034 mono=104776283 code=201 ms=5645 batched=true
+12-30 01:15:45.035 24358 27325 I BLK_PIPE: ev=http id=35f7829aac8c wall=1798573545035 mono=104776284 code=201 ms=5645 batched=true
+12-30 01:15:45.035 24358 27325 I BLK_PIPE: ev=http id=f51c5e37770c wall=1798573545035 mono=104776284 code=201 ms=5645 batched=true
+12-30 01:15:45.035 24358 27325 I BLK_PIPE: ev=http id=46e3e23f0d25 wall=1798573545035 mono=104776284 code=201 ms=5645 batched=true
+12-30 01:15:45.035 24358 27325 I BLK_PIPE: ev=http id=51c4d377d786 wall=1798573545035 mono=104776284 code=201 ms=5645 batched=true
+12-30 01:15:45.036 24358 27325 I BLK_PIPE: ev=http id=03f901fc28b6 wall=1798573545036 mono=104776285 code=201 ms=5645 batched=true
+12-30 01:15:45.036 24358 27325 I BLK_PIPE: ev=http id=2625bbc9ba5a wall=1798573545036 mono=104776285 code=201 ms=5645 batched=true
+12-30 01:15:45.036 24358 27325 I BLK_PIPE: ev=http id=672802bedbde wall=1798573545036 mono=104776285 code=201 ms=5645 batched=true
+12-30 01:15:45.037 24358 27325 I BLK_PIPE: ev=http id=1ef502acbc31 wall=1798573545037 mono=104776286 code=201 ms=5645 batched=true
+12-30 01:15:45.037 24358 27325 I BLK_PIPE: ev=http id=470de68c6d49 wall=1798573545037 mono=104776286 code=201 ms=5645 batched=true
+12-30 01:15:45.037 24358 27325 I BLK_PIPE: ev=http id=8c75fe0a7ee1 wall=1798573545037 mono=104776286 code=201 ms=5645 batched=true
+12-30 01:15:45.038 24358 27325 I BLK_PIPE: ev=http id=692708aa080e wall=1798573545038 mono=104776286 code=201 ms=5645 batched=true
+12-30 01:15:45.038 24358 27325 I BLK_PIPE: ev=http id=633129444aa0 wall=1798573545038 mono=104776287 code=201 ms=5645 batched=true
+12-30 01:15:45.038 24358 27325 I BLK_PIPE: ev=http id=cf1661b9020e wall=1798573545038 mono=104776287 code=201 ms=5645 batched=true
+12-30 01:15:45.038 24358 27325 I BLK_PIPE: ev=http id=b6038497f8c8 wall=1798573545038 mono=104776287 code=201 ms=5645 batched=true
+12-30 01:15:45.039 24358 27325 I BLK_PIPE: ev=http id=413b97d51dea wall=1798573545039 mono=104776288 code=201 ms=5645 batched=true
+12-30 01:15:45.039 24358 27325 I BLK_PIPE: ev=http id=e5326cc4d858 wall=1798573545039 mono=104776288 code=201 ms=5645 batched=true
+12-30 01:18:13.353 24358 24358 I BLK_PIPE: ev=trace_rep_start id=- wall=1798573693353 mono=104924602 rep=2
+12-30 01:18:13.354 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798573693354 mono=104924602 rep=2 idx=0 late_ms=216
+12-30 01:18:13.354 24358 24358 I BLK_PIPE: ev=received id=bf2f858d1fea wall=1798573693354 mono=104924603 source=trace body_chars=97
+12-30 01:18:13.354 24358 24358 I BLK_PIPE: ev=filter id=bf2f858d1fea wall=1798573693354 mono=104924603 forward=true
+12-30 01:18:13.359 24358 24358 I BLK_PIPE: ev=outboxed id=bf2f858d1fea wall=1798573693359 mono=104924608 pending=1
+12-30 01:18:19.356 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798573699356 mono=104930605 rep=2 idx=1 late_ms=5619
+12-30 01:18:19.357 24358 24358 I BLK_PIPE: ev=received id=57ffad708bbb wall=1798573699357 mono=104930606 source=trace body_chars=107
+12-30 01:18:19.357 24358 24358 I BLK_PIPE: ev=filter id=57ffad708bbb wall=1798573699357 mono=104930606 forward=true
+12-30 01:18:19.359 24358 24358 I BLK_PIPE: ev=outboxed id=57ffad708bbb wall=1798573699359 mono=104930608 pending=2
+12-30 01:18:41.365 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798573721365 mono=104952614 rep=2 idx=2 late_ms=929
+12-30 01:18:41.366 24358 24358 I BLK_PIPE: ev=received id=7e95093d2437 wall=1798573721366 mono=104952615 source=trace body_chars=88
+12-30 01:18:41.366 24358 24358 I BLK_PIPE: ev=filter id=7e95093d2437 wall=1798573721366 mono=104952615 forward=true
+12-30 01:18:41.368 24358 24358 I BLK_PIPE: ev=outboxed id=7e95093d2437 wall=1798573721368 mono=104952617 pending=3
+12-30 01:19:19.358 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798573759358 mono=104990606 rep=2 idx=3 late_ms=1620
+12-30 01:19:19.358 24358 24358 I BLK_PIPE: ev=received id=b65b246070e8 wall=1798573759358 mono=104990607 source=trace body_chars=110
+12-30 01:19:19.359 24358 24358 I BLK_PIPE: ev=filter id=b65b246070e8 wall=1798573759359 mono=104990607 forward=true
+12-30 01:19:19.360 24358 24358 I BLK_PIPE: ev=outboxed id=b65b246070e8 wall=1798573759360 mono=104990609 pending=4
+12-30 01:19:34.357 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798573774357 mono=105005606 rep=2 idx=4 late_ms=1220
+12-30 01:19:34.358 24358 24358 I BLK_PIPE: ev=received id=68caf9cd1a7a wall=1798573774358 mono=105005607 source=trace body_chars=71
+12-30 01:19:34.358 24358 24358 I BLK_PIPE: ev=filter id=68caf9cd1a7a wall=1798573774358 mono=105005607 forward=true
+12-30 01:19:34.360 24358 24358 I BLK_PIPE: ev=outboxed id=68caf9cd1a7a wall=1798573774360 mono=105005609 pending=5
+12-30 01:19:48.359 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798573788359 mono=105019608 rep=2 idx=5 late_ms=1022
+12-30 01:19:48.360 24358 24358 I BLK_PIPE: ev=received id=47d29b1f9474 wall=1798573788360 mono=105019609 source=trace body_chars=78
+12-30 01:19:48.360 24358 24358 I BLK_PIPE: ev=filter id=47d29b1f9474 wall=1798573788360 mono=105019609 forward=true
+12-30 01:19:48.361 24358 24358 I BLK_PIPE: ev=outboxed id=47d29b1f9474 wall=1798573788361 mono=105019610 pending=6
+12-30 01:20:09.363 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798573809363 mono=105040612 rep=2 idx=6 late_ms=1326
+12-30 01:20:09.364 24358 24358 I BLK_PIPE: ev=received id=84f4fb7ccc3e wall=1798573809364 mono=105040612 source=trace body_chars=140
+12-30 01:20:09.364 24358 24358 I BLK_PIPE: ev=filter id=84f4fb7ccc3e wall=1798573809364 mono=105040613 forward=true
+12-30 01:20:09.365 24358 24358 I BLK_PIPE: ev=outboxed id=84f4fb7ccc3e wall=1798573809365 mono=105040614 pending=7
+12-30 01:20:21.366 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798573821366 mono=105052615 rep=2 idx=7 late_ms=829
+12-30 01:20:21.366 24358 24358 I BLK_PIPE: ev=received id=7849e32de697 wall=1798573821366 mono=105052615 source=trace body_chars=74
+12-30 01:20:21.366 24358 24358 I BLK_PIPE: ev=filter id=7849e32de697 wall=1798573821366 mono=105052615 forward=true
+12-30 01:20:21.368 24358 24358 I BLK_PIPE: ev=outboxed id=7849e32de697 wall=1798573821368 mono=105052617 pending=8
+12-30 01:20:43.355 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798573843355 mono=105074604 rep=2 idx=8 late_ms=1418
+12-30 01:20:43.356 24358 24358 I BLK_PIPE: ev=received id=fc45b377e3d2 wall=1798573843356 mono=105074605 source=trace body_chars=90
+12-30 01:20:43.356 24358 24358 I BLK_PIPE: ev=filter id=fc45b377e3d2 wall=1798573843356 mono=105074605 forward=true
+12-30 01:20:43.357 24358 24358 I BLK_PIPE: ev=outboxed id=fc45b377e3d2 wall=1798573843357 mono=105074606 pending=9
+12-30 01:20:50.354 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798573850354 mono=105081602 rep=2 idx=9 late_ms=916
+12-30 01:20:50.354 24358 24358 I BLK_PIPE: ev=received id=20b3b453c4bc wall=1798573850354 mono=105081603 source=trace body_chars=94
+12-30 01:20:50.354 24358 24358 I BLK_PIPE: ev=filter id=20b3b453c4bc wall=1798573850354 mono=105081603 forward=true
+12-30 01:20:50.356 24358 24358 I BLK_PIPE: ev=outboxed id=20b3b453c4bc wall=1798573850356 mono=105081605 pending=10
+12-30 01:20:58.353 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798573858353 mono=105089602 rep=2 idx=10 late_ms=1216
+12-30 01:20:58.353 24358 24358 I BLK_PIPE: ev=received id=f9c531305dae wall=1798573858353 mono=105089602 source=trace body_chars=68
+12-30 01:20:58.354 24358 24358 I BLK_PIPE: ev=filter id=f9c531305dae wall=1798573858354 mono=105089603 forward=true
+12-30 01:20:58.355 24358 24358 I BLK_PIPE: ev=outboxed id=f9c531305dae wall=1798573858355 mono=105089604 pending=11
+12-30 01:21:19.047 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798573879047 mono=105110296 rep=2 idx=11 late_ms=10
+12-30 01:21:19.048 24358 24358 I BLK_PIPE: ev=received id=157250827748 wall=1798573879048 mono=105110297 source=trace body_chars=138
+12-30 01:21:19.049 24358 24358 I BLK_PIPE: ev=filter id=157250827748 wall=1798573879049 mono=105110298 forward=true
+12-30 01:21:19.056 24358 24358 I BLK_PIPE: ev=outboxed id=157250827748 wall=1798573879056 mono=105110305 pending=12
+12-30 01:21:32.350 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798573892350 mono=105123599 rep=2 idx=12 late_ms=1913
+12-30 01:21:32.351 24358 24358 I BLK_PIPE: ev=received id=6e2835cb967c wall=1798573892351 mono=105123600 source=trace body_chars=75
+12-30 01:21:32.351 24358 24358 I BLK_PIPE: ev=filter id=6e2835cb967c wall=1798573892351 mono=105123600 forward=true
+12-30 01:21:32.352 24358 24358 I BLK_PIPE: ev=outboxed id=6e2835cb967c wall=1798573892352 mono=105123601 pending=13
+12-30 01:21:55.354 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798573915354 mono=105146602 rep=2 idx=13 late_ms=1317
+12-30 01:21:55.354 24358 24358 I BLK_PIPE: ev=received id=3db4935428a0 wall=1798573915354 mono=105146603 source=trace body_chars=95
+12-30 01:21:55.354 24358 24358 I BLK_PIPE: ev=filter id=3db4935428a0 wall=1798573915354 mono=105146603 forward=true
+12-30 01:21:55.355 24358 24358 I BLK_PIPE: ev=outboxed id=3db4935428a0 wall=1798573915355 mono=105146604 pending=14
+12-30 01:22:01.365 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798573921365 mono=105152614 rep=2 idx=14 late_ms=6228
+12-30 01:22:01.366 24358 24358 I BLK_PIPE: ev=received id=1eb3342d9b63 wall=1798573921366 mono=105152615 source=trace body_chars=61
+12-30 01:22:01.366 24358 24358 I BLK_PIPE: ev=filter id=1eb3342d9b63 wall=1798573921366 mono=105152615 forward=true
+12-30 01:22:01.368 24358 24358 I BLK_PIPE: ev=outboxed id=1eb3342d9b63 wall=1798573921368 mono=105152617 pending=15
+12-30 01:22:56.347 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798573976347 mono=105207596 rep=2 idx=15 late_ms=810
+12-30 01:22:56.348 24358 24358 I BLK_PIPE: ev=received id=a03f881fd022 wall=1798573976348 mono=105207596 source=trace body_chars=96
+12-30 01:22:56.348 24358 24358 I BLK_PIPE: ev=filter id=a03f881fd022 wall=1798573976348 mono=105207597 forward=true
+12-30 01:22:56.349 24358 24358 I BLK_PIPE: ev=outboxed id=a03f881fd022 wall=1798573976349 mono=105207598 pending=16
+12-30 01:23:02.352 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798573982352 mono=105213601 rep=2 idx=16 late_ms=2415
+12-30 01:23:02.352 24358 24358 I BLK_PIPE: ev=received id=3dadc6640860 wall=1798573982352 mono=105213601 source=trace body_chars=86
+12-30 01:23:02.353 24358 24358 I BLK_PIPE: ev=filter id=3dadc6640860 wall=1798573982353 mono=105213601 forward=true
+12-30 01:23:02.354 24358 24358 I BLK_PIPE: ev=outboxed id=3dadc6640860 wall=1798573982354 mono=105213603 pending=17
+12-30 01:23:20.356 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798574000356 mono=105231605 rep=2 idx=17 late_ms=919
+12-30 01:23:20.357 24358 24358 I BLK_PIPE: ev=received id=8295a0ccb2f7 wall=1798574000357 mono=105231606 source=trace body_chars=98
+12-30 01:23:20.357 24358 24358 I BLK_PIPE: ev=filter id=8295a0ccb2f7 wall=1798574000357 mono=105231606 forward=true
+12-30 01:23:20.358 24358 24358 I BLK_PIPE: ev=outboxed id=8295a0ccb2f7 wall=1798574000358 mono=105231607 pending=18
+12-30 01:24:00.364 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798574040364 mono=105271613 rep=2 idx=18 late_ms=527
+12-30 01:24:00.365 24358 24358 I BLK_PIPE: ev=received id=410165aec982 wall=1798574040365 mono=105271614 source=trace body_chars=102
+12-30 01:24:00.365 24358 24358 I BLK_PIPE: ev=filter id=410165aec982 wall=1798574040365 mono=105271614 forward=true
+12-30 01:24:00.367 24358 24358 I BLK_PIPE: ev=outboxed id=410165aec982 wall=1798574040367 mono=105271615 pending=19
+12-30 01:24:19.363 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798574059363 mono=105290612 rep=2 idx=19 late_ms=926
+12-30 01:24:19.364 24358 24358 I BLK_PIPE: ev=received id=610d4711fe5b wall=1798574059364 mono=105290613 source=trace body_chars=81
+12-30 01:24:19.364 24358 24358 I BLK_PIPE: ev=filter id=610d4711fe5b wall=1798574059364 mono=105290613 forward=true
+12-30 01:24:19.366 24358 24358 I BLK_PIPE: ev=outboxed id=610d4711fe5b wall=1798574059366 mono=105290615 pending=20
+12-30 01:24:19.392 24358 30890 I BLK_PIPE: ev=batch_attempt id=bf2f858d1fea wall=1798574059392 mono=105290641 run_attempt=1 round=1 size=20 reason=leftover oldest_age_ms=366037
+12-30 01:24:19.393 24358 27325 I BLK_PIPE: ev=batch_attempt id=bf2f858d1fea wall=1798574059393 mono=105290642 run_attempt=1 round=1 size=20 reason=size oldest_age_ms=366038
+12-30 01:24:24.371 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798574064371 mono=105295620 rep=2 idx=20 late_ms=2534
+12-30 01:24:24.372 24358 24358 I BLK_PIPE: ev=received id=7bada6baa958 wall=1798574064372 mono=105295621 source=trace body_chars=96
+12-30 01:24:24.372 24358 24358 I BLK_PIPE: ev=filter id=7bada6baa958 wall=1798574064372 mono=105295621 forward=true
+12-30 01:24:24.374 24358 24358 I BLK_PIPE: ev=outboxed id=7bada6baa958 wall=1798574064374 mono=105295622 pending=21
+12-30 01:24:24.542 24358 27325 I BLK_PIPE: ev=batch_http id=bf2f858d1fea wall=1798574064542 mono=105295790 code=200 ms=5149 size=20 payload_chars=2581
+12-30 01:24:24.542 24358 27325 I BLK_PIPE: ev=http id=bf2f858d1fea wall=1798574064542 mono=105295791 code=201 ms=5149 batched=true
+12-30 01:24:24.542 24358 27325 I BLK_PIPE: ev=http id=57ffad708bbb wall=1798574064542 mono=105295791 code=201 ms=5149 batched=true
+12-30 01:24:24.542 24358 27325 I BLK_PIPE: ev=http id=7e95093d2437 wall=1798574064542 mono=105295791 code=201 ms=5149 batched=true
+12-30 01:24:24.542 24358 27325 I BLK_PIPE: ev=http id=b65b246070e8 wall=1798574064542 mono=105295791 code=201 ms=5149 batched=true
+12-30 01:24:24.542 24358 27325 I BLK_PIPE: ev=http id=68caf9cd1a7a wall=1798574064542 mono=105295791 code=201 ms=5149 batched=true
+12-30 01:24:24.542 24358 27325 I BLK_PIPE: ev=http id=47d29b1f9474 wall=1798574064542 mono=105295791 code=201 ms=5149 batched=true
+12-30 01:24:24.542 24358 27325 I BLK_PIPE: ev=http id=84f4fb7ccc3e wall=1798574064542 mono=105295791 code=201 ms=5149 batched=true
+12-30 01:24:24.542 24358 27325 I BLK_PIPE: ev=http id=7849e32de697 wall=1798574064542 mono=105295791 code=201 ms=5149 batched=true
+12-30 01:24:24.542 24358 27325 I BLK_PIPE: ev=http id=fc45b377e3d2 wall=1798574064542 mono=105295791 code=201 ms=5149 batched=true
+12-30 01:24:24.542 24358 27325 I BLK_PIPE: ev=http id=20b3b453c4bc wall=1798574064542 mono=105295791 code=201 ms=5149 batched=true
+12-30 01:24:24.543 24358 27325 I BLK_PIPE: ev=http id=f9c531305dae wall=1798574064543 mono=105295791 code=201 ms=5149 batched=true
+12-30 01:24:24.543 24358 27325 I BLK_PIPE: ev=http id=157250827748 wall=1798574064543 mono=105295791 code=201 ms=5149 batched=true
+12-30 01:24:24.543 24358 27325 I BLK_PIPE: ev=http id=6e2835cb967c wall=1798574064543 mono=105295792 code=201 ms=5149 batched=true
+12-30 01:24:24.543 24358 27325 I BLK_PIPE: ev=http id=3db4935428a0 wall=1798574064543 mono=105295792 code=201 ms=5149 batched=true
+12-30 01:24:24.543 24358 27325 I BLK_PIPE: ev=http id=1eb3342d9b63 wall=1798574064543 mono=105295792 code=201 ms=5149 batched=true
+12-30 01:24:24.543 24358 27325 I BLK_PIPE: ev=http id=a03f881fd022 wall=1798574064543 mono=105295792 code=201 ms=5149 batched=true
+12-30 01:24:24.543 24358 27325 I BLK_PIPE: ev=http id=3dadc6640860 wall=1798574064543 mono=105295792 code=201 ms=5149 batched=true
+12-30 01:24:24.543 24358 27325 I BLK_PIPE: ev=http id=8295a0ccb2f7 wall=1798574064543 mono=105295792 code=201 ms=5149 batched=true
+12-30 01:24:24.543 24358 27325 I BLK_PIPE: ev=http id=410165aec982 wall=1798574064543 mono=105295792 code=201 ms=5149 batched=true
+12-30 01:24:24.543 24358 27325 I BLK_PIPE: ev=http id=610d4711fe5b wall=1798574064543 mono=105295792 code=201 ms=5149 batched=true
+12-30 01:24:24.604 24358 27325 I BLK_PIPE: ev=batch_http id=bf2f858d1fea wall=1798574064604 mono=105295853 code=200 ms=5211 size=20 payload_chars=2581
+12-30 01:24:24.604 24358 27325 I BLK_PIPE: ev=http id=bf2f858d1fea wall=1798574064604 mono=105295853 code=201 ms=5211 batched=true
+12-30 01:24:24.604 24358 27325 I BLK_PIPE: ev=http id=57ffad708bbb wall=1798574064604 mono=105295853 code=201 ms=5211 batched=true
+12-30 01:24:24.604 24358 27325 I BLK_PIPE: ev=http id=7e95093d2437 wall=1798574064604 mono=105295853 code=201 ms=5211 batched=true
+12-30 01:24:24.604 24358 27325 I BLK_PIPE: ev=http id=b65b246070e8 wall=1798574064604 mono=105295853 code=201 ms=5211 batched=true
+12-30 01:24:24.604 24358 27325 I BLK_PIPE: ev=http id=68caf9cd1a7a wall=1798574064604 mono=105295853 code=201 ms=5211 batched=true
+12-30 01:24:24.604 24358 27325 I BLK_PIPE: ev=http id=47d29b1f9474 wall=1798574064604 mono=105295853 code=201 ms=5211 batched=true
+12-30 01:24:24.605 24358 27325 I BLK_PIPE: ev=http id=84f4fb7ccc3e wall=1798574064605 mono=105295853 code=201 ms=5211 batched=true
+12-30 01:24:24.605 24358 27325 I BLK_PIPE: ev=http id=7849e32de697 wall=1798574064605 mono=105295854 code=201 ms=5211 batched=true
+12-30 01:24:24.605 24358 27325 I BLK_PIPE: ev=http id=fc45b377e3d2 wall=1798574064605 mono=105295854 code=201 ms=5211 batched=true
+12-30 01:24:24.605 24358 27325 I BLK_PIPE: ev=http id=20b3b453c4bc wall=1798574064605 mono=105295854 code=201 ms=5211 batched=true
+12-30 01:24:24.605 24358 27325 I BLK_PIPE: ev=http id=f9c531305dae wall=1798574064605 mono=105295854 code=201 ms=5211 batched=true
+12-30 01:24:24.605 24358 27325 I BLK_PIPE: ev=http id=157250827748 wall=1798574064605 mono=105295854 code=201 ms=5211 batched=true
+12-30 01:24:24.605 24358 27325 I BLK_PIPE: ev=http id=6e2835cb967c wall=1798574064605 mono=105295854 code=201 ms=5211 batched=true
+12-30 01:24:24.605 24358 27325 I BLK_PIPE: ev=http id=3db4935428a0 wall=1798574064605 mono=105295854 code=201 ms=5211 batched=true
+12-30 01:24:24.605 24358 27325 I BLK_PIPE: ev=http id=1eb3342d9b63 wall=1798574064605 mono=105295854 code=201 ms=5211 batched=true
+12-30 01:24:24.605 24358 27325 I BLK_PIPE: ev=http id=a03f881fd022 wall=1798574064605 mono=105295854 code=201 ms=5211 batched=true
+12-30 01:24:24.605 24358 27325 I BLK_PIPE: ev=http id=3dadc6640860 wall=1798574064605 mono=105295854 code=201 ms=5211 batched=true
+12-30 01:24:24.605 24358 27325 I BLK_PIPE: ev=http id=8295a0ccb2f7 wall=1798574064605 mono=105295854 code=201 ms=5211 batched=true
+12-30 01:24:24.605 24358 27325 I BLK_PIPE: ev=http id=410165aec982 wall=1798574064605 mono=105295854 code=201 ms=5211 batched=true
+12-30 01:24:24.605 24358 27325 I BLK_PIPE: ev=http id=610d4711fe5b wall=1798574064605 mono=105295854 code=201 ms=5211 batched=true
+12-30 01:24:29.379 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798574069379 mono=105300628 rep=2 idx=21 late_ms=5442
+12-30 01:24:29.380 24358 24358 I BLK_PIPE: ev=received id=40a1cb74df20 wall=1798574069380 mono=105300629 source=trace body_chars=87
+12-30 01:24:29.381 24358 24358 I BLK_PIPE: ev=filter id=40a1cb74df20 wall=1798574069381 mono=105300630 forward=true
+12-30 01:24:29.382 24358 24358 I BLK_PIPE: ev=outboxed id=40a1cb74df20 wall=1798574069382 mono=105300631 pending=2
+12-30 01:24:35.349 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798574075349 mono=105306598 rep=2 idx=22 late_ms=8712
+12-30 01:24:35.350 24358 24358 I BLK_PIPE: ev=received id=19480a8eaa74 wall=1798574075350 mono=105306599 source=trace body_chars=95
+12-30 01:24:35.351 24358 24358 I BLK_PIPE: ev=filter id=19480a8eaa74 wall=1798574075351 mono=105306599 forward=true
+12-30 01:24:35.352 24358 24358 I BLK_PIPE: ev=outboxed id=19480a8eaa74 wall=1798574075352 mono=105306601 pending=3
+12-30 01:24:42.634 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798574082634 mono=105313883 rep=2 idx=23 late_ms=97
+12-30 01:24:42.634 24358 24358 I BLK_PIPE: ev=received id=750304be7aac wall=1798574082634 mono=105313883 source=trace body_chars=97
+12-30 01:24:42.635 24358 24358 I BLK_PIPE: ev=filter id=750304be7aac wall=1798574082635 mono=105313883 forward=true
+12-30 01:24:42.636 24358 24358 I BLK_PIPE: ev=outboxed id=750304be7aac wall=1798574082636 mono=105313885 pending=4
+12-30 01:25:12.752 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798574112752 mono=105344000 rep=2 idx=24 late_ms=14
+12-30 01:25:12.754 24358 24358 I BLK_PIPE: ev=received id=cbc47a017810 wall=1798574112754 mono=105344003 source=trace body_chars=100
+12-30 01:25:12.755 24358 24358 I BLK_PIPE: ev=filter id=cbc47a017810 wall=1798574112755 mono=105344004 forward=true
+12-30 01:25:12.758 24358 24358 I BLK_PIPE: ev=outboxed id=cbc47a017810 wall=1798574112758 mono=105344007 pending=5
+12-30 01:25:18.365 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798574118365 mono=105349613 rep=2 idx=25 late_ms=4627
+12-30 01:25:18.365 24358 24358 I BLK_PIPE: ev=received id=b5e179615693 wall=1798574118365 mono=105349614 source=trace body_chars=85
+12-30 01:25:18.366 24358 24358 I BLK_PIPE: ev=filter id=b5e179615693 wall=1798574118366 mono=105349614 forward=true
+12-30 01:25:18.367 24358 24358 I BLK_PIPE: ev=outboxed id=b5e179615693 wall=1798574118367 mono=105349616 pending=6
+12-30 01:25:24.360 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798574124360 mono=105355609 rep=2 idx=26 late_ms=5723
+12-30 01:25:24.361 24358 24358 I BLK_PIPE: ev=received id=77c18b923eb8 wall=1798574124361 mono=105355610 source=trace body_chars=90
+12-30 01:25:24.361 24358 24358 I BLK_PIPE: ev=filter id=77c18b923eb8 wall=1798574124361 mono=105355610 forward=true
+12-30 01:25:24.362 24358 24358 I BLK_PIPE: ev=outboxed id=77c18b923eb8 wall=1798574124362 mono=105355611 pending=7
+12-30 01:25:38.349 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798574138349 mono=105369598 rep=2 idx=27 late_ms=1512
+12-30 01:25:38.350 24358 24358 I BLK_PIPE: ev=received id=86c7f049a88b wall=1798574138350 mono=105369598 source=trace body_chars=99
+12-30 01:25:38.350 24358 24358 I BLK_PIPE: ev=filter id=86c7f049a88b wall=1798574138350 mono=105369599 forward=true
+12-30 01:25:38.351 24358 24358 I BLK_PIPE: ev=outboxed id=86c7f049a88b wall=1798574138351 mono=105369600 pending=8
+12-30 01:27:12.353 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798574232353 mono=105463602 rep=2 idx=28 late_ms=816
+12-30 01:27:12.353 24358 24358 I BLK_PIPE: ev=received id=7df07eab19f6 wall=1798574232353 mono=105463602 source=trace body_chars=89
+12-30 01:27:12.354 24358 24358 I BLK_PIPE: ev=filter id=7df07eab19f6 wall=1798574232354 mono=105463602 forward=true
+12-30 01:27:12.355 24358 24358 I BLK_PIPE: ev=outboxed id=7df07eab19f6 wall=1798574232355 mono=105463604 pending=9
+12-30 01:28:01.360 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798574281359 mono=105512608 rep=2 idx=29 late_ms=1022
+12-30 01:28:01.360 24358 24358 I BLK_PIPE: ev=received id=feaf3d3f0848 wall=1798574281360 mono=105512609 source=trace body_chars=98
+12-30 01:28:01.361 24358 24358 I BLK_PIPE: ev=filter id=feaf3d3f0848 wall=1798574281361 mono=105512609 forward=true
+12-30 01:28:01.362 24358 24358 I BLK_PIPE: ev=outboxed id=feaf3d3f0848 wall=1798574281362 mono=105512611 pending=10
+12-30 01:28:40.358 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798574320358 mono=105551607 rep=2 idx=30 late_ms=1421
+12-30 01:28:40.359 24358 24358 I BLK_PIPE: ev=received id=f92e6084d975 wall=1798574320359 mono=105551607 source=trace body_chars=98
+12-30 01:28:40.359 24358 24358 I BLK_PIPE: ev=filter id=f92e6084d975 wall=1798574320359 mono=105551608 forward=true
+12-30 01:28:40.360 24358 24358 I BLK_PIPE: ev=outboxed id=f92e6084d975 wall=1798574320360 mono=105551609 pending=11
+12-30 01:28:48.355 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798574328355 mono=105559604 rep=2 idx=31 late_ms=1518
+12-30 01:28:48.355 24358 24358 I BLK_PIPE: ev=received id=4c865ba518d7 wall=1798574328355 mono=105559604 source=trace body_chars=99
+12-30 01:28:48.355 24358 24358 I BLK_PIPE: ev=filter id=4c865ba518d7 wall=1798574328355 mono=105559604 forward=true
+12-30 01:28:48.357 24358 24358 I BLK_PIPE: ev=outboxed id=4c865ba518d7 wall=1798574328357 mono=105559605 pending=12
+12-30 01:28:58.334 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798574338334 mono=105569583 rep=2 idx=32 late_ms=1097
+12-30 01:28:58.334 24358 24358 I BLK_PIPE: ev=received id=25d9765b1433 wall=1798574338334 mono=105569583 source=trace body_chars=74
+12-30 01:28:58.335 24358 24358 I BLK_PIPE: ev=filter id=25d9765b1433 wall=1798574338335 mono=105569583 forward=true
+12-30 01:28:58.336 24358 24358 I BLK_PIPE: ev=outboxed id=25d9765b1433 wall=1798574338336 mono=105569584 pending=13
+12-30 01:29:04.354 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798574344354 mono=105575602 rep=2 idx=33 late_ms=6117
+12-30 01:29:04.354 24358 24358 I BLK_PIPE: ev=received id=bf679331942f wall=1798574344354 mono=105575603 source=trace body_chars=94
+12-30 01:29:04.354 24358 24358 I BLK_PIPE: ev=filter id=bf679331942f wall=1798574344354 mono=105575603 forward=true
+12-30 01:29:04.356 24358 24358 I BLK_PIPE: ev=outboxed id=bf679331942f wall=1798574344356 mono=105575604 pending=14
+12-30 01:29:10.350 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798574350350 mono=105581599 rep=2 idx=34 late_ms=1213
+12-30 01:29:10.350 24358 24358 I BLK_PIPE: ev=received id=0a3131742393 wall=1798574350350 mono=105581599 source=trace body_chars=84
+12-30 01:29:10.350 24358 24358 I BLK_PIPE: ev=filter id=0a3131742393 wall=1798574350350 mono=105581599 forward=true
+12-30 01:29:10.351 24358 24358 I BLK_PIPE: ev=outboxed id=0a3131742393 wall=1798574350351 mono=105581600 pending=15
+12-30 01:29:22.354 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798574362354 mono=105593603 rep=2 idx=35 late_ms=1017
+12-30 01:29:22.355 24358 24358 I BLK_PIPE: ev=received id=047813addb31 wall=1798574362355 mono=105593604 source=trace body_chars=71
+12-30 01:29:22.355 24358 24358 I BLK_PIPE: ev=filter id=047813addb31 wall=1798574362355 mono=105593604 forward=true
+12-30 01:29:22.356 24358 24358 I BLK_PIPE: ev=outboxed id=047813addb31 wall=1798574362356 mono=105593605 pending=16
+12-30 01:29:28.355 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798574368355 mono=105599604 rep=2 idx=36 late_ms=5418
+12-30 01:29:28.356 24358 24358 I BLK_PIPE: ev=received id=01f4a1637c28 wall=1798574368356 mono=105599605 source=trace body_chars=89
+12-30 01:29:28.356 24358 24358 I BLK_PIPE: ev=filter id=01f4a1637c28 wall=1798574368356 mono=105599605 forward=true
+12-30 01:29:28.358 24358 24358 I BLK_PIPE: ev=outboxed id=01f4a1637c28 wall=1798574368357 mono=105599606 pending=17
+12-30 01:29:34.353 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798574374353 mono=105605602 rep=2 idx=37 late_ms=2816
+12-30 01:29:34.353 24358 24358 I BLK_PIPE: ev=received id=561c1783c9da wall=1798574374353 mono=105605602 source=trace body_chars=64
+12-30 01:29:34.354 24358 24358 I BLK_PIPE: ev=filter id=561c1783c9da wall=1798574374354 mono=105605602 forward=true
+12-30 01:29:34.355 24358 24358 I BLK_PIPE: ev=outboxed id=561c1783c9da wall=1798574374355 mono=105605604 pending=18
+12-30 01:29:55.352 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798574395352 mono=105626601 rep=2 idx=38 late_ms=1315
+12-30 01:29:55.353 24358 24358 I BLK_PIPE: ev=received id=ed8d4f83f156 wall=1798574395353 mono=105626601 source=trace body_chars=81
+12-30 01:29:55.353 24358 24358 I BLK_PIPE: ev=filter id=ed8d4f83f156 wall=1798574395353 mono=105626602 forward=true
+12-30 01:29:55.354 24358 24358 I BLK_PIPE: ev=outboxed id=ed8d4f83f156 wall=1798574395354 mono=105626603 pending=19
+12-30 01:30:27.351 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798574427351 mono=105658600 rep=2 idx=39 late_ms=1714
+12-30 01:30:27.352 24358 24358 I BLK_PIPE: ev=received id=0dda4be5ffde wall=1798574427352 mono=105658600 source=trace body_chars=76
+12-30 01:30:27.352 24358 24358 I BLK_PIPE: ev=filter id=0dda4be5ffde wall=1798574427352 mono=105658601 forward=true
+12-30 01:30:27.353 24358 24358 I BLK_PIPE: ev=outboxed id=0dda4be5ffde wall=1798574427353 mono=105658602 pending=20
+12-30 01:30:27.366 24358 27325 I BLK_PIPE: ev=batch_attempt id=7bada6baa958 wall=1798574427366 mono=105658615 run_attempt=1 round=1 size=20 reason=leftover oldest_age_ms=362993
+12-30 01:30:27.367 24358 24401 I BLK_PIPE: ev=batch_attempt id=7bada6baa958 wall=1798574427367 mono=105658615 run_attempt=1 round=1 size=20 reason=size oldest_age_ms=362993
+12-30 01:30:33.050 24358 30891 I BLK_PIPE: ev=batch_http id=7bada6baa958 wall=1798574433050 mono=105664298 code=200 ms=5682 size=20 payload_chars=2490
+12-30 01:30:33.050 24358 30889 I BLK_PIPE: ev=batch_http id=7bada6baa958 wall=1798574433050 mono=105664298 code=200 ms=5683 size=20 payload_chars=2490
+12-30 01:30:33.050 24358 30891 I BLK_PIPE: ev=http id=7bada6baa958 wall=1798574433050 mono=105664299 code=201 ms=5682 batched=true
+12-30 01:30:33.050 24358 30889 I BLK_PIPE: ev=http id=7bada6baa958 wall=1798574433050 mono=105664299 code=201 ms=5683 batched=true
+12-30 01:30:33.051 24358 30891 I BLK_PIPE: ev=http id=40a1cb74df20 wall=1798574433051 mono=105664299 code=201 ms=5682 batched=true
+12-30 01:30:33.051 24358 30889 I BLK_PIPE: ev=http id=40a1cb74df20 wall=1798574433051 mono=105664300 code=201 ms=5683 batched=true
+12-30 01:30:33.051 24358 30891 I BLK_PIPE: ev=http id=19480a8eaa74 wall=1798574433051 mono=105664300 code=201 ms=5682 batched=true
+12-30 01:30:33.051 24358 30889 I BLK_PIPE: ev=http id=19480a8eaa74 wall=1798574433051 mono=105664300 code=201 ms=5683 batched=true
+12-30 01:30:33.051 24358 30891 I BLK_PIPE: ev=http id=750304be7aac wall=1798574433051 mono=105664300 code=201 ms=5682 batched=true
+12-30 01:30:33.051 24358 30889 I BLK_PIPE: ev=http id=750304be7aac wall=1798574433051 mono=105664300 code=201 ms=5683 batched=true
+12-30 01:30:33.051 24358 30891 I BLK_PIPE: ev=http id=cbc47a017810 wall=1798574433051 mono=105664300 code=201 ms=5682 batched=true
+12-30 01:30:33.051 24358 30889 I BLK_PIPE: ev=http id=cbc47a017810 wall=1798574433051 mono=105664300 code=201 ms=5683 batched=true
+12-30 01:30:33.051 24358 30891 I BLK_PIPE: ev=http id=b5e179615693 wall=1798574433051 mono=105664300 code=201 ms=5682 batched=true
+12-30 01:30:33.052 24358 30889 I BLK_PIPE: ev=http id=b5e179615693 wall=1798574433052 mono=105664300 code=201 ms=5683 batched=true
+12-30 01:30:33.052 24358 30891 I BLK_PIPE: ev=http id=77c18b923eb8 wall=1798574433052 mono=105664301 code=201 ms=5682 batched=true
+12-30 01:30:33.052 24358 30889 I BLK_PIPE: ev=http id=77c18b923eb8 wall=1798574433052 mono=105664301 code=201 ms=5683 batched=true
+12-30 01:30:33.052 24358 30891 I BLK_PIPE: ev=http id=86c7f049a88b wall=1798574433052 mono=105664301 code=201 ms=5682 batched=true
+12-30 01:30:33.052 24358 30889 I BLK_PIPE: ev=http id=86c7f049a88b wall=1798574433052 mono=105664301 code=201 ms=5683 batched=true
+12-30 01:30:33.052 24358 30891 I BLK_PIPE: ev=http id=7df07eab19f6 wall=1798574433052 mono=105664301 code=201 ms=5682 batched=true
+12-30 01:30:33.052 24358 30889 I BLK_PIPE: ev=http id=7df07eab19f6 wall=1798574433052 mono=105664301 code=201 ms=5683 batched=true
+12-30 01:30:33.052 24358 30891 I BLK_PIPE: ev=http id=feaf3d3f0848 wall=1798574433052 mono=105664301 code=201 ms=5682 batched=true
+12-30 01:30:33.052 24358 30889 I BLK_PIPE: ev=http id=feaf3d3f0848 wall=1798574433052 mono=105664301 code=201 ms=5683 batched=true
+12-30 01:30:33.052 24358 30891 I BLK_PIPE: ev=http id=f92e6084d975 wall=1798574433052 mono=105664301 code=201 ms=5682 batched=true
+12-30 01:30:33.053 24358 30889 I BLK_PIPE: ev=http id=f92e6084d975 wall=1798574433053 mono=105664301 code=201 ms=5683 batched=true
+12-30 01:30:33.053 24358 30891 I BLK_PIPE: ev=http id=4c865ba518d7 wall=1798574433053 mono=105664302 code=201 ms=5682 batched=true
+12-30 01:30:33.053 24358 30889 I BLK_PIPE: ev=http id=4c865ba518d7 wall=1798574433053 mono=105664302 code=201 ms=5683 batched=true
+12-30 01:30:33.053 24358 30891 I BLK_PIPE: ev=http id=25d9765b1433 wall=1798574433053 mono=105664302 code=201 ms=5682 batched=true
+12-30 01:30:33.053 24358 30889 I BLK_PIPE: ev=http id=25d9765b1433 wall=1798574433053 mono=105664302 code=201 ms=5683 batched=true
+12-30 01:30:33.053 24358 30891 I BLK_PIPE: ev=http id=bf679331942f wall=1798574433053 mono=105664302 code=201 ms=5682 batched=true
+12-30 01:30:33.053 24358 30889 I BLK_PIPE: ev=http id=bf679331942f wall=1798574433053 mono=105664302 code=201 ms=5683 batched=true
+12-30 01:30:33.053 24358 30891 I BLK_PIPE: ev=http id=0a3131742393 wall=1798574433053 mono=105664302 code=200 ms=5682 batched=true
+12-30 01:30:33.053 24358 30889 I BLK_PIPE: ev=http id=0a3131742393 wall=1798574433053 mono=105664302 code=201 ms=5683 batched=true
+12-30 01:30:33.054 24358 30889 I BLK_PIPE: ev=http id=047813addb31 wall=1798574433054 mono=105664302 code=201 ms=5683 batched=true
+12-30 01:30:33.054 24358 30891 I BLK_PIPE: ev=http id=047813addb31 wall=1798574433054 mono=105664303 code=201 ms=5682 batched=true
+12-30 01:30:33.054 24358 30889 I BLK_PIPE: ev=http id=01f4a1637c28 wall=1798574433054 mono=105664303 code=201 ms=5683 batched=true
+12-30 01:30:33.054 24358 30891 I BLK_PIPE: ev=http id=01f4a1637c28 wall=1798574433054 mono=105664303 code=201 ms=5682 batched=true
+12-30 01:30:33.054 24358 30889 I BLK_PIPE: ev=http id=561c1783c9da wall=1798574433054 mono=105664303 code=201 ms=5683 batched=true
+12-30 01:30:33.054 24358 30891 I BLK_PIPE: ev=http id=561c1783c9da wall=1798574433054 mono=105664303 code=201 ms=5682 batched=true
+12-30 01:30:33.054 24358 30889 I BLK_PIPE: ev=http id=ed8d4f83f156 wall=1798574433054 mono=105664303 code=201 ms=5683 batched=true
+12-30 01:30:33.054 24358 30891 I BLK_PIPE: ev=http id=ed8d4f83f156 wall=1798574433054 mono=105664303 code=201 ms=5682 batched=true
+12-30 01:30:33.054 24358 30889 I BLK_PIPE: ev=http id=0dda4be5ffde wall=1798574433054 mono=105664303 code=201 ms=5683 batched=true
+12-30 01:30:33.054 24358 30891 I BLK_PIPE: ev=http id=0dda4be5ffde wall=1798574433054 mono=105664303 code=201 ms=5682 batched=true
+12-30 01:33:02.348 24358 24358 I BLK_PIPE: ev=trace_rep_start id=- wall=1798574582348 mono=105813597 rep=3
+12-30 01:33:02.348 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798574582348 mono=105813597 rep=3 idx=0 late_ms=1711
+12-30 01:33:02.349 24358 24358 I BLK_PIPE: ev=received id=e44b663e3a3f wall=1798574582349 mono=105813598 source=trace body_chars=97
+12-30 01:33:02.349 24358 24358 I BLK_PIPE: ev=filter id=e44b663e3a3f wall=1798574582349 mono=105813598 forward=true
+12-30 01:33:02.351 24358 24358 I BLK_PIPE: ev=outboxed id=e44b663e3a3f wall=1798574582351 mono=105813600 pending=1
+12-30 01:33:08.358 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798574588358 mono=105819607 rep=3 idx=1 late_ms=7121
+12-30 01:33:08.359 24358 24358 I BLK_PIPE: ev=received id=0de03963d487 wall=1798574588359 mono=105819608 source=trace body_chars=107
+12-30 01:33:08.360 24358 24358 I BLK_PIPE: ev=filter id=0de03963d487 wall=1798574588360 mono=105819608 forward=true
+12-30 01:33:08.361 24358 24358 I BLK_PIPE: ev=outboxed id=0de03963d487 wall=1798574588361 mono=105819610 pending=2
+12-30 01:33:29.365 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798574609365 mono=105840614 rep=3 idx=2 late_ms=1429
+12-30 01:33:29.366 24358 24358 I BLK_PIPE: ev=received id=5eb210d8abdd wall=1798574609366 mono=105840615 source=trace body_chars=88
+12-30 01:33:29.366 24358 24358 I BLK_PIPE: ev=filter id=5eb210d8abdd wall=1798574609366 mono=105840615 forward=true
+12-30 01:33:29.368 24358 24358 I BLK_PIPE: ev=outboxed id=5eb210d8abdd wall=1798574609368 mono=105840617 pending=3
+12-30 01:34:06.352 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798574646352 mono=105877600 rep=3 idx=3 late_ms=1114
+12-30 01:34:06.352 24358 24358 I BLK_PIPE: ev=received id=a05c736ab466 wall=1798574646352 mono=105877601 source=trace body_chars=110
+12-30 01:34:06.352 24358 24358 I BLK_PIPE: ev=filter id=a05c736ab466 wall=1798574646352 mono=105877601 forward=true
+12-30 01:34:06.354 24358 24358 I BLK_PIPE: ev=outboxed id=a05c736ab466 wall=1798574646354 mono=105877603 pending=4
+12-30 01:34:22.353 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798574662353 mono=105893602 rep=3 idx=4 late_ms=1716
+12-30 01:34:22.354 24358 24358 I BLK_PIPE: ev=received id=6bd511ad8a70 wall=1798574662354 mono=105893602 source=trace body_chars=71
+12-30 01:34:22.354 24358 24358 I BLK_PIPE: ev=filter id=6bd511ad8a70 wall=1798574662354 mono=105893603 forward=true
+12-30 01:34:22.355 24358 24358 I BLK_PIPE: ev=outboxed id=6bd511ad8a70 wall=1798574662355 mono=105893604 pending=5
+12-30 01:34:27.403 24358 30889 I BLK_PIPE: ev=batch_attempt id=e44b663e3a3f wall=1798574667403 mono=105898652 run_attempt=1 round=1 size=5 reason=leftover oldest_age_ms=85054
+12-30 01:34:29.019 24358  2519 I BLK_PIPE: ev=batch_http id=e44b663e3a3f wall=1798574669019 mono=105900268 code=200 ms=1614 size=5 payload_chars=654
+12-30 01:34:29.020 24358  2519 I BLK_PIPE: ev=http id=e44b663e3a3f wall=1798574669020 mono=105900269 code=201 ms=1614 batched=true
+12-30 01:34:29.020 24358  2519 I BLK_PIPE: ev=http id=0de03963d487 wall=1798574669020 mono=105900269 code=201 ms=1614 batched=true
+12-30 01:34:29.021 24358  2519 I BLK_PIPE: ev=http id=5eb210d8abdd wall=1798574669021 mono=105900270 code=201 ms=1614 batched=true
+12-30 01:34:29.021 24358  2519 I BLK_PIPE: ev=http id=a05c736ab466 wall=1798574669021 mono=105900270 code=201 ms=1614 batched=true
+12-30 01:34:29.021 24358  2519 I BLK_PIPE: ev=http id=6bd511ad8a70 wall=1798574669021 mono=105900270 code=201 ms=1614 batched=true
+12-30 01:34:34.848 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798574674848 mono=105906097 rep=3 idx=5 late_ms=11
+12-30 01:34:34.851 24358 24358 I BLK_PIPE: ev=received id=ca1f81841b91 wall=1798574674851 mono=105906099 source=trace body_chars=78
+12-30 01:34:34.852 24358 24358 I BLK_PIPE: ev=filter id=ca1f81841b91 wall=1798574674852 mono=105906100 forward=true
+12-30 01:34:34.857 24358 24358 I BLK_PIPE: ev=outboxed id=ca1f81841b91 wall=1798574674857 mono=105906105 pending=1
+12-30 01:34:55.539 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798574695539 mono=105926788 rep=3 idx=6 late_ms=2
+12-30 01:34:55.542 24358 24358 I BLK_PIPE: ev=received id=181a798cca3f wall=1798574695542 mono=105926791 source=trace body_chars=140
+12-30 01:34:55.542 24358 24358 I BLK_PIPE: ev=filter id=181a798cca3f wall=1798574695542 mono=105926791 forward=true
+12-30 01:34:55.543 24358 24358 I BLK_PIPE: ev=outboxed id=181a798cca3f wall=1798574695543 mono=105926792 pending=2
+12-30 01:35:08.045 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798574708045 mono=105939294 rep=3 idx=7 late_ms=8
+12-30 01:35:08.046 24358 24358 I BLK_PIPE: ev=received id=21dc38aa6f5c wall=1798574708046 mono=105939295 source=trace body_chars=74
+12-30 01:35:08.047 24358 24358 I BLK_PIPE: ev=filter id=21dc38aa6f5c wall=1798574708047 mono=105939296 forward=true
+12-30 01:35:08.050 24358 24358 I BLK_PIPE: ev=outboxed id=21dc38aa6f5c wall=1798574708050 mono=105939299 pending=3
+12-30 01:35:30.351 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798574730351 mono=105961600 rep=3 idx=8 late_ms=914
+12-30 01:35:30.352 24358 24358 I BLK_PIPE: ev=received id=9c32cb59c05d wall=1798574730352 mono=105961601 source=trace body_chars=90
+12-30 01:35:30.352 24358 24358 I BLK_PIPE: ev=filter id=9c32cb59c05d wall=1798574730352 mono=105961601 forward=true
+12-30 01:35:30.354 24358 24358 I BLK_PIPE: ev=outboxed id=9c32cb59c05d wall=1798574730354 mono=105961602 pending=4
+12-30 01:35:38.351 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798574738351 mono=105969600 rep=3 idx=9 late_ms=1414
+12-30 01:35:38.351 24358 24358 I BLK_PIPE: ev=received id=a5627287a812 wall=1798574738351 mono=105969600 source=trace body_chars=94
+12-30 01:35:38.352 24358 24358 I BLK_PIPE: ev=filter id=a5627287a812 wall=1798574738352 mono=105969600 forward=true
+12-30 01:35:38.354 24358 24358 I BLK_PIPE: ev=outboxed id=a5627287a812 wall=1798574738354 mono=105969602 pending=5
+12-30 01:35:46.347 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798574746347 mono=105977596 rep=3 idx=10 late_ms=1710
+12-30 01:35:46.348 24358 24358 I BLK_PIPE: ev=received id=80130288ed99 wall=1798574746348 mono=105977597 source=trace body_chars=68
+12-30 01:35:46.348 24358 24358 I BLK_PIPE: ev=filter id=80130288ed99 wall=1798574746348 mono=105977597 forward=true
+12-30 01:35:46.349 24358 24358 I BLK_PIPE: ev=outboxed id=80130288ed99 wall=1798574746349 mono=105977598 pending=6
+12-30 01:36:07.347 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798574767347 mono=105998596 rep=3 idx=11 late_ms=810
+12-30 01:36:07.348 24358 24358 I BLK_PIPE: ev=received id=8d30fb327255 wall=1798574767348 mono=105998597 source=trace body_chars=138
+12-30 01:36:07.348 24358 24358 I BLK_PIPE: ev=filter id=8d30fb327255 wall=1798574767348 mono=105998597 forward=true
+12-30 01:36:07.350 24358 24358 I BLK_PIPE: ev=outboxed id=8d30fb327255 wall=1798574767350 mono=105998598 pending=7
+12-30 01:36:19.352 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798574779352 mono=106010601 rep=3 idx=12 late_ms=1415
+12-30 01:36:19.353 24358 24358 I BLK_PIPE: ev=received id=4c244d5cfcf8 wall=1798574779353 mono=106010602 source=trace body_chars=75
+12-30 01:36:19.353 24358 24358 I BLK_PIPE: ev=filter id=4c244d5cfcf8 wall=1798574779353 mono=106010602 forward=true
+12-30 01:36:19.354 24358 24358 I BLK_PIPE: ev=outboxed id=4c244d5cfcf8 wall=1798574779354 mono=106010603 pending=8
+12-30 01:36:41.550 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798574801550 mono=106032799 rep=3 idx=13 late_ms=13
+12-30 01:36:41.552 24358 24358 I BLK_PIPE: ev=received id=e3b4a4617e9d wall=1798574801552 mono=106032801 source=trace body_chars=95
+12-30 01:36:41.553 24358 24358 I BLK_PIPE: ev=filter id=e3b4a4617e9d wall=1798574801553 mono=106032802 forward=true
+12-30 01:36:41.558 24358 24358 I BLK_PIPE: ev=outboxed id=e3b4a4617e9d wall=1798574801558 mono=106032807 pending=9
+12-30 01:36:46.572 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798574806572 mono=106037821 rep=3 idx=14 late_ms=3935
+12-30 01:36:46.573 24358 24358 I BLK_PIPE: ev=received id=8f9a7db5880b wall=1798574806573 mono=106037822 source=trace body_chars=61
+12-30 01:36:46.574 24358 24358 I BLK_PIPE: ev=filter id=8f9a7db5880b wall=1798574806574 mono=106037823 forward=true
+12-30 01:36:46.577 24358 24358 I BLK_PIPE: ev=outboxed id=8f9a7db5880b wall=1798574806577 mono=106037826 pending=10
+12-30 01:37:43.351 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798574863351 mono=106094600 rep=3 idx=15 late_ms=314
+12-30 01:37:43.352 24358 24358 I BLK_PIPE: ev=received id=c7e0ff1ea3f5 wall=1798574863352 mono=106094601 source=trace body_chars=96
+12-30 01:37:43.352 24358 24358 I BLK_PIPE: ev=filter id=c7e0ff1ea3f5 wall=1798574863352 mono=106094601 forward=true
+12-30 01:37:43.354 24358 24358 I BLK_PIPE: ev=outboxed id=c7e0ff1ea3f5 wall=1798574863354 mono=106094603 pending=11
+12-30 01:37:49.347 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798574869347 mono=106100596 rep=3 idx=16 late_ms=1910
+12-30 01:37:49.348 24358 24358 I BLK_PIPE: ev=received id=00589209abdc wall=1798574869348 mono=106100597 source=trace body_chars=86
+12-30 01:37:49.349 24358 24358 I BLK_PIPE: ev=filter id=00589209abdc wall=1798574869349 mono=106100598 forward=true
+12-30 01:37:49.350 24358 24358 I BLK_PIPE: ev=outboxed id=00589209abdc wall=1798574869350 mono=106100599 pending=12
+12-30 01:38:08.351 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798574888351 mono=106119600 rep=3 idx=17 late_ms=1414
+12-30 01:38:08.352 24358 24358 I BLK_PIPE: ev=received id=cd2251f53bbe wall=1798574888352 mono=106119601 source=trace body_chars=98
+12-30 01:38:08.352 24358 24358 I BLK_PIPE: ev=filter id=cd2251f53bbe wall=1798574888352 mono=106119601 forward=true
+12-30 01:38:08.353 24358 24358 I BLK_PIPE: ev=outboxed id=cd2251f53bbe wall=1798574888353 mono=106119602 pending=13
+12-30 01:38:47.348 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798574927348 mono=106158597 rep=3 idx=18 late_ms=11
+12-30 01:38:47.350 24358 24358 I BLK_PIPE: ev=received id=e3c467224909 wall=1798574927350 mono=106158599 source=trace body_chars=102
+12-30 01:38:47.350 24358 24358 I BLK_PIPE: ev=filter id=e3c467224909 wall=1798574927350 mono=106158599 forward=true
+12-30 01:38:47.355 24358 24358 I BLK_PIPE: ev=outboxed id=e3c467224909 wall=1798574927355 mono=106158604 pending=14
+12-30 01:39:06.502 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798574946502 mono=106177751 rep=3 idx=19 late_ms=565
+12-30 01:39:06.503 24358 24358 I BLK_PIPE: ev=received id=6177558675d1 wall=1798574946503 mono=106177752 source=trace body_chars=81
+12-30 01:39:06.503 24358 24358 I BLK_PIPE: ev=filter id=6177558675d1 wall=1798574946503 mono=106177752 forward=true
+12-30 01:39:06.505 24358 24358 I BLK_PIPE: ev=outboxed id=6177558675d1 wall=1798574946505 mono=106177753 pending=15
+12-30 01:39:11.518 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798574951518 mono=106182766 rep=3 idx=20 late_ms=2180
+12-30 01:39:11.519 24358 24358 I BLK_PIPE: ev=received id=3651f81a3556 wall=1798574951519 mono=106182768 source=trace body_chars=96
+12-30 01:39:11.520 24358 24358 I BLK_PIPE: ev=filter id=3651f81a3556 wall=1798574951520 mono=106182769 forward=true
+12-30 01:39:11.526 24358 24358 I BLK_PIPE: ev=outboxed id=3651f81a3556 wall=1798574951525 mono=106182774 pending=16
+12-30 01:39:16.545 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798574956545 mono=106187794 rep=3 idx=21 late_ms=5108
+12-30 01:39:16.547 24358 24358 I BLK_PIPE: ev=received id=8f031276b046 wall=1798574956547 mono=106187796 source=trace body_chars=87
+12-30 01:39:16.548 24358 24358 I BLK_PIPE: ev=filter id=8f031276b046 wall=1798574956548 mono=106187797 forward=true
+12-30 01:39:16.552 24358 24358 I BLK_PIPE: ev=outboxed id=8f031276b046 wall=1798574956551 mono=106187800 pending=17
+12-30 01:39:22.353 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798574962353 mono=106193601 rep=3 idx=22 late_ms=8215
+12-30 01:39:22.353 24358 24358 I BLK_PIPE: ev=received id=2c00952caf4b wall=1798574962353 mono=106193602 source=trace body_chars=95
+12-30 01:39:22.353 24358 24358 I BLK_PIPE: ev=filter id=2c00952caf4b wall=1798574962353 mono=106193602 forward=true
+12-30 01:39:22.354 24358 24358 I BLK_PIPE: ev=outboxed id=2c00952caf4b wall=1798574962354 mono=106193603 pending=18
+12-30 01:39:31.346 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798574971346 mono=106202595 rep=3 idx=23 late_ms=1309
+12-30 01:39:31.346 24358 24358 I BLK_PIPE: ev=received id=71b9657096a2 wall=1798574971346 mono=106202595 source=trace body_chars=97
+12-30 01:39:31.347 24358 24358 I BLK_PIPE: ev=filter id=71b9657096a2 wall=1798574971347 mono=106202596 forward=true
+12-30 01:39:31.348 24358 24358 I BLK_PIPE: ev=outboxed id=71b9657096a2 wall=1798574971348 mono=106202597 pending=19
+12-30 01:40:01.345 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798575001345 mono=106232594 rep=3 idx=24 late_ms=1108
+12-30 01:40:01.346 24358 24358 I BLK_PIPE: ev=received id=ab940bc19699 wall=1798575001346 mono=106232595 source=trace body_chars=100
+12-30 01:40:01.347 24358 24358 I BLK_PIPE: ev=filter id=ab940bc19699 wall=1798575001347 mono=106232596 forward=true
+12-30 01:40:01.349 24358 24358 I BLK_PIPE: ev=outboxed id=ab940bc19699 wall=1798575001349 mono=106232598 pending=20
+12-30 01:40:01.369 24358 27324 I BLK_PIPE: ev=batch_attempt id=ca1f81841b91 wall=1798575001369 mono=106232618 run_attempt=1 round=1 size=20 reason=size oldest_age_ms=326517
+12-30 01:40:01.370 24358 24401 I BLK_PIPE: ev=batch_attempt id=ca1f81841b91 wall=1798575001370 mono=106232619 run_attempt=1 round=1 size=20 reason=window oldest_age_ms=326518
+12-30 01:40:07.011 24358 27323 I BLK_PIPE: ev=batch_http id=ca1f81841b91 wall=1798575007011 mono=106238260 code=200 ms=5642 size=20 payload_chars=2583
+12-30 01:40:07.012 24358 27323 I BLK_PIPE: ev=http id=ca1f81841b91 wall=1798575007012 mono=106238260 code=201 ms=5642 batched=true
+12-30 01:40:07.012 24358 27323 I BLK_PIPE: ev=http id=181a798cca3f wall=1798575007012 mono=106238261 code=201 ms=5642 batched=true
+12-30 01:40:07.012 24358 27323 I BLK_PIPE: ev=http id=21dc38aa6f5c wall=1798575007012 mono=106238261 code=201 ms=5642 batched=true
+12-30 01:40:07.012 24358 27323 I BLK_PIPE: ev=http id=9c32cb59c05d wall=1798575007012 mono=106238261 code=201 ms=5642 batched=true
+12-30 01:40:07.012 24358 27323 I BLK_PIPE: ev=http id=a5627287a812 wall=1798575007012 mono=106238261 code=201 ms=5642 batched=true
+12-30 01:40:07.012 24358 27323 I BLK_PIPE: ev=http id=80130288ed99 wall=1798575007012 mono=106238261 code=201 ms=5642 batched=true
+12-30 01:40:07.012 24358 27323 I BLK_PIPE: ev=http id=8d30fb327255 wall=1798575007012 mono=106238261 code=201 ms=5642 batched=true
+12-30 01:40:07.012 24358 27323 I BLK_PIPE: ev=http id=4c244d5cfcf8 wall=1798575007012 mono=106238261 code=201 ms=5642 batched=true
+12-30 01:40:07.012 24358 27323 I BLK_PIPE: ev=http id=e3b4a4617e9d wall=1798575007012 mono=106238261 code=201 ms=5642 batched=true
+12-30 01:40:07.012 24358 27323 I BLK_PIPE: ev=http id=8f9a7db5880b wall=1798575007012 mono=106238261 code=201 ms=5642 batched=true
+12-30 01:40:07.012 24358 27323 I BLK_PIPE: ev=http id=c7e0ff1ea3f5 wall=1798575007012 mono=106238261 code=200 ms=5642 batched=true
+12-30 01:40:07.012 24358 27323 I BLK_PIPE: ev=http id=00589209abdc wall=1798575007012 mono=106238261 code=200 ms=5642 batched=true
+12-30 01:40:07.012 24358 27323 I BLK_PIPE: ev=http id=cd2251f53bbe wall=1798575007012 mono=106238261 code=201 ms=5642 batched=true
+12-30 01:40:07.013 24358 27323 I BLK_PIPE: ev=http id=e3c467224909 wall=1798575007013 mono=106238261 code=201 ms=5642 batched=true
+12-30 01:40:07.013 24358 27323 I BLK_PIPE: ev=http id=6177558675d1 wall=1798575007013 mono=106238261 code=201 ms=5642 batched=true
+12-30 01:40:07.013 24358 27323 I BLK_PIPE: ev=http id=3651f81a3556 wall=1798575007013 mono=106238262 code=201 ms=5642 batched=true
+12-30 01:40:07.013 24358 27323 I BLK_PIPE: ev=http id=8f031276b046 wall=1798575007013 mono=106238262 code=201 ms=5642 batched=true
+12-30 01:40:07.013 24358 27323 I BLK_PIPE: ev=http id=2c00952caf4b wall=1798575007013 mono=106238262 code=201 ms=5642 batched=true
+12-30 01:40:07.013 24358 27323 I BLK_PIPE: ev=http id=71b9657096a2 wall=1798575007013 mono=106238262 code=201 ms=5642 batched=true
+12-30 01:40:07.013 24358 27323 I BLK_PIPE: ev=http id=ab940bc19699 wall=1798575007013 mono=106238262 code=201 ms=5642 batched=true
+12-30 01:40:07.015 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798575007015 mono=106238264 rep=3 idx=25 late_ms=5778
+12-30 01:40:07.015 24358 24358 I BLK_PIPE: ev=received id=9201cb61ab8c wall=1798575007015 mono=106238264 source=trace body_chars=85
+12-30 01:40:07.016 24358 24358 I BLK_PIPE: ev=filter id=9201cb61ab8c wall=1798575007016 mono=106238264 forward=true
+12-30 01:40:07.017 24358 24358 I BLK_PIPE: ev=outboxed id=9201cb61ab8c wall=1798575007017 mono=106238265 pending=1
+12-30 01:40:13.356 24358  5213 I BLK_PIPE: ev=batch_http id=ca1f81841b91 wall=1798575013356 mono=106244605 code=-1 ms=11986 size=20 error=SocketException
+12-30 01:40:13.364 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798575013364 mono=106244613 rep=3 idx=26 late_ms=7227
+12-30 01:40:13.365 24358 24358 I BLK_PIPE: ev=received id=45f7ffb2ade3 wall=1798575013365 mono=106244614 source=trace body_chars=90
+12-30 01:40:13.365 24358 24358 I BLK_PIPE: ev=filter id=45f7ffb2ade3 wall=1798575013365 mono=106244614 forward=true
+12-30 01:40:13.367 24358 24358 I BLK_PIPE: ev=outboxed id=45f7ffb2ade3 wall=1798575013367 mono=106244616 pending=2
+12-30 01:40:25.349 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798575025349 mono=106256598 rep=3 idx=27 late_ms=1012
+12-30 01:40:25.350 24358 24358 I BLK_PIPE: ev=received id=8bed960f9207 wall=1798575025350 mono=106256599 source=trace body_chars=99
+12-30 01:40:25.350 24358 24358 I BLK_PIPE: ev=filter id=8bed960f9207 wall=1798575025350 mono=106256599 forward=true
+12-30 01:40:25.352 24358 24358 I BLK_PIPE: ev=outboxed id=8bed960f9207 wall=1798575025352 mono=106256601 pending=3
+12-30 01:42:00.345 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798575120345 mono=106351594 rep=3 idx=28 late_ms=1308
+12-30 01:42:00.346 24358 24358 I BLK_PIPE: ev=received id=e57c6f1759d0 wall=1798575120346 mono=106351595 source=trace body_chars=89
+12-30 01:42:00.346 24358 24358 I BLK_PIPE: ev=filter id=e57c6f1759d0 wall=1798575120346 mono=106351595 forward=true
+12-30 01:42:00.347 24358 24358 I BLK_PIPE: ev=outboxed id=e57c6f1759d0 wall=1798575120347 mono=106351596 pending=4
+12-30 01:42:49.355 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798575169355 mono=106400604 rep=3 idx=29 late_ms=1518
+12-30 01:42:49.355 24358 24358 I BLK_PIPE: ev=received id=98e4ebe42552 wall=1798575169355 mono=106400604 source=trace body_chars=98
+12-30 01:42:49.356 24358 24358 I BLK_PIPE: ev=filter id=98e4ebe42552 wall=1798575169356 mono=106400605 forward=true
+12-30 01:42:49.358 24358 24358 I BLK_PIPE: ev=outboxed id=98e4ebe42552 wall=1798575169358 mono=106400606 pending=5
+12-30 01:43:28.362 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798575208362 mono=106439611 rep=3 idx=30 late_ms=1925
+12-30 01:43:28.363 24358 24358 I BLK_PIPE: ev=received id=9bbe7faa640b wall=1798575208363 mono=106439612 source=trace body_chars=98
+12-30 01:43:28.363 24358 24358 I BLK_PIPE: ev=filter id=9bbe7faa640b wall=1798575208363 mono=106439612 forward=true
+12-30 01:43:28.369 24358 24358 I BLK_PIPE: ev=outboxed id=9bbe7faa640b wall=1798575208369 mono=106439617 pending=6
+12-30 01:43:28.388 24358 27323 I BLK_PIPE: ev=batch_attempt id=9201cb61ab8c wall=1798575208388 mono=106439637 run_attempt=2 round=1 size=6 reason=window oldest_age_ms=201372
+12-30 01:43:30.945 24358 27324 I BLK_PIPE: ev=batch_http id=9201cb61ab8c wall=1798575210945 mono=106442194 code=200 ms=2556 size=6 payload_chars=776
+12-30 01:43:30.946 24358 27324 I BLK_PIPE: ev=http id=9201cb61ab8c wall=1798575210946 mono=106442195 code=201 ms=2556 batched=true
+12-30 01:43:30.947 24358 27324 I BLK_PIPE: ev=http id=45f7ffb2ade3 wall=1798575210947 mono=106442196 code=201 ms=2556 batched=true
+12-30 01:43:30.947 24358 27324 I BLK_PIPE: ev=http id=8bed960f9207 wall=1798575210947 mono=106442196 code=201 ms=2556 batched=true
+12-30 01:43:30.948 24358 27324 I BLK_PIPE: ev=http id=e57c6f1759d0 wall=1798575210948 mono=106442196 code=201 ms=2556 batched=true
+12-30 01:43:30.948 24358 27324 I BLK_PIPE: ev=http id=98e4ebe42552 wall=1798575210948 mono=106442197 code=201 ms=2556 batched=true
+12-30 01:43:30.948 24358 27324 I BLK_PIPE: ev=http id=9bbe7faa640b wall=1798575210948 mono=106442197 code=201 ms=2556 batched=true
+12-30 01:43:34.347 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798575214347 mono=106445596 rep=3 idx=31 late_ms=10
+12-30 01:43:34.349 24358 24358 I BLK_PIPE: ev=received id=457400a7281b wall=1798575214349 mono=106445598 source=trace body_chars=99
+12-30 01:43:34.349 24358 24358 I BLK_PIPE: ev=filter id=457400a7281b wall=1798575214349 mono=106445598 forward=true
+12-30 01:43:34.353 24358 24358 I BLK_PIPE: ev=outboxed id=457400a7281b wall=1798575214353 mono=106445602 pending=1
+12-30 01:43:44.747 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798575224747 mono=106455996 rep=3 idx=32 late_ms=10
+12-30 01:43:44.749 24358 24358 I BLK_PIPE: ev=received id=58b61ccc9ff0 wall=1798575224749 mono=106455998 source=trace body_chars=74
+12-30 01:43:44.750 24358 24358 I BLK_PIPE: ev=filter id=58b61ccc9ff0 wall=1798575224750 mono=106455998 forward=true
+12-30 01:43:44.753 24358 24358 I BLK_PIPE: ev=outboxed id=58b61ccc9ff0 wall=1798575224753 mono=106456002 pending=2
+12-30 01:43:49.769 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798575229769 mono=106461018 rep=3 idx=33 late_ms=4032
+12-30 01:43:49.771 24358 24358 I BLK_PIPE: ev=received id=694b34122c4c wall=1798575229771 mono=106461020 source=trace body_chars=94
+12-30 01:43:49.772 24358 24358 I BLK_PIPE: ev=filter id=694b34122c4c wall=1798575229772 mono=106461021 forward=true
+12-30 01:43:49.776 24358 24358 I BLK_PIPE: ev=outboxed id=694b34122c4c wall=1798575229776 mono=106461025 pending=3
+12-30 01:43:57.341 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798575237341 mono=106468590 rep=3 idx=34 late_ms=704
+12-30 01:43:57.341 24358 24358 I BLK_PIPE: ev=received id=9bfae69cce92 wall=1798575237341 mono=106468590 source=trace body_chars=84
+12-30 01:43:57.342 24358 24358 I BLK_PIPE: ev=filter id=9bfae69cce92 wall=1798575237342 mono=106468591 forward=true
+12-30 01:43:57.343 24358 24358 I BLK_PIPE: ev=outboxed id=9bfae69cce92 wall=1798575237343 mono=106468592 pending=4
+12-30 01:44:10.344 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798575250344 mono=106481593 rep=3 idx=35 late_ms=1507
+12-30 01:44:10.345 24358 24358 I BLK_PIPE: ev=received id=b6784db4e9fa wall=1798575250345 mono=106481594 source=trace body_chars=71
+12-30 01:44:10.345 24358 24358 I BLK_PIPE: ev=filter id=b6784db4e9fa wall=1798575250345 mono=106481594 forward=true
+12-30 01:44:10.346 24358 24358 I BLK_PIPE: ev=outboxed id=b6784db4e9fa wall=1798575250346 mono=106481595 pending=5
+12-30 01:44:15.353 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798575255353 mono=106486602 rep=3 idx=36 late_ms=4916
+12-30 01:44:15.354 24358 24358 I BLK_PIPE: ev=received id=095dd572449f wall=1798575255354 mono=106486603 source=trace body_chars=89
+12-30 01:44:15.355 24358 24358 I BLK_PIPE: ev=filter id=095dd572449f wall=1798575255355 mono=106486604 forward=true
+12-30 01:44:15.356 24358 24358 I BLK_PIPE: ev=outboxed id=095dd572449f wall=1798575255356 mono=106486605 pending=6
+12-30 01:44:20.372 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798575260372 mono=106491621 rep=3 idx=37 late_ms=1335
+12-30 01:44:20.374 24358 24358 I BLK_PIPE: ev=received id=542fbb4bde5d wall=1798575260374 mono=106491623 source=trace body_chars=64
+12-30 01:44:20.375 24358 24358 I BLK_PIPE: ev=filter id=542fbb4bde5d wall=1798575260375 mono=106491624 forward=true
+12-30 01:44:20.380 24358 24358 I BLK_PIPE: ev=outboxed id=542fbb4bde5d wall=1798575260380 mono=106491629 pending=7
+12-30 01:44:42.346 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798575282346 mono=106513595 rep=3 idx=38 late_ms=809
+12-30 01:44:42.347 24358 24358 I BLK_PIPE: ev=received id=d9e177730a03 wall=1798575282347 mono=106513596 source=trace body_chars=81
+12-30 01:44:42.347 24358 24358 I BLK_PIPE: ev=filter id=d9e177730a03 wall=1798575282347 mono=106513596 forward=true
+12-30 01:44:42.349 24358 24358 I BLK_PIPE: ev=outboxed id=d9e177730a03 wall=1798575282349 mono=106513598 pending=8
+12-30 01:45:14.343 24358 24358 I BLK_PIPE: ev=trace_inject id=- wall=1798575314343 mono=106545592 rep=3 idx=39 late_ms=1206
+12-30 01:45:14.343 24358 24358 I BLK_PIPE: ev=received id=2e759a515f33 wall=1798575314343 mono=106545592 source=trace body_chars=76
+12-30 01:45:14.343 24358 24358 I BLK_PIPE: ev=filter id=2e759a515f33 wall=1798575314343 mono=106545592 forward=true
+12-30 01:45:14.344 24358 24358 I BLK_PIPE: ev=outboxed id=2e759a515f33 wall=1798575314344 mono=106545593 pending=9
+12-30 01:45:14.345 24358 24358 I BLK_PIPE: ev=trace_done id=- wall=1798575314345 mono=106545593 total=120
+12-30 01:56:22.679 24358 27324 I BLK_PIPE: ev=batch_attempt id=457400a7281b wall=1798575982679 mono=107213928 run_attempt=1 round=1 size=9 reason=window oldest_age_ms=768328
+12-30 01:56:25.815 24358   885 I BLK_PIPE: ev=batch_http id=457400a7281b wall=1798575985815 mono=107217064 code=200 ms=3136 size=9 payload_chars=1061
+12-30 01:56:25.816 24358   885 I BLK_PIPE: ev=http id=457400a7281b wall=1798575985816 mono=107217065 code=201 ms=3136 batched=true
+12-30 01:56:25.816 24358   885 I BLK_PIPE: ev=http id=58b61ccc9ff0 wall=1798575985816 mono=107217065 code=201 ms=3136 batched=true
+12-30 01:56:25.816 24358   885 I BLK_PIPE: ev=http id=694b34122c4c wall=1798575985816 mono=107217065 code=201 ms=3136 batched=true
+12-30 01:56:25.816 24358   885 I BLK_PIPE: ev=http id=9bfae69cce92 wall=1798575985816 mono=107217065 code=201 ms=3136 batched=true
+12-30 01:56:25.816 24358   885 I BLK_PIPE: ev=http id=b6784db4e9fa wall=1798575985816 mono=107217065 code=201 ms=3136 batched=true
+12-30 01:56:25.816 24358   885 I BLK_PIPE: ev=http id=095dd572449f wall=1798575985816 mono=107217065 code=201 ms=3136 batched=true
+12-30 01:56:25.816 24358   885 I BLK_PIPE: ev=http id=542fbb4bde5d wall=1798575985816 mono=107217065 code=201 ms=3136 batched=true
+12-30 01:56:25.816 24358   885 I BLK_PIPE: ev=http id=d9e177730a03 wall=1798575985816 mono=107217065 code=201 ms=3136 batched=true
+12-30 01:56:25.816 24358   885 I BLK_PIPE: ev=http id=2e759a515f33 wall=1798575985816 mono=107217065 code=201 ms=3136 batched=true

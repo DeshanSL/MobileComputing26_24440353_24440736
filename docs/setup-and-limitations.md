@@ -27,7 +27,7 @@ are written from this file.
 | Latency and RTT measurements | Relative comparisons only | Preferred for absolute numbers |
 | **Battery and energy** | **Not valid** (the emulator has no real battery or radio) | **Required** |
 | Radio behaviour (tail, handover Wi-Fi to cellular) | Not valid | Required |
-| Doze and standby behaviour | Partly | Required for final numbers |
+| Doze and standby behaviour | Partly | Required for final numbers (E2 shows it: the batch flush ran about 3x later than its configured window; an idle app also drops to the "rare" standby bucket and its jobs wait until it is opened) |
 
 Rule: results from the emulator are comparisons between conditions, never absolute device numbers
 (Week 6 slide 33). Every table in the report states which device produced it.

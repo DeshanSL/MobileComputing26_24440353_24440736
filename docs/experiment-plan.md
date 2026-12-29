@@ -17,7 +17,7 @@ in `experiments/results/<id>/` (script, raw data, chart, short notes).
 | ID | Lecture | Change | Main measures and status |
 |---|---|---|---|
 | E1 | 4 | LLM timeout, retry jitter and Retry-After, duplicate-check race, circuit breaker | success rate, mean/p95 latency, attempts, duplicate LLM calls. **Status: done. Part 1 (timeout, strict parse): `results/e1/`. Part 2 (retries with jitter, single-flight, circuit breaker): `results/e1b/`.**|
-| E2 | 5, 3, 1, 11 | Batching, outbox-first, Wi-Fi-preferred, battery-aware | bursts, bytes, modelled and measured energy, staleness, Doze delay. **Status: built and dry-run; valid plugged-in A0 baseline done (`results/phone_baseline/`); the three unplugged sessions (A0, A1 120 s, A1 300 s, one app build, about 50 min each) are pending.** Wi-Fi-only and battery-not-low flags exist but are not measured. |
+| E2 | 5, 3, 1, 11 | Batching, outbox-first, Wi-Fi-preferred, battery-aware | bursts, bytes, modelled and measured energy, staleness, Doze delay. **Status: DONE 2026-12-30. Three unplugged sessions (A0, A1 120 s, A1 300 s, one build, 3 repeats each) in `results/e2/`: requests about 41 to 4 per repeat, modelled energy -91%, charge counter 28.1 / 16.1 / 8.0 mAh, but staleness median about 200 s for a 120 s window (Doze defers the flush job).** Wi-Fi-only and battery-not-low flags exist but are not measured. |
 | E3 | 10 | Parsing tiers: regex, on-device model with cloud fallback, cloud LLM | accuracy, p50/p95, size/memory, share leaving phone, cost, energy, break-even. **Status: not started; needs the real labelled SMS set and the Week 12 design.** |
 | E4 | 9, 8 | Redaction before sending | accuracy vs exposure. **Status: not started (same dependency as E3).** |
 | E5 | 9 | Security hardening and tests | before/after checklist, filter leak and loss rates, spoof and injection tests (no ZAP, by decision). **Status: done, `results/e5/`.** |
@@ -50,8 +50,8 @@ R1 report (draft: `docs/report-draft.md`), R2 demo video (unlisted), R3 slides, 
 ## UI work (decided, scheduled after E2)
 | ID | Task | Notes |
 |---|---|---|
-| U1 | Light redesign of the dashboard and transaction list, with budgets | Inspired by the layout ideas of kiwi-money.com (budget card with "left to spend", per-category bars, day-grouped transactions, sync status line, status labels On track / Going low / Fully spent / Over budget). Own colours, wording and assets; no copying of branding or text. |
-| U1a | Backend: budget limit per category plus a summary endpoint | Ties to E6 (indexed pagination and summary); measure it if done. |
+| U1  (CANCELLED 2026-12-29) | Light redesign of the dashboard and transaction list, with budgets | Inspired by the layout ideas of kiwi-money.com (budget card with "left to spend", per-category bars, day-grouped transactions, sync status line, status labels On track / Going low / Fully spent / Over budget). Own colours, wording and assets; no copying of branding or text. |
+| U1a  (CANCELLED 2026-12-29) | Backend: budget limit per category plus a summary endpoint | Ties to E6 (indexed pagination and summary); measure it if done. |
 | Out of scope | Subscriptions, investments, bill scanning, promos, leaderboards | No course link. |
 
 Start only after E2 is measured and the app is confirmed to run on the phone. Touches many Android files: plan first, then confirm.

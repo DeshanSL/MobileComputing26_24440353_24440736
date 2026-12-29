@@ -21,3 +21,6 @@ experiments/data/raw_private/
 
 # Experiment logs (regenerated every run)
 experiments/results/_logs/
+
+# Full batterystats dumps list every app installed on the phone; keep them local
+experiments/results/**/batterystats.txt
