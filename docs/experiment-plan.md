@@ -22,7 +22,7 @@ in `experiments/results/<id>/` (script, raw data, chart, short notes).
 | E4 | 9, 8 | Redaction before sending | accuracy vs exposure. **Status: not started (same dependency as E3).** |
 | E5 | 9 | Security hardening and tests | before/after checklist, filter leak and loss rates, spoof and injection tests (no ZAP, by decision). **Status: done, `results/e5/`.** |
 | E6 | 7, 4 | Real indexed pagination and summary | latency and memory vs record count. **Status: done in memory, `results/e6/`.** |
-| E7 | 7 | Offline-first cache, delta sync, tombstones | offline availability, load time, bytes, conflicts. **Status: E7a (server change feed, tombstones, reference-client tests) done and measured, `results/e7/`; E7b (Room cache and offline queue in the app) written and compiled, phone measurements pending until E2 is finished (needs the new app build).** |
+| E7 | 7 | Offline-first cache, delta sync, tombstones | offline availability, load time, bytes, conflicts. **Status: E7a (server change feed, tombstones, reference-client tests) done and measured, `results/e7/`; E7b (Room cache and pending queue in the app) installed and measured on the phone 2026-12-30: list 7 ms cached vs 44 ms network, works offline, offline edit/delete reach the server after reconnect.** |
 | E8 | 2, 3 | Degraded and switching networks (conditions only) | RTT, throughput, loss, handover effects. **Status: not started; needs the phone and a loss/bandwidth tool (not chosen).** |
 | E9 | 6 | Unit and UI tests, dashboard frame timing | coverage, frame times. **Backend unit tests done: 36 pass, mutation-checked (`backend/test/`). Android unit/UI tests need a JUnit dependency (approval needed); frame timing pending, best before and after U1.** |
 

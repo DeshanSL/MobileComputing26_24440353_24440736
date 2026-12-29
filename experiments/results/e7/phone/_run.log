@@ -1,0 +1,23 @@
+health: ['HTTP/1.1 200 OK']
+initial sync: {'ms': '20', 'outcome': 'Done', 'changed': 'false'}
+online network_only list {'runs': 10, 'ok': 10, 'p50_ms': 44.5, 'p95_ms': 183.0, 'source': ['network']}
+online network_only summary {'runs': 10, 'ok': 10, 'p50_ms': 29.5, 'p95_ms': 43.0, 'source': ['network']}
+online cache list {'runs': 10, 'ok': 10, 'p50_ms': 7.0, 'p95_ms': 10.0, 'source': ['cache']}
+online cache summary {'runs': 10, 'ok': 10, 'p50_ms': 7.5, 'p95_ms': 63.0, 'source': ['cache']}
+switching the phone's Wi-Fi OFF (it will be turned back on)
+offline network_only list {'runs': 10, 'ok': 0, 'p50_ms': None, 'p95_ms': None, 'source': []}
+offline network_only summary {'runs': 10, 'ok': 0, 'p50_ms': None, 'p95_ms': None, 'source': []}
+offline cache list {'runs': 10, 'ok': 10, 'p50_ms': 8.0, 'p95_ms': 14.0, 'source': ['cache']}
+offline cache summary {'runs': 10, 'ok': 10, 'p50_ms': 7.5, 'p95_ms': 11.0, 'source': ['cache']}
+offline edit/delete test (Wi-Fi is still off)
+{'sync': {'ms': '33', 'outcome': 'Done', 'changed': 'false'}, 'state': {'cached_first_page': '200', 'pending': '0', 'cache_active': 'true'}, 'server_category_of_edited': 'Dining', 'deleted_still_on_server': False}
+| network | read path | screen call | ok / runs | p50 ms | p95 ms | served from |
+|---|---|---|---|---|---|---|
+| online | network_only | list | 10 / 10 | 44 | 183 | network |
+| online | network_only | summary | 10 / 10 | 30 | 43 | network |
+| online | cache | list | 10 / 10 | 7 | 10 | cache |
+| online | cache | summary | 10 / 10 | 8 | 63 | cache |
+| offline | network_only | list | 0 / 10 | - | - | - |
+| offline | network_only | summary | 0 / 10 | - | - | - |
+| offline | cache | list | 10 / 10 | 8 | 14 | cache |
+| offline | cache | summary | 10 / 10 | 8 | 11 | cache |

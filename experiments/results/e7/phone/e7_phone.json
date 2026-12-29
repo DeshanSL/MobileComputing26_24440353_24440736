@@ -1,0 +1,96 @@
+{
+ "online/network_only/list": {
+  "runs": 10,
+  "ok": 10,
+  "p50_ms": 44.5,
+  "p95_ms": 183.0,
+  "source": [
+   "network"
+  ]
+ },
+ "online/network_only/summary": {
+  "runs": 10,
+  "ok": 10,
+  "p50_ms": 29.5,
+  "p95_ms": 43.0,
+  "source": [
+   "network"
+  ]
+ },
+ "online/cache/list": {
+  "runs": 10,
+  "ok": 10,
+  "p50_ms": 7.0,
+  "p95_ms": 10.0,
+  "source": [
+   "cache"
+  ]
+ },
+ "online/cache/summary": {
+  "runs": 10,
+  "ok": 10,
+  "p50_ms": 7.5,
+  "p95_ms": 63.0,
+  "source": [
+   "cache"
+  ]
+ },
+ "offline/network_only/list": {
+  "runs": 10,
+  "ok": 0,
+  "p50_ms": null,
+  "p95_ms": null,
+  "source": []
+ },
+ "offline/network_only/summary": {
+  "runs": 10,
+  "ok": 0,
+  "p50_ms": null,
+  "p95_ms": null,
+  "source": []
+ },
+ "offline/cache/list": {
+  "runs": 10,
+  "ok": 10,
+  "p50_ms": 8.0,
+  "p95_ms": 14.0,
+  "source": [
+   "cache"
+  ]
+ },
+ "offline/cache/summary": {
+  "runs": 10,
+  "ok": 10,
+  "p50_ms": 7.5,
+  "p95_ms": 11.0,
+  "source": [
+   "cache"
+  ]
+ },
+ "offline_edit": {
+  "edit": {
+   "ms": "5",
+   "ok": "true",
+   "pending": "1"
+  },
+  "delete": {
+   "ms": "4",
+   "ok": "true",
+   "pending": "2"
+  }
+ },
+ "after_reconnect": {
+  "sync": {
+   "ms": "33",
+   "outcome": "Done",
+   "changed": "false"
+  },
+  "state": {
+   "cached_first_page": "200",
+   "pending": "0",
+   "cache_active": "true"
+  },
+  "server_category_of_edited": "Dining",
+  "deleted_still_on_server": false
+ }
+}

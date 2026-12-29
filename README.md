@@ -35,7 +35,7 @@ and what does each choice cost in accuracy, latency, battery and privacy?
 - [x] E6 pagination and summary: reads per page 100,000 to 51 and summary 400 ms to 2 ms at 100k records (`experiments/results/e6/`); Firestore path written, not run
 - [x] E9 (backend part) 36 unit tests, mutation-checked (`backend/test/`); UI tests and frame timing still to do
 - [x] E7a delta sync: refresh bytes 5.2 MB to 6 KB at 10k records, 0 mismatches in 2,400 random operations, 6/6 conflict cases (`experiments/results/e7/`)
-- [ ] E7b app cache: written and compiled, not installed or measured yet (the E2 sessions are finished, so the new build can be installed): `experiments/scripts/e7_phone.py`
+- [x] E7b app cache on the phone: list 7 ms cached vs 44 ms network, works offline, offline edits sync on reconnect (`experiments/results/e7/phone/`, `experiments/scripts/e7_phone.py`)
 - [ ] E3, E4 (need real labelled SMS and Week 12 design), E8 (network conditions); the U1 UI redesign was cancelled: see `docs/experiment-plan.md`
 - [ ] Report: `docs/report-draft.md` (draft, pending measurements listed in its section 11)
 

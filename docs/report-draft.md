@@ -18,7 +18,7 @@ We treat the existing app as a baseline and evaluate it as a distributed mobile 
 | E2 batching and battery | Batching cut requests from about 41 to about 4 per 40-SMS repeat and modelled radio energy by about 91%; the measured charge counter fell 28.1 mAh (A0) to 16.1 mAh (120 s) and 8.0 mAh (300 s). Cost: transactions appear about 200 to 380 s late (p50) and up to 1,018 s, far above the configured window, because Android defers the flush job. |
 | E5 security | 4 of 22 probes secure before, 22 of 22 after, with no loss of valid transactions. SMS filter loss on real-looking alerts 9.4% to 0%. |
 | E6 pagination and summary | At 100,000 stored records, page cost 362 ms and 100,000 reads falls to 1.5 ms and 51 reads; summary 400 ms to 2.3 ms. |
-| E7 offline cache and delta sync | Server protocol done: refreshing a cache after 10 changes at 10,000 records costs 6 KB instead of 5.2 MB; 0 mismatches in 2,400 random operations. App side written, phone measurement **pending**. |
+| E7 offline cache and delta sync | Server protocol: refreshing a cache after 10 changes at 10,000 records costs 6 KB instead of 5.2 MB; 0 mismatches in 2,400 random operations. On the phone: list loads in 7 ms from the cache against 44 ms from the network, and 10 of 10 reads still work offline (network-only 0 of 10); offline edits and deletes were queued and reached the server after reconnecting. |
 | E3, E4, E8, E9 (UI) | Not done yet (section 11). U1/U1a (UI redesign with budgets) was cancelled. |
 
 ---
@@ -270,7 +270,7 @@ Baseline cost is linear in history (all-history page: 3, 22 and 362 ms at 1k, 10
 ### 10.1 Design
 - **Server (E7a, measured).** Every write gets a revision. A delete leaves a tombstone kept for `TOMBSTONE_TTL_DAYS` (30). `GET /transactions/changes?cursor=&limit=` returns upserts and delete markers after the cursor (cursor = `<server start id>.<revision>`, opaque to clients); no cursor returns a full snapshot of live records. Answer `410 resync_required` when the cursor is from another server start, malformed, from the future, or older than the forgotten tombstones; 400 for an oversized cursor. A deleted SMS still counts as known, so a re-sent copy is not stored again.
 - **Client rule.** Send queued edits first and stop at the first failure, then pull; 404 on an edit means the record is gone and the edit is dropped; a delete wins over a concurrent edit; edits are applied locally at once and queued, so they work offline.
-- **App (E7b, written, compiled, not yet installed).** Room cache (`txn_cache`, `pending_ops`, `sync_state`; database version 3 to 4 with a migration whose SQL was compared with the schema Room generated). The list, dashboard summary and widget read from the cache and then sync, reloading only if something changed. If the server has no change feed (404/501, e.g. Firestore) or the experiment switch `cache=false` is set, everything falls back to the old network-only path.
+- **App (E7b, installed and measured on the phone, see 10.2b).** Room cache (`txn_cache`, `pending_ops`, `sync_state`; database version 3 to 4 with a migration whose SQL was compared with the schema Room generated). The list, dashboard summary and widget read from the cache and then sync, reloading only if something changed. If the server has no change feed (404/501, e.g. Firestore) or the experiment switch `cache=false` is set, everything falls back to the old network-only path.
 
 ### 10.2 Measurements (E7a, reference client against the real server, `sync_sim.py`)
 **Bytes to bring a cache up to date after k server-side changes** (70% new, 20% recategorised, 10% deleted). Response bodies, raw and gzip.
@@ -292,9 +292,28 @@ Delta cost grows with the number of changes, not with history. One-time first sy
 - 11 unit tests (`backend/test/delta.test.js`). **Mutation check:** three deliberately broken server versions (edit without a revision, delete without a tombstone, no resync for stale cursors) were each caught (3, 4 and 2 failing tests).
 - Test-harness bug fixed on the way: the Python client reused a keep-alive connection the Node server had closed after 5 s idle during the tombstone-expiry wait (`ConnectionAbortedError`); the client now reconnects. This was a client bug, not a protocol bug.
 
+### 10.2b E7b: the app on the phone (`results/e7/phone/`)
+| network | read path | screen call | ok / runs | p50 ms | p95 ms | served from |
+|---|---|---|---|---|---|---|
+| online | network only | list | 10 / 10 | 44 | 183 | network |
+| online | network only | summary | 10 / 10 | 30 | 43 | network |
+| online | cache | list | 10 / 10 | 7 | 10 | cache |
+| online | cache | summary | 10 / 10 | 8 | 63 | cache |
+| offline | network only | list | **0 / 10** | - | - | - |
+| offline | network only | summary | **0 / 10** | - | - | - |
+| offline | cache | list | 10 / 10 | 8 | 14 | cache |
+| offline | cache | summary | 10 / 10 | 8 | 11 | cache |
+
+Each call is a fresh process (force-stop, then a probe broadcast times the repository call that the screen makes, without rendering). Server: 2,000 seeded records, mock LLM, hotspot link; phone Wi-Fi switched off for the offline rows.
+
+- **Offline edit and delete:** with Wi-Fi off, the edit was applied locally in 5 ms (queue length 1) and the delete in 4 ms (queue length 2). After Wi-Fi came back, one sync emptied the queue (0 pending); the server then showed the new category on the edited record and no longer held the deleted one.
+- **Database migration 3 to 4:** the new build was installed over the existing app data (`adb install -r`); the app started and answered all probes with no crash or Room error. The test does not prove that old rows survived (the old database held no cached transactions), only that the migration runs on a real device.
+
+**Reading.** The cache makes the first paint independent of the network: the list loads in about 7 ms instead of 44 ms (6x) online and still answers offline, where the network-only path fails every time. The absolute gain is small here because the laptop server sits on the same hotspot; the important result is availability offline and that edits made offline reach the server after reconnecting.
+
 ### 10.3 Limits
 - The change feed exists only for the in-memory store. The Firestore design (an `updated_at` field with an id tie-break as cursor, tombstone documents, TTL cleanup) is not built.
-- The reference client tests the protocol; the Kotlin client's logic has not run on a device. In particular the database 3 to 4 migration has never run on a phone.
+- Phone numbers are repository-call times (no rendering) on one phone and one hotspot link with a mock LLM and 2,000 records: relative, not absolute. The gain is small because the server is on the same LAN; on a slow network the network-only path would be slower while the cache path would not change. n = 10 per cell. The edit test did not record the original category, so the proof for the edit rests on the queue going 1 to 0, and the delete being absent from the server. The migration test shows it runs on a real device, not that old cached rows survived.
 - Bytes are response bodies without HTTP headers or TLS; data is synthetic.
 - Single user: conflicts are last-writer-wins in the server's order; a delete beats a concurrent edit. Memory-mode revisions restart at 0 on a server restart; the server-start id in the cursor makes every old cursor fail safe (resync).
 
@@ -313,7 +332,7 @@ Each session: check the hotspot link (0% loss), run `start` (resets batterystats
 Outputs: requests, bursts, modelled energy, measured counters (wakeups, radio-active time, mobile/Wi-Fi bytes from batterystats), staleness p50/p95/max, battery drop as supporting evidence only.
 Report modelled and measured energy as separate numbers. **Risk:** battery percentage is too coarse for a 50-minute session; the measured counters and the model carry the comparison.
 
-### 11.2 E7b: app-side cache on the phone (needs the phone, after E2, about 30 min)
+### 11.2 E7b: app-side cache on the phone (DONE 2026-12-30; kept here as the procedure)
 Install the new build (it also carries the new SMS filter and the network config from E5), start the server with `DELTA_SYNC=1 STORE_SEED=2000`, run `e7_phone.py run --repeats 10`. It measures:
 - repository read time for the list and for the summary, cold process, 10 repeats, **network-only vs cache**, **Wi-Fi on vs off** (offline: network-only must fail, cache must answer);
 - an offline edit and an offline delete, then reconnect and check the server received both;
