@@ -26,6 +26,9 @@ export interface Transaction {
   sender: string;
   category_overridden: boolean;
   created_at: string;
+  // E7 (in-memory store with DELTA_SYNC=1): revision of the last write and its time
+  rev?: number;
+  updated_at?: string;
 }
 
 function docToTransaction(id: string, data: admin.firestore.DocumentData): Transaction {
@@ -56,16 +59,33 @@ function docToTransaction(id: string, data: admin.firestore.DocumentData): Trans
   };
 }
 
+/** Documents read by one request (Firestore bills per document read). */
+export interface ReadStats { docs_read: number }
+
 /** Fetch every transaction in [from, to]. Firestore query in normal mode, in-memory map in test mode. */
-async function fetchRange(from: Date, to: Date, ordered: boolean): Promise<Transaction[]> {
-  if (config.storeBackend === 'memory') return mem.fetchRange(from, to);
+async function fetchRange(from: Date, to: Date, ordered: boolean, stats?: ReadStats): Promise<Transaction[]> {
+  if (config.storeBackend === 'memory') return mem.fetchRange(from, to, stats);
   let q = db
     .collection(COL)
     .where('received_at', '>=', Timestamp.fromDate(from))
     .where('received_at', '<=', Timestamp.fromDate(to));
   if (ordered) q = q.orderBy('received_at', 'desc');
   const snap = await q.get();
+  if (stats) stats.docs_read = snap.size;
   return snap.docs.map((d) => docToTransaction(d.id, d.data()));
+}
+
+export type ChangeItem =
+  | { op: 'upsert'; rev: number; txn: Transaction }
+  | { op: 'delete'; rev: number; id: string };
+export type ChangesResult =
+  | { resync: true }
+  | { resync: false; changes: ChangeItem[]; next_cursor: string; has_more: boolean };
+
+/** E7: change feed since a cursor (in-memory store only; the Firestore design is an updated_at index with an id tie-break, not implemented). */
+export function getChanges(cursor: string | undefined, limit: number): ChangesResult | 'unsupported' {
+  if (config.storeBackend !== 'memory') return 'unsupported';
+  return mem.changes(cursor, limit);
 }
 
 export async function smsExists(hash: string): Promise<boolean> {
@@ -112,8 +132,32 @@ export interface ListResult {
   has_more: boolean;
 }
 
-export async function listTransactions(opts: ListOptions): Promise<ListResult> {
-  let docs = await fetchRange(opts.from, opts.to, true);
+export async function listTransactions(opts: ListOptions, stats?: ReadStats): Promise<ListResult> {
+  // E6a: read only limit+1 documents instead of the whole range
+  if (config.paginationIndexed) {
+    if (config.storeBackend === 'memory') {
+      const r = await mem.pageIndexed(opts.from, opts.to, { bank: opts.bank, spending_type: opts.spending_type, category: opts.category }, opts.limit, opts.cursor, stats);
+      return { data: r.page, next_cursor: r.hasMore && r.page.length > 0 ? r.page[r.page.length - 1].id : null, has_more: r.hasMore };
+    }
+    // Firestore: only the unfiltered case is pushed down. Filtered pages (bank/type/category, case-insensitive in the original) keep the old path.
+    if (!opts.bank && !opts.spending_type && !opts.category) {
+      let q = db.collection(COL)
+        .where('received_at', '>=', Timestamp.fromDate(opts.from))
+        .where('received_at', '<=', Timestamp.fromDate(opts.to))
+        .orderBy('received_at', 'desc');
+      if (opts.cursor) {
+        const c = await db.collection(COL).doc(opts.cursor).get();
+        if (c.exists) q = q.startAfter(c);
+      }
+      const snap = await q.limit(opts.limit + 1).get();
+      if (stats) stats.docs_read = snap.size + (opts.cursor ? 1 : 0);
+      const all = snap.docs.map((d) => docToTransaction(d.id, d.data()));
+      const hasMore = all.length > opts.limit;
+      const page = all.slice(0, opts.limit);
+      return { data: page, next_cursor: hasMore && page.length > 0 ? page[page.length - 1].id : null, has_more: hasMore };
+    }
+  }
+  let docs = await fetchRange(opts.from, opts.to, true, stats);
 
   if (opts.bank) {
     const bank = opts.bank.toLowerCase();
@@ -152,8 +196,18 @@ export interface Summary {
   by_bank: { bank: string; amount: number }[];
 }
 
-export async function getSummary(from: Date, to: Date): Promise<Summary> {
-  const spending = (await fetchRange(from, to, false)).filter((d) => !NON_SPENDING.has(d.spending_type));
+export async function getSummary(from: Date, to: Date, stats?: ReadStats): Promise<Summary> {
+  // E6b: per-day totals (in-memory store only; the Firestore design would be a daily_summary collection, not implemented)
+  if (config.summaryAggregate && config.storeBackend === 'memory') {
+    const r = await mem.summaryFromAggregates(from, to, stats);
+    return {
+      period: { from: from.toISOString().split('T')[0], to: to.toISOString().split('T')[0] },
+      total_spending: r.total,
+      by_category: [...r.cat.entries()].map(([category, amount]) => ({ category, amount })).sort((a, b) => b.amount - a.amount),
+      by_bank: [...r.bank.entries()].map(([bank, amount]) => ({ bank, amount })).sort((a, b) => b.amount - a.amount),
+    };
+  }
+  const spending = (await fetchRange(from, to, false, stats)).filter((d) => !NON_SPENDING.has(d.spending_type));
 
   const total_spending = spending.reduce((sum, d) => sum + d.amount, 0);
 

@@ -205,3 +205,15 @@ Step-by-step flow on first launch:
 | Charts | MPAndroidChart or Compose Canvas |
 | UI | Jetpack Compose |
 | DI | Hilt |
+
+
+---
+
+## Changes since this spec (course experiments)
+
+- **SMS filter (E5):** advisory sentences such as "do not share your OTP/PIN with anyone" are removed before the OTP patterns are applied, so genuine alerts that end with such a warning are no longer blocked (loss 12 of 127 to 0); a message that only carries a warning is still blocked unless it describes a debit or credit. Strong secret patterns (PIN or password followed by digits) block regardless. SANASA and AMANA were added to the sender whitelist. The OTP block still runs before the whitelist. Details: `experiments/results/e5/README.md`. (Installed on the phone only after the E2 sessions.)
+- **Transport (E5):** the main build denies cleartext HTTP (`network_security_config.xml`); `debug` and `profile` builds allow it for the laptop test server and use a static test token (`EXP_STATIC_TOKEN`).
+- **Batching (E2):** variant A1 stores each SMS in Room table `batch_outbox` and sends one `POST /sms/batch` per window (or when `max_batch` messages wait). Release builds always use A0 (one job and one POST per SMS, as described above). Variants and the trace player are experiment-only.
+- **Offline cache (E7, in the code, not yet run on a phone):** Room tables `txn_cache`, `pending_ops` and `sync_state` (database version 4); list, dashboard and widget read from the cache and sync with `GET /transactions/changes`; category edits and deletes apply locally and are queued. **Delete removes the transaction on the server as well** (the Transaction Detail text above, "does not affect server", is outdated; with the cache it is applied locally first and queued). If the server has no change feed the app uses the network-only path.
+- **Instrumentation (experiment builds only):** `BLK_PIPE` log lines (also written to `blk_pipe.log` on the phone), `DebugSmsInjector` (SMS injection, config, trace start, E7 probes). The app id of experiment builds is `com.budgetlk.app.exp`.
+- **Planned:** UI redesign with budgets (U1) is not built yet; the Settings screen defaults are unchanged.

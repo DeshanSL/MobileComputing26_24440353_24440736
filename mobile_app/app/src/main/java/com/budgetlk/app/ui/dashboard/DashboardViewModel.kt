@@ -1,6 +1,8 @@
 package com.budgetlk.app.ui.dashboard
 
 import android.content.Context
+import android.os.SystemClock
+import com.budgetlk.app.sms.PipelineLog
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.budgetlk.app.data.PendingSmsRepository
@@ -132,15 +134,25 @@ class DashboardViewModel @Inject constructor(
     private fun load() {
         val (from, to) = _state.value.selectedPeriod.dateRange()
         viewModelScope.launch {
+            val t0 = SystemClock.elapsedRealtime()
             _state.value = _state.value.copy(isLoading = true, error = null)
             repository.getSummary(from = from.format(fmt), to = to.format(fmt))
                 .onSuccess { summary ->
+                    PipelineLog.log("summary_loaded", "-", "ms" to (SystemClock.elapsedRealtime() - t0), "source" to repository.lastSource)
                     _state.value = _state.value.copy(isLoading = false, summary = summary)
                     refreshWidget()
                 }
                 .onFailure { e ->
                     _state.value = _state.value.copy(isLoading = false, error = e.message)
                 }
+            // E7: the summary above came from the local copy; bring it up to date and redraw only if something changed
+            val outcome = repository.sync()
+            if (outcome is TransactionRepository.SyncOutcome.Done && outcome.changed) {
+                repository.getSummary(from = from.format(fmt), to = to.format(fmt)).onSuccess { summary ->
+                    _state.value = _state.value.copy(summary = summary)
+                    refreshWidget()
+                }
+            }
         }
     }
 

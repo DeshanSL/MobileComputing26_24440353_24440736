@@ -9,6 +9,12 @@ data class SmsPayload(
     val device_id: String,
 )
 
+// E2: several SMS in one request (POST /sms/batch). Each result carries the HTTP-style code the single endpoint would have returned.
+data class BatchItem(val sender: String, val body: String, val received_at: String)
+data class BatchPayload(val messages: List<BatchItem>, val device_id: String)
+data class BatchResult(val index: Int, val code: Int, val status: String, val retry_after: String? = null)
+data class BatchResponse(val results: List<BatchResult>)
+
 data class Transaction(
     val id: String,
     val bank: String,
@@ -58,3 +64,7 @@ data class CategoryAmount(val category: String, val amount: Double)
 data class BankAmount(val bank: String, val amount: Double)
 
 data class UpdateCategoryRequest(val category: String)
+
+// E7: change feed (GET /transactions/changes). op = "upsert" (txn set) or "delete" (id set).
+data class ChangeItem(val op: String, val rev: Long, val txn: Transaction? = null, val id: String? = null)
+data class ChangesResponse(val changes: List<ChangeItem>, val next_cursor: String, val has_more: Boolean)

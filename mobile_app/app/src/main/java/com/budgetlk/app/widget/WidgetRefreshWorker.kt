@@ -34,6 +34,7 @@ class WidgetRefreshWorker @AssistedInject constructor(
         val from = today.withDayOfMonth(1).format(fmt)
         val to = today.format(fmt)
 
+        repository.sync() // E7: refresh the local copy first (no-op when the cache is off or the server has no change feed)
         return repository.getSummary(from = from, to = to).fold(
             onSuccess = { summary ->
                 val failedCount = pendingSmsRepository.failedSms.first().size

@@ -1,0 +1,20 @@
+{
+ "label": "A0",
+ "variant": "A0",
+ "window_s": 0,
+ "max_batch": 20,
+ "repeats": 3,
+ "gap_s": 360,
+ "delay_s": 150,
+ "trace_duration_s": 918.4,
+ "link_loss_pct": 0,
+ "link_rtt_ms": 10.902,
+ "battery_level_start": 70,
+ "started": "2026-12-27T09:05:53",
+ "expected_end": "2026-12-27T10:10:18",
+ "battery_level_end": 68,
+ "link_after": {
+  "loss_pct": 22,
+  "rtt_ms": 40.448
+ }
+}

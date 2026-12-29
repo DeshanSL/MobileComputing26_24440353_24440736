@@ -1,0 +1,3 @@
+# Phone baseline A0 (valid run)
+3 replays of the 169-message dataset into the `.exp` profile/debug app over the laptop hotspot (192.168.137.1, 0% loss, about 17 ms RTT before the run), phone plugged in, mock LLM median 0.9 s. A0 = one job and one POST per SMS.
+All 136 forwardable messages got a final answer in every run (109 stored, 27 "not a transaction"). Median end-to-end about 1 s. Tails differ between runs (p95 30.0 / 1.6 / 1.8 s) because of a few timeouts and retries (9, 0 and 2 messages retried): they come from the wireless link, not from the app logic. The first attempt (router Wi-Fi with a Gradle build running) is in `invalid_attempt1/` and must not be used.

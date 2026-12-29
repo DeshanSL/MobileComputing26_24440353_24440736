@@ -1,0 +1,37 @@
+{
+  "requests": 169,
+  "wall_s": 32.67,
+  "throughput_rps": 5.17,
+  "status_counts": {
+    "201": 103,
+    "422": 43,
+    "503": 23
+  },
+  "latency_ms": {
+    "mean": 1726.7,
+    "p50": 1200.1,
+    "p95": 4111.6,
+    "p99": 4542.0,
+    "max": 4726.2
+  },
+  "labelled_transactions": 121,
+  "stored": 103,
+  "silently_lost_as_422": 0,
+  "failed_5xx_or_timeout": 18,
+  "total_attempts": 169,
+  "requests_retried": 0,
+  "bytes_sent": 27199,
+  "bytes_received": 12664,
+  "mock_stats": {
+    "requests": 290,
+    "outcomes": {
+      "ok": 146,
+      "rate_limited": 144
+    },
+    "distinct_sms": 169,
+    "duplicate_calls": 121,
+    "max_attempts_for_one_sms": 4,
+    "mean_planned_latency_ms": 484.0,
+    "seed": 26
+  }
+}

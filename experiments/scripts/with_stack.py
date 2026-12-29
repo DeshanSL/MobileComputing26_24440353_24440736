@@ -47,20 +47,24 @@ def main():
     ap.add_argument("--mock-port", type=int, default=8089)
     ap.add_argument("--backend-port", type=int, default=3000)
     ap.add_argument("--backend-env", nargs="*", default=[])
+    ap.add_argument("--skip-build", action="store_true", help="do not rebuild backend/dist (batch runs build once)")
     ap.add_argument("--serve", action="store_true", help="keep the stack running until Ctrl+C (e.g. for the phone)")
     ap.add_argument("--log-dir", default=str(ROOT / "experiments" / "results" / "_logs"))
     a = ap.parse_args(argv)
 
     # always rebuild: a stale dist/ would silently run old code
-    print("building backend...", flush=True)
-    subprocess.run("npx tsc", cwd=BACKEND, shell=True, check=True)
+    if not a.skip_build:
+        print("building backend...", flush=True)
+        subprocess.run("npx tsc", cwd=BACKEND, shell=True, check=True)
 
     logs = Path(a.log_dir)
     logs.mkdir(parents=True, exist_ok=True)
     mock_log = open(logs / "mock.out", "w")
     be_log = open(logs / "backend.out", "w")
 
+    # Rate limits are OFF in experiment stacks (replays run at 20 req/s); the E5 probes switch them on with --backend-env
     env = dict(os.environ, STORE_BACKEND="memory", API_TOKEN="test", PORT=str(a.backend_port),
+               RATE_LIMIT_PER_MIN="0", RATE_LIMIT_SMS_PER_MIN="0",
                OPENROUTER_BASE_URL=f"http://127.0.0.1:{a.mock_port}/api/v1")
     for kv in a.backend_env:
         k, v = kv.split("=", 1)

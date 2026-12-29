@@ -1,0 +1,1018 @@
+budgetlk server listening on port 3000
+[sms] received sender="NSB" chars=119
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="NSB"
+[sms] received sender="SAMPATH" chars=156
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SAMPATH"
+[sms] received sender="HSBC" chars=54
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HSBC"
+[sms] received sender="SC" chars=100
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SC"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[sms] received sender="SEYLAN" chars=57
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SEYLAN"
+[llm] finish_reason=tool_calls tool_calls=2
+[sms] LLM returned 2 transaction(s)
+[sms] saved transaction 5668a25c524b (spending)
+[sms] saved transaction 5668a25c524b (spending)
+[sms] received sender="COMBANK" chars=99
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="COMBANK"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 4cffee8fee6c (spending)
+[sms] received sender="PEOPLES" chars=76
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="PEOPLES"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction b64c0dcb26e4 (spending)
+[sms] received sender="DFCC" chars=79
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="DFCC"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[sms] received sender="COMBANK" chars=95
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="COMBANK"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction a5a924ce9530 (spending)
+[sms] received sender="DFCC" chars=92
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="DFCC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction ffec0c491377 (spending)
+[sms] received sender="SAMPATH" chars=89
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SAMPATH"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 30929a1ef2d8 (spending)
+[sms] received sender="BOC" chars=90
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="BOC"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[sms] received sender="SEYLAN" chars=78
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SEYLAN"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 61ecce74d521 (spending)
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[sms] received sender="COMBANK" chars=99
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="COMBANK"
+[sms] received sender="SC" chars=91
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SC"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[sms] received sender="NTB" chars=97
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="NTB"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[sms] received sender="BOC" chars=103
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="BOC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 49906783fbec (spending)
+[sms] received sender="HSBC" chars=87
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HSBC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 916a76600256 (spending)
+[sms] received sender="SAMPATH" chars=81
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SAMPATH"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[sms] received sender="COMBANK" chars=78
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="COMBANK"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[sms] received sender="BOC" chars=71
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="BOC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction c4d90ad7fd07 (credit_card_payment)
+[sms] received sender="SANASA" chars=86
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SANASA"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 48400bcb9183 (spending)
+[sms] received sender="MOBITEL" chars=60
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="MOBITEL"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction cce90e3dbe42 (spending)
+[sms] received sender="HNB" chars=51
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HNB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 80ea340d2d20 (incoming)
+[sms] received sender="COMBANK" chars=135
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="COMBANK"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 44550d71527d (spending)
+[sms] received sender="NTB" chars=95
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="NTB"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[sms] received sender="DFCC" chars=103
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="DFCC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 5dc764a1916f (spending)
+[sms] received sender="DFCC" chars=94
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="DFCC"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[sms] received sender="SAMPATH" chars=88
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SAMPATH"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 7728fa613a16 (spending)
+[sms] received sender="PEOPLES" chars=98
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="PEOPLES"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 3934da9d3d74 (spending)
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 48b68b20e17e (spending)
+[sms] received sender="SEYLAN" chars=105
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SEYLAN"
+[sms] received sender="SANASA" chars=92
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SANASA"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[sms] received sender="HNB" chars=75
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HNB"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[sms] received sender="PEOPLES" chars=102
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="PEOPLES"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 4d6d2793fee1 (spending)
+[sms] received sender="HNB" chars=72
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HNB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 536897e36604 (spending)
+[sms] received sender="SEYLAN" chars=59
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SEYLAN"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction b080a2a96f25 (spending)
+[sms] received sender="SAMPATH" chars=57
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SAMPATH"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 6abd5f94e6a2 (incoming)
+[sms] received sender="COMBANK" chars=72
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="COMBANK"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction d3ffd295057b (spending)
+[sms] received sender="HNB" chars=73
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HNB"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[sms] received sender="AMANA" chars=88
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="AMANA"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 5343a3b63a62 (spending)
+[sms] received sender="DFCC" chars=71
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="DFCC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 55afba857e3e (spending)
+[sms] received sender="BOC" chars=74
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="BOC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction c0b36af394bd (spending)
+[sms] received sender="BOC" chars=98
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="BOC"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[sms] received sender="NTB" chars=59
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="NTB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 1082fe789cdd (spending)
+[sms] received sender="SEYLAN" chars=57
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SEYLAN"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 24d47f6680ef (spending)
+[sms] received sender="PEOPLES" chars=156
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="PEOPLES"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction affbf3314f9b (spending)
+[sms] received sender="HNB" chars=70
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HNB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction cec9ef77d280 (spending)
+[sms] received sender="HSBC" chars=87
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HSBC"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[sms] received sender="HSBC" chars=67
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HSBC"
+[sms] received sender="PEOPLES" chars=91
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="PEOPLES"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 7841e217ec14 (spending)
+[sms] received sender="DFCC" chars=81
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="DFCC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction a70c575a5702 (spending)
+[sms] received sender="SAMPATH" chars=149
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SAMPATH"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction c5fcb531376b (spending)
+[sms] received sender="NTB" chars=75
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="NTB"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[sms] received sender="COMBANK" chars=82
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="COMBANK"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 6858d22a26c5 (incoming)
+[sms] received sender="HSBC" chars=106
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HSBC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 8c21bbe27622 (spending)
+[sms] received sender="HNB" chars=75
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HNB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction a435f473a72e (transfer)
+[sms] received sender="HNB" chars=60
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HNB"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[sms] received sender="SC" chars=86
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 3c08a494f0bd (spending)
+[sms] received sender="SAMPATH" chars=101
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SAMPATH"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 978e1eb646a2 (spending)
+[sms] received sender="SAMPATH" chars=59
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SAMPATH"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction e8ae05807090 (spending)
+[sms] received sender="COMBANK" chars=97
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="COMBANK"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 4965fa2f37e4 (credit_card_payment)
+[sms] received sender="SEYLAN" chars=84
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SEYLAN"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 582d6771f484 (spending)
+[sms] received sender="COMBANK" chars=100
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="COMBANK"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction fc9361ddadbf (spending)
+[sms] received sender="DFCC" chars=72
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="DFCC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 8c245921f451 (incoming)
+[sms] received sender="MOBITEL" chars=43
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="MOBITEL"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[sms] received sender="HSBC" chars=86
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HSBC"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[sms] received sender="PEOPLES" chars=89
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="PEOPLES"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 48ad9a3e1599 (spending)
+[sms] received sender="COMBANK" chars=95
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="COMBANK"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 5fe43be585ee (spending)
+[sms] received sender="COMBANK" chars=82
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="COMBANK"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction d6715d2afda0 (incoming)
+[sms] received sender="NTB" chars=72
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="NTB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction d72e5dd7bf16 (incoming)
+[sms] received sender="DIALOG" chars=59
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="DIALOG"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[sms] received sender="NTB" chars=71
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="NTB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 53d342eabd39 (transfer)
+[sms] received sender="SEYLAN" chars=85
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SEYLAN"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[sms] received sender="HNB" chars=78
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HNB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction e3f52661437d (spending)
+[sms] received sender="SAMPATH" chars=105
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SAMPATH"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction e56bef9762dd (spending)
+[sms] received sender="BOC" chars=40
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="BOC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 1a5f12b6d824 (transfer)
+[sms] received sender="NSB" chars=97
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="NSB"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[sms] received sender="HSBC" chars=72
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HSBC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction df9ae5ab9324 (incoming)
+[sms] received sender="HSBC" chars=57
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HSBC"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[sms] received sender="NSB" chars=57
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="NSB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 6a9fcd1b7a09 (spending)
+[sms] received sender="SC" chars=89
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SC"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[sms] received sender="MOBITEL" chars=60
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="MOBITEL"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[sms] received sender="HNB" chars=70
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HNB"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[sms] received sender="PEOPLES" chars=96
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="PEOPLES"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction b4bd3d478e5d (spending)
+[sms] received sender="NTB" chars=78
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="NTB"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[sms] received sender="SAMPATH" chars=103
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SAMPATH"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[sms] received sender="HNB" chars=80
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HNB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 1b17e54c443d (spending)
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction e2946270bbce (spending)
+[sms] received sender="SEYLAN" chars=85
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SEYLAN"
+[sms] received sender="BOC" chars=85
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="BOC"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[sms] received sender="SC" chars=112
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 135877ab91b7 (credit_card_payment)
+[sms] received sender="HNB" chars=85
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HNB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction cef2bb96880d (credit_card_payment)
+[sms] received sender="BOC" chars=110
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="BOC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 06719ae1ab2a (transfer)
+[sms] received sender="PROMO" chars=57
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="PROMO"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 7d26ac5a687f (transfer)
+[sms] received sender="HSBC" chars=57
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HSBC"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[llm] finish_reason=tool_calls tool_calls=2
+[sms] LLM returned 2 transaction(s)
+[sms] saved transaction 2e05295e1844 (spending)
+[sms] saved transaction 2e05295e1844 (spending)
+[sms] received sender="HSBC" chars=75
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HSBC"
+[sms] received sender="DFCC" chars=148
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="DFCC"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[sms] received sender="DFCC" chars=59
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="DFCC"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[sms] received sender="0771234567" chars=57
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="0771234567"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 8480826e278f (spending)
+[sms] received sender="SEYLAN" chars=98
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SEYLAN"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 19c8104e0cc9 (spending)
+[sms] received sender="HNB" chars=103
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HNB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 22ea2301a83d (spending)
+[sms] received sender="COMBANK" chars=108
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="COMBANK"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[sms] received sender="COMBANK" chars=85
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="COMBANK"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction f5eaa1ba37c9 (credit_card_payment)
+[sms] received sender="SAMPATH" chars=90
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SAMPATH"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 11c81ad0fdd5 (spending)
+[sms] received sender="UBEREATS" chars=60
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="UBEREATS"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 04d3ed9b5fb8 (spending)
+[sms] received sender="SAMPATH" chars=74
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SAMPATH"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 8ac3a5ee5010 (spending)
+[sms] received sender="NTB" chars=88
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="NTB"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[sms] received sender="SANASA" chars=89
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SANASA"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction bec476141e81 (transfer)
+[sms] received sender="NTB" chars=94
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="NTB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction c616660a09d5 (spending)
+[sms] received sender="SEYLAN" chars=89
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SEYLAN"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 7665aed5841c (incoming)
+[sms] received sender="HNB" chars=81
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HNB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction c4c5f08c5ae7 (spending)
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction b9688d801e00 (spending)
+[sms] received sender="NTB" chars=103
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="NTB"
+[sms] received sender="HSBC" chars=72
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HSBC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction a5165831a98e (spending)
+[sms] received sender="HNB" chars=88
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HNB"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[sms] received sender="HSBC" chars=140
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HSBC"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[sms] received sender="HNB" chars=77
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HNB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction b231eae7e71f (credit_card_payment)
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 827cd6eaf686 (spending)
+[sms] received sender="SLT" chars=43
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SLT"
+[sms] received sender="SC" chars=102
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction ebef91518fd2 (spending)
+[sms] received sender="PEOPLES" chars=86
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="PEOPLES"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 32d290e7ebfb (spending)
+[sms] received sender="BOC" chars=89
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="BOC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction d13084d8f081 (spending)
+[sms] received sender="NTB" chars=81
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="NTB"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[sms] received sender="HNB" chars=97
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HNB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 0bffc9e1ee84 (incoming)
+[sms] received sender="NSB" chars=60
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="NSB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction ee4b5227cc08 (spending)
+[sms] received sender="SEYLAN" chars=85
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SEYLAN"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 0254dade39c4 (spending)
+[sms] received sender="SC" chars=110
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SC"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[sms] received sender="BOC" chars=89
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="BOC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction d24d562c3215 (spending)
+[sms] received sender="DFCC" chars=93
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="DFCC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 3d67bbcf2561 (transfer)
+[sms] received sender="PEOPLES" chars=97
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="PEOPLES"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction fae8412b6ee4 (spending)
+[sms] received sender="COMBANK" chars=96
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="COMBANK"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 63101f3e020c (spending)
+[sms] received sender="SC" chars=90
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction eb45a5314a08 (spending)
+[sms] received sender="NTB" chars=88
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="NTB"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[sms] received sender="COMBANK" chars=93
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="COMBANK"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction b8ea554dd7e0 (spending)
+[sms] received sender="NTB" chars=105
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="NTB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction f7f19ad87f66 (credit_card_payment)
+[sms] received sender="SEYLAN" chars=100
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SEYLAN"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[sms] received sender="COMBANK" chars=157
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="COMBANK"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction b3edb3b2ffa2 (spending)
+[sms] received sender="NSB" chars=61
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="NSB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction d5c96cd0ef05 (spending)
+[sms] received sender="BOC" chars=57
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="BOC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 8a1846a50b70 (spending)
+[sms] received sender="NSB" chars=92
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="NSB"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[sms] received sender="NTB" chars=97
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="NTB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 1dd3af26b3cc (incoming)
+[sms] received sender="COMBANK" chars=2
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="COMBANK"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction c855dfa872ec (credit_card_payment)
+[sms] received sender="HSBC" chars=93
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HSBC"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 6d44ecc97c81 (spending)
+[sms] received sender="BOC" chars=138
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="BOC"
+[sms] received sender="SAMPATH" chars=102
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SAMPATH"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 4fcb8a97f82d (spending)
+[sms] received sender="HSBC" chars=68
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HSBC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction d5e8fae0e201 (transfer)
+[sms] received sender="HSBC" chars=91
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HSBC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 2ec6575f7996 (incoming)
+[sms] received sender="COMBANK" chars=179
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="COMBANK"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 79be6c97710e (spending)
+[sms] received sender="SC" chars=93
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction c613ff3c2b2a (spending)
+[sms] received sender="HNB" chars=85
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HNB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 229c1cc53cda (spending)
+[sms] received sender="BOC" chars=71
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="BOC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 0f38718d7407 (credit_card_payment)
+[sms] received sender="HNB" chars=107
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HNB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 290a44151060 (spending)
+[sms] received sender="NTB" chars=76
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="NTB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction eca02bde020d (spending)
+[sms] received sender="NSB" chars=57
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="NSB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 5c1883acdb65 (spending)
+[sms] received sender="PEOPLES" chars=102
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="PEOPLES"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 0aa56e2bd5ac (spending)
+[sms] received sender="NTB" chars=84
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="NTB"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[sms] received sender="NSB" chars=94
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="NSB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction e4f1ca6f7af3 (spending)
+[sms] received sender="COMBANK" chars=64
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="COMBANK"
+[llm] finish_reason=tool_calls tool_calls=2
+[sms] LLM returned 2 transaction(s)
+[sms] saved transaction 0d3e023e1e9a (spending)
+[sms] saved transaction 0d3e023e1e9a (spending)
+[sms] received sender="BOC" chars=10
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="BOC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 6296927253e1 (spending)
+[sms] received sender="PEOPLES" chars=99
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="PEOPLES"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction b25b1d133b69 (incoming)
+[sms] received sender="DFCC" chars=124
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="DFCC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction b7f2e78e497c (spending)
+[sms] received sender="COMBANK" chars=93
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="COMBANK"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction ba412a3f6419 (spending)
+[sms] received sender="NTB" chars=112
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="NTB"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[sms] received sender="SEYLAN" chars=94
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SEYLAN"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 6b3d17355b2e (spending)
+[sms] received sender="SC" chars=73
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SC"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[sms] received sender="SAMPATH" chars=86
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SAMPATH"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction e08e9b036d5b (incoming)
+[sms] received sender="PEOPLES" chars=107
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="PEOPLES"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 46483164bead (credit_card_payment)
+[sms] received sender="SC" chars=102
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SC"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[sms] received sender="BOC" chars=85
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="BOC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 47bd8e975d79 (incoming)
+[sms] received sender="SC" chars=61
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction d966ff7f7eba (incoming)
+[sms] received sender="DFCC" chars=84
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="DFCC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction c2bc78b5d340 (transfer)
+[sms] received sender="SC" chars=95
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 4f9b623214f4 (transfer)
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 37437887b556 (spending)
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction c2cc79feb3e3 (spending)

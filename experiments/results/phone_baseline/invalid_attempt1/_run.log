@@ -1,0 +1,9 @@
+injected 169/169 in 169.2s (0 failed)
+waiting 25s for the jobs to finish...
+saved 657 log lines to ../results/phone_baseline/A0_r1.logcat
+injected 169/169 in 172.4s (0 failed)
+waiting 25s for the jobs to finish...
+saved 851 log lines to ../results/phone_baseline/A0_r2.logcat
+injected 169/169 in 151.3s (0 failed)
+waiting 25s for the jobs to finish...
+saved 808 log lines to ../results/phone_baseline/A0_r3.logcat

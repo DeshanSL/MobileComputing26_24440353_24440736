@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Experiment builds only: adb entry points (see DebugSmsInjector.kt, TracePlayer.kt). -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+    <application>
+        <receiver
+            android:name="com.budgetlk.app.sms.DebugSmsInjector"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.budgetlk.app.INJECT_SMS" />
+                <action android:name="com.budgetlk.app.SET_CONFIG" />
+                <action android:name="com.budgetlk.app.START_TRACE" />
+                <action android:name="com.budgetlk.app.E7_PROBE" />
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="com.budgetlk.app.sms.TraceAlarmReceiver"
+            android:exported="false" />
+    </application>
+</manifest>

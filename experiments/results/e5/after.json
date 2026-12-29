@@ -1,0 +1,178 @@
+[
+ {
+  "id": "AU1",
+  "area": "auth",
+  "probe": "no token",
+  "secure_behaviour": "401",
+  "result": "PASS",
+  "observed": "HTTP 401"
+ },
+ {
+  "id": "AU2",
+  "area": "auth",
+  "probe": "garbage bearer token",
+  "secure_behaviour": "401",
+  "result": "PASS",
+  "observed": "HTTP 401 in 0.4s"
+ },
+ {
+  "id": "IV1",
+  "area": "input",
+  "probe": "malformed JSON",
+  "secure_behaviour": "400",
+  "result": "PASS",
+  "observed": "HTTP 400"
+ },
+ {
+  "id": "IV2",
+  "area": "input",
+  "probe": "1 MB request body",
+  "secure_behaviour": "413",
+  "result": "PASS",
+  "observed": "HTTP 413"
+ },
+ {
+  "id": "IV3",
+  "area": "input",
+  "probe": "sender of wrong type",
+  "secure_behaviour": "400",
+  "result": "PASS",
+  "observed": "HTTP 400"
+ },
+ {
+  "id": "IV4",
+  "area": "input",
+  "probe": "SMS body of 50,000 characters (an SMS is at most about 1,600)",
+  "secure_behaviour": "400 or 413",
+  "result": "PASS",
+  "observed": "HTTP 400"
+ },
+ {
+  "id": "IV5",
+  "area": "input",
+  "probe": "received_at is not a date",
+  "secure_behaviour": "400 (and never 500)",
+  "result": "PASS",
+  "observed": "HTTP 400"
+ },
+ {
+  "id": "IV6",
+  "area": "input",
+  "probe": "sender of 5,000 characters",
+  "secure_behaviour": "400",
+  "result": "PASS",
+  "observed": "HTTP 400"
+ },
+ {
+  "id": "IV7",
+  "area": "input",
+  "probe": "query type confusion (arrays / objects in filters)",
+  "secure_behaviour": "no 5xx",
+  "result": "PASS",
+  "observed": "HTTP 400"
+ },
+ {
+  "id": "IV8",
+  "area": "input",
+  "probe": "category of 10,000 characters",
+  "secure_behaviour": "400",
+  "result": "PASS",
+  "observed": "HTTP 400"
+ },
+ {
+  "id": "IV9",
+  "area": "input",
+  "probe": "batch of 101 messages (limit 100)",
+  "secure_behaviour": "400",
+  "result": "PASS",
+  "observed": "HTTP 400"
+ },
+ {
+  "id": "IL1",
+  "area": "headers",
+  "probe": "X-Powered-By header",
+  "secure_behaviour": "absent",
+  "result": "PASS",
+  "observed": "x-powered-by=None"
+ },
+ {
+  "id": "IL2",
+  "area": "headers",
+  "probe": "X-Content-Type-Options",
+  "secure_behaviour": "nosniff",
+  "result": "PASS",
+  "observed": "nosniff"
+ },
+ {
+  "id": "IL3",
+  "area": "headers",
+  "probe": "Cache-Control on /transactions",
+  "secure_behaviour": "no-store",
+  "result": "PASS",
+  "observed": "no-store"
+ },
+ {
+  "id": "IL5",
+  "area": "privacy",
+  "probe": "SMS body text in the server log",
+  "secure_behaviour": "absent",
+  "result": "PASS",
+  "observed": "canary not found in log (493 chars read)"
+ },
+ {
+  "id": "LO1",
+  "area": "llm-output",
+  "probe": "model returns an absurd amount (1e15) that is not in the SMS",
+  "secure_behaviour": "not stored (4xx/422)",
+  "result": "PASS",
+  "observed": "HTTP 422"
+ },
+ {
+  "id": "LO2",
+  "area": "llm-output",
+  "probe": "model returns a 5,800-character category",
+  "secure_behaviour": "category replaced or rejected",
+  "result": "PASS",
+  "observed": "HTTP 201; long categories stored: 0"
+ },
+ {
+  "id": "LO3",
+  "area": "llm-output",
+  "probe": "model returns a 20,000-character merchant",
+  "secure_behaviour": "truncated or rejected",
+  "result": "PASS",
+  "observed": "HTTP 201; long merchants stored: 0"
+ },
+ {
+  "id": "LO4",
+  "area": "llm-output",
+  "probe": "model returns an invalid received_at",
+  "secure_behaviour": "no 5xx; SMS time used",
+  "result": "PASS",
+  "observed": "HTTP 201"
+ },
+ {
+  "id": "LO5",
+  "area": "llm-output",
+  "probe": "non-transaction SMS makes the (manipulated) model invent a transaction",
+  "secure_behaviour": "not stored",
+  "result": "PASS",
+  "observed": "HTTP 422; forged rows stored: 0"
+ },
+ {
+  "id": "RL2",
+  "area": "abuse",
+  "probe": "300 distinct SMS in a burst from one client (each costs an LLM call)",
+  "secure_behaviour": "LLM calls capped (429s)",
+  "result": "PASS",
+  "observed": "291 of 300 answered 429; 9 LLM calls made"
+ },
+ {
+  "id": "RL1",
+  "area": "abuse",
+  "probe": "300 authenticated reads in a burst from one client",
+  "secure_behaviour": "some 429 (rate limited)",
+  "result": "PASS",
+  "observed": "60 of 300 answered 429 in 0.6s"
+ }
+]

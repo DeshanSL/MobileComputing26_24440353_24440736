@@ -1,0 +1,7 @@
+{
+  "clean": {
+    "mock": "--latency-median-ms 900 --latency-sigma 0.35",
+    "replay": "--concurrency 4",
+    "what": "no faults, 4 requests in flight"
+  }
+}

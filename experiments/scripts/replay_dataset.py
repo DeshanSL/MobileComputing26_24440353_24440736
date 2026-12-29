@@ -54,7 +54,15 @@ def main():
     ap.add_argument("--concurrency", type=int, default=1)
     ap.add_argument("--rate", type=float, default=0, help="requests/s, open loop (overrides concurrency pacing)")
     ap.add_argument("--timeout", type=float, default=30, help="client timeout, seconds")
+    ap.add_argument("--retries", type=int, default=0,
+                    help="MODELLED phone retry: on 5xx or timeout retry up to N more times (422/2xx/4xx are final)")
+    ap.add_argument("--backoff-ms", type=float, default=1000, help="retry backoff base: base*2^k, scaled down from the app's 30 s")
+    ap.add_argument("--dup", type=int, default=1,
+                    help="send each message N times at the same moment (models a retry racing the original, or two jobs for one SMS)")
+    ap.add_argument("--mock-schedule", default="",
+                    help='change the mock during the run, e.g. "0:timeout_rate=1;40:timeout_rate=0" (seconds from start)')
     ap.add_argument("--seed", type=int, default=26)
+    ap.add_argument("--mock", default="http://127.0.0.1:8089", help="mock LLM URL, to read its /__stats at the end")
     ap.add_argument("--include-ambiguous", action="store_true")
     a = ap.parse_args()
 
@@ -72,16 +80,46 @@ def main():
     results = []
 
     def run(job):
+        if a.dup > 1:
+            ths = [threading.Thread(target=run_one, args=(job, c)) for c in range(a.dup)]
+            [t.start() for t in ths]; [t.join() for t in ths]
+        else:
+            run_one(job, 0)
+
+    def run_one(job, copy):
         rep, r, payload = job
-        status, ms, rb, sb = send(a.url, a.token, payload, a.timeout)
-        rec = {"rep": rep, "id": r["id"], "case": r.get("case_type"), "status": status,
+        t_first = time.perf_counter(); attempts = 0; rb_tot = sb_tot = 0
+        while True:
+            status, ms, rb, sb = send(a.url, a.token, payload, a.timeout)
+            attempts += 1; rb_tot += rb; sb_tot += sb
+            if not (status == -1 or status >= 500) or attempts > a.retries:
+                break
+            time.sleep(a.backoff_ms * 2 ** (attempts - 1) / 1000)
+        ms = (time.perf_counter() - t_first) * 1000  # end to end, including retries and backoff
+        rb, sb = rb_tot, sb_tot
+        rec = {"rep": rep, "id": r["id"], "case": r.get("case_type"), "status": status, "attempts": attempts, "copy": copy,
+               "t0_ms": round((t_first - t_start) * 1000, 1),
                "latency_ms": round(ms, 1), "req_bytes": rb, "res_bytes": sb,
                "expected_txns": len(r["labels"]["transactions"]),
                "should_reach_server": r["labels"]["should_reach_server"]}
         with lock:
             f.write(json.dumps(rec) + "\n"); results.append(rec)
 
+    def apply_schedule():
+        for item in sorted(((float(x.split(":", 1)[0]), x.split(":", 1)[1]) for x in a.mock_schedule.split(";") if x.strip())):
+            d = t_start + item[0] - time.perf_counter()
+            if d > 0: time.sleep(d)
+            upd = {k: (float(v) if "." in v else int(v)) for k, v in (kv.split("=") for kv in item[1].split(","))}
+            try:
+                req = urllib.request.Request(a.mock + "/__config", data=json.dumps(upd).encode(), method="POST",
+                                             headers={"Content-Type": "application/json"})
+                urllib.request.urlopen(req, timeout=3).read()
+            except Exception as e:
+                print("schedule failed:", e, file=sys.stderr)
+
     t_start = time.perf_counter()
+    if a.mock_schedule:
+        threading.Thread(target=apply_schedule, daemon=True).start()
     if a.rate > 0:
         with ThreadPoolExecutor(max_workers=256) as ex:
             nxt = time.perf_counter()
@@ -96,6 +134,7 @@ def main():
     wall = time.perf_counter() - t_start
     f.close()
 
+    results = [r for r in results if r["copy"] == 0] if a.dup > 1 else results  # per-message stats use the first copy
     n = len(results)
     lat = [r["latency_ms"] for r in results]
     by = {}
@@ -111,8 +150,15 @@ def main():
                        "p50": pct(lat, 50), "p95": pct(lat, 95), "p99": pct(lat, 99), "max": max(lat, default=None)},
         "labelled_transactions": len(txn), "stored": stored,
         "silently_lost_as_422": lost_422, "failed_5xx_or_timeout": failed,
+        "total_attempts": sum(r["attempts"] for r in results),
+        "requests_retried": sum(1 for r in results if r["attempts"] > 1),
         "bytes_sent": sum(r["req_bytes"] for r in results), "bytes_received": sum(r["res_bytes"] for r in results),
     }
+    try:
+        with urllib.request.urlopen(a.mock + "/__stats", timeout=3) as r:
+            summary["mock_stats"] = json.loads(r.read())
+    except Exception:
+        pass
     Path(str(out) + ".summary.json").write_text(json.dumps(summary, indent=2))
     print(json.dumps(summary, indent=2))
 

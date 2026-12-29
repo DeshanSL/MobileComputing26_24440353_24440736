@@ -17,7 +17,12 @@ Behaviour knobs (CLI flags set the start-up values; change them live with POST /
   drop_rate          fraction where the connection is closed with no response
   bad_body_rate      fraction answered 200 with a non-JSON body (HTML error page)
   bad_args_rate      fraction answered 200 with tool-call arguments that are not valid JSON
+  override_args      (E5) dict merged into every tool call's arguments, to test server-side validation
+  forge_call         (E5) dict: non-transaction SMS also get a tool call with these arguments (simulated prompt injection)
   fail_first_n       the first N attempts for each distinct SMS fail with error_status (transient failure)
+  rate_limit_per_s   if > 0, a sliding 1 s window; arrivals above N are answered 429 immediately with
+                     Retry-After (retry_after_s, default 1). By default only accepted arrivals count toward the
+                     limit; rate_limit_counts_rejected=1 makes rejected ones count too.
 Control endpoints:  GET/POST /__config   POST /__reset[?seed=N]   GET /__stats   GET /__health
 
 Limits: latency numbers are an ASSUMED profile, not measured from a real provider. With concurrent
@@ -43,6 +48,10 @@ DEFAULTS = {
     "timeout_rate": 0.0, "hang_ms": 60000,
     "drop_rate": 0.0, "bad_body_rate": 0.0, "bad_args_rate": 0.0,
     "fail_first_n": 0,
+    "override_args": {},  # E5 attack tests: dict merged into every tool call's arguments (a model that was talked into odd values)
+    "forge_call": {},     # E5 attack tests: if non-empty, SMS that are NOT transactions also get a tool call with these arguments
+    "rate_limit_counts_rejected": 0,  # 1 = rejected (429) arrivals also count toward the limit (punishes retries harder)
+    "rate_limit_per_s": 0,   # provider rate limit: more than N arrivals in any 1 s window -> HTTP 429 (0 = off)
 }
 
 
@@ -66,6 +75,7 @@ class State:
             self.outcomes = {}
             self.attempts = {}   # body hash -> number of requests seen
             self.lat_sum = 0.0
+            self.arrivals = []  # arrival times for the rate limit
 
     def log(self, rec):
         if self.log_f:
@@ -89,12 +99,16 @@ def parse_user_message(text):
     return (m.group(1), m.group(2), m.group(3)) if m else (None, text, "")
 
 
-def tool_calls_for(body, received_at, truth, bad_args):
+def tool_calls_for(body, received_at, truth, bad_args, override=None, forge=None):
     txns = truth.get(body, [])
+    if not txns and forge:
+        txns = [dict(forge)]
     calls = []
     for i, t in enumerate(txns):
         args = {k: v for k, v in t.items() if v is not None}
         args["received_at"] = received_at
+        if override:
+            args.update(override)
         s = json.dumps(args)
         if bad_args:
             s = s[: max(10, len(s) // 2)]  # truncated JSON
@@ -179,7 +193,7 @@ class Handler(BaseHTTPRequestHandler):
         except Exception:
             return self.send_json(400, {"error": {"message": "malformed request"}})
         sender, body, received_at = parse_user_message(user)
-        key = hashlib.sha256(body.encode()).hexdigest()[:12]
+        key = hashlib.sha256(user.encode()).hexdigest()[:12]  # sender+body+received_at, same as the server dedupe key
         cfg = st.cfg
 
         with st.lock:  # decide this request's fate
@@ -190,7 +204,14 @@ class Handler(BaseHTTPRequestHandler):
             r = [st.rng.random() for _ in range(6)]
             sigma = cfg["latency_sigma"]
             lat = cfg["latency_median_ms"] * (math.exp(st.rng.gauss(0, sigma)) if sigma > 0 else 1.0)
-            if attempt <= cfg["fail_first_n"]:
+            now = time.time()
+            st.arrivals = [a for a in st.arrivals if now - a < 1.0]
+            limited = bool(cfg["rate_limit_per_s"]) and len(st.arrivals) >= cfg["rate_limit_per_s"]
+            if not limited or cfg["rate_limit_counts_rejected"]:
+                st.arrivals.append(now)
+            if limited:
+                outcome = "rate_limited"
+            elif attempt <= cfg["fail_first_n"]:
                 outcome = "error"
             elif r[0] < cfg["drop_rate"]:
                 outcome = "dropped"
@@ -205,7 +226,7 @@ class Handler(BaseHTTPRequestHandler):
             else:
                 outcome = "ok"
             st.outcomes[outcome] = st.outcomes.get(outcome, 0) + 1
-            st.lat_sum += lat if outcome not in ("dropped", "timeout") else 0
+            st.lat_sum += lat if outcome not in ("dropped", "timeout", "rate_limited") else 0
 
         rec = {"ts": t0, "req": rid, "sms": key, "attempt": attempt, "outcome": outcome,
                "planned_latency_ms": round(lat, 1), "sender": sender}
@@ -223,6 +244,10 @@ class Handler(BaseHTTPRequestHandler):
             time.sleep(cfg["hang_ms"] / 1000)
             return self.send_json(504, {"error": {"message": "mock gateway timeout"}})
 
+        if outcome == "rate_limited":
+            st.log(rec)
+            return self.send_json(429, {"error": {"message": "mock rate limit"}},
+                                  {"Retry-After": cfg["retry_after_s"] or 1})
         time.sleep(lat / 1000)
         if outcome == "error":
             hdr = {"Retry-After": cfg["retry_after_s"]} if cfg["retry_after_s"] else None
@@ -241,7 +266,8 @@ class Handler(BaseHTTPRequestHandler):
                 pass
             return
 
-        calls = tool_calls_for(body, received_at, st.truth, bad_args=(outcome == "bad_args"))
+        calls = tool_calls_for(body, received_at, st.truth, bad_args=(outcome == "bad_args"),
+                               override=st.cfg.get("override_args"), forge=st.cfg.get("forge_call"))
         msg = {"role": "assistant", "content": None if calls else "No transaction found."}
         if calls:
             msg["tool_calls"] = calls

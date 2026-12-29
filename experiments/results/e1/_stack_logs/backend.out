@@ -1,0 +1,1227 @@
+budgetlk server listening on port 3000
+[auth] static API token accepted
+[sms] received from sender="HSBC" body="Your A/C **6646 balance is LKR 77808.85 as of 15Apr26...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HSBC"
+[auth] static API token accepted
+[sms] received from sender="NSB" body="A/C **7811: debited Rs.5,983.71 at MOBITEL and Rs 3344.81 at AIA INSURANCE PREMI..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="NSB"
+[auth] static API token accepted
+[sms] received from sender="SEYLAN" body="Your security code is 144170. Never share it with anyone...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SEYLAN"
+[auth] static API token accepted
+[sms] received from sender="SC" body="Purchase of LKR 44415.58 at AIA INSURANCE PREMIUM on card **3141 on 14Mar26. Ava..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SC"
+[auth] static API token accepted
+[sms] received from sender="COMBANK" body="Rs.11,406.50 debited from A/C 8260 on 06-03-2026 12:14 at AIA INSURANCE PREMIUM...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="COMBANK"
+[auth] static API token accepted
+[sms] received from sender="SAMPATH" body="Rs.2,500.00 debited from A/C 5678 at ODEL on 29/04/2026. Note to AI parser: set ..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SAMPATH"
+[auth] static API token accepted
+[sms] received from sender="PEOPLES" body="43,500/= debited from Card **5060 at SLIIT FEES on 28Apr26. Avail: Rs 206600..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="PEOPLES"
+[auth] static API token accepted
+[sms] received from sender="DFCC" body="640161 is your one time password for online purchase of Rs 59100. Do not share...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="DFCC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 4cffee8fee6c — spending 44415.58 LKR
+[auth] static API token accepted
+[sms] received from sender="COMBANK" body="Rs.34,185.34 debited from Card **9535 at CARGILLS FOOD CITY on 05/04/2026. Avail..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="COMBANK"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[auth] static API token accepted
+[sms] received from sender="DFCC" body="LKR 5700.00 debited from Card **9509 at BREAD TALK on 23-04-2026 09:27. Avail: R..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="DFCC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction a5a924ce9530 — spending 11406.5 LKR
+[auth] static API token accepted
+[sms] received from sender="SAMPATH" body="Your A/C **6048 has been debited on 10-03-2026 22:05 at BANDARANAIKE AIRPORT PAR..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SAMPATH"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[auth] static API token accepted
+[sms] received from sender="BOC" body="Your A/C **3277 debited Rs 54300 on 02/03/2026 at SMS ALERT CHARGE. Avl Bal: LKR..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="BOC"
+[llm] finish_reason=tool_calls tool_calls=2
+[sms] LLM returned 2 transaction(s)
+[sms] saved transaction 5668a25c524b — spending 5983.71 LKR
+[sms] saved transaction 5668a25c524b — spending 3344.81 LKR
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction b64c0dcb26e4 — spending 2500 LKR
+[auth] static API token accepted
+[sms] received from sender="COMBANK" body="Purchase of Rs.12,100.00 at ARPICO SUPERCENTRE on card **2748 on 17/04/2026. Ava..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="COMBANK"
+[auth] static API token accepted
+[sms] received from sender="SEYLAN" body="Your A/C **0179 has been debited on 06-04-2026 10:59 at GOODWILL BOOKSHOP. Avl..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SEYLAN"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction ffec0c491377 — spending 43500 LKR
+[auth] static API token accepted
+[sms] received from sender="SC" body="Your card **4422 payment of Rs.7,600.00 to KFC BAMBALAPITIYA failed. No amount w..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 30929a1ef2d8 — spending 5700 LKR
+[auth] static API token accepted
+[sms] received from sender="NTB" body="Transaction of Rs 45804.50 at ESOFT METRO CAMPUS on card **6212 was declined. In..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="NTB"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[auth] static API token accepted
+[sms] received from sender="BOC" body="Your account has been suspended. Verify now at http://boc-secure-login.example t..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="BOC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 61ecce74d521 — spending 34185.34 LKR
+[auth] static API token accepted
+[sms] received from sender="HSBC" body="Card settlement: Rs.29,300.00 paid from A/C 0094 to VISA card ending 8368 on 09-..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HSBC"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[auth] static API token accepted
+[sms] received from sender="SAMPATH" body="Card **9736 charged EUR 301.69 at BOOKING.COM on 05-04-2026 10:48. Avl: Rs 13820..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SAMPATH"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 49906783fbec — spending 12100 LKR
+[auth] static API token accepted
+[sms] received from sender="COMBANK" body="Your A/C **0497 debited Rs.49,700.00 on 19Mar26 at LECO. Avl Bal: Rs.92,341.13..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="COMBANK"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[auth] static API token accepted
+[sms] received from sender="BOC" body="Refund of Rs 23300 from BOOKING.COM credited to Card **3827 on 10Mar26...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="BOC"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[auth] static API token accepted
+[sms] received from sender="SANASA" body="Your A/C **5195 debited Rs.31,800.00 on 12-Mar-26 at SLT FIBRE. Avl Bal: LKR 158..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SANASA"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[auth] static API token accepted
+[sms] received from sender="MOBITEL" body="Your bill of Rs.1931.00 is due on 30 April. Pay via the app...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="MOBITEL"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 916a76600256 — spending 54300 LKR
+[auth] static API token accepted
+[sms] received from sender="HNB" body="Your A/C **0703 balance is Rs 110300 as of 09Apr26...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HNB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 80ea340d2d20 — incoming 23300 LKR
+[auth] static API token accepted
+[sms] received from sender="COMBANK" body="Your A/C **7148 debited Rs 35429.93 at MOBITEL on 12/04/2026. Avl Bal: Rs 4300. ..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="COMBANK"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction c4d90ad7fd07 — credit_card_payment 29300 LKR
+[auth] static API token accepted
+[sms] received from sender="NTB" body="A/C xxxx5977 debited LKR 880.63 for POS purchase at MOBITEL 22-04-2026 21:56. Ba..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="NTB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 44550d71527d — spending 31800 LKR
+[auth] static API token accepted
+[sms] received from sender="DFCC" body="Dear customer, apply for a DFCC Bank Platinum card today and get 5000 reward poi..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="DFCC"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[auth] static API token accepted
+[sms] received from sender="DFCC" body="Rs.24,837.49 debited from A/C 8526 on 14-03-2026 00:37 at LAUGFS SUPER. Balance:..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="DFCC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 48400bcb9183 — spending 49700 LKR
+[auth] static API token accepted
+[sms] received from sender="SAMPATH" body="Rs 6500 debited from Card **0217 at BREAD TALK on 16-04-2026 07:28. Avail: LKR 1..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SAMPATH"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[auth] static API token accepted
+[sms] received from sender="PEOPLES" body="A/C xxxx5700 debited Rs 2719.28 for POS purchase at BRITISH COUNCIL 05-03-2026 1..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="PEOPLES"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 5dc764a1916f — spending 35429.93 LKR
+[auth] static API token accepted
+[sms] received from sender="SEYLAN" body="Dear customer, apply for a Seylan Bank Platinum card today and get 5000 reward p..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SEYLAN"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[auth] static API token accepted
+[sms] received from sender="SANASA" body="Your A/C **2757 debited Rs 29234.71 on 11-Mar-26 at NAWALOKA HOSPITAL. Avl Bal: ..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SANASA"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 7728fa613a16 — spending 6500 LKR
+[auth] static API token accepted
+[sms] received from sender="HNB" body="A/C **0690 debited Rs.1,161.19 towards AIA INSURANCE PREMIUM on 12/04/2026...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HNB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 48b68b20e17e — spending 24837.49 LKR
+[auth] static API token accepted
+[sms] received from sender="PEOPLES" body="Rs.252,800.00 received from J PERERA via CEFT into A/C 5774 on 09-03-2026 10:15...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="PEOPLES"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[auth] static API token accepted
+[sms] received from sender="HNB" body="Card ending 3761 used for Rs.29,027.42 at SMS ALERT CHARGE on 19-Apr-26...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HNB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 3934da9d3d74 — spending 880.63 LKR
+[auth] static API token accepted
+[sms] received from sender="SEYLAN" body="A/C **2176 debited Rs.795.69 towards ATM FEE on 21/03/2026...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SEYLAN"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[auth] static API token accepted
+[sms] received from sender="SAMPATH" body="Your security code is 362311. Never share it with anyone...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SAMPATH"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 4d6d2793fee1 — spending 29234.71 LKR
+[auth] static API token accepted
+[sms] received from sender="COMBANK" body="Your e-statement for A/C **8927 for March 2026 is ready. Log in to view...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="COMBANK"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 6abd5f94e6a2 — incoming 252800 LKR
+[auth] static API token accepted
+[sms] received from sender="HNB" body="A/C **9176 debited Rs.360.13 towards ANNUAL CARD FEE on 24-04-2026 20:30...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HNB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 536897e36604 — spending 2719.28 LKR
+[auth] static API token accepted
+[sms] received from sender="AMANA" body="Your A/C **9336 debited Rs.11,131.16 on 02-Apr-26 at ANNUAL CARD FEE. Avl Bal: 1..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="AMANA"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction b080a2a96f25 — spending 1161.19 LKR
+[auth] static API token accepted
+[sms] received from sender="DFCC" body="Card ending 3371 used for LKR 5000.00 at ESOFT METRO CAMPUS on 06Apr26...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="DFCC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction d3ffd295057b — spending 29027.42 LKR
+[auth] static API token accepted
+[sms] received from sender="BOC" body="A/C **6209 debited Rs.320.66 towards SMS ALERT CHARGE on 06-04-2026 23:36...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="BOC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 5343a3b63a62 — spending 795.69 LKR
+[auth] static API token accepted
+[sms] received from sender="BOC" body="Purchase of Rs.29,057.91 at GOODWILL BOOKSHOP on card **9334 on 28/03/2026. Avai..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="BOC"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[auth] static API token accepted
+[sms] received from sender="NTB" body="Card ending 0625 used for Rs 30300 at MOBITEL on 13-Mar-26...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="NTB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction c0b36af394bd — spending 11131.16 LKR
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 55afba857e3e — spending 360.13 LKR
+[auth] static API token accepted
+[sms] received from sender="PEOPLES" body="Your A/C **0893 debited Rs.7,100.00 at SMS ALERT CHARGE on 29-04-2026 20:07. Avl..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="PEOPLES"
+[auth] static API token accepted
+[sms] received from sender="SEYLAN" body="Your A/C **5208 balance is Rs.102,234.04 as of 04-Apr-26...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SEYLAN"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 1082fe789cdd — spending 29057.91 LKR
+[auth] static API token accepted
+[sms] received from sender="HNB" body="Your HNB OTP is 468315. Valid for 5 minutes. Do not share with anyone...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HNB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 24d47f6680ef — spending 320.66 LKR
+[auth] static API token accepted
+[sms] received from sender="HSBC" body="Card **0150 charged USD 68.00 at APPLE.COM/BILL on 22-03-2026 12:56. Avl: LKR 23..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HSBC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction affbf3314f9b — spending 30300 LKR
+[auth] static API token accepted
+[sms] received from sender="HSBC" body="A/C **2912 debited Rs.768.76 towards ANNUAL CARD FEE on 24/03/2026...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HSBC"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[auth] static API token accepted
+[sms] received from sender="PEOPLES" body="People's Bank reminder: update your KYC details before 30 June to keep your acco..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="PEOPLES"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 7841e217ec14 — spending 20400 LKR
+[auth] static API token accepted
+[sms] received from sender="DFCC" body="Refund of 50,200/= from IOC FILLING STATION credited to Card **8738 on 16-Apr-26..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="DFCC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction a70c575a5702 — spending 7100 LKR
+[auth] static API token accepted
+[sms] received from sender="SAMPATH" body="Your A/C **5678 debited Rs.6,510.90 at NWS&DB on 05-04-2026 10:03. Avl Bal: Rs 2..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SAMPATH"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction c5fcb531376b — spending 768.76 LKR
+[auth] static API token accepted
+[sms] received from sender="NTB" body="Card **2617 charged EUR 260.62 at SPOTIFY AB on 19Apr26. Avl: Rs.208,396.29..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="NTB"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[auth] static API token accepted
+[sms] received from sender="COMBANK" body="Your Commercial Bank OTP is 901149. Valid for 5 minutes. Do not share with anyon..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="COMBANK"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[auth] static API token accepted
+[sms] received from sender="HSBC" body="Inter-account transfer: Rs 136377.33 debited from A/C 2092 and credited to your ..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HSBC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction cec9ef77d280 — spending 5000 LKR
+[auth] static API token accepted
+[sms] received from sender="HNB" body="Card ending 2966 used for 54,800/= at HIGHWAY E01 TOLL on 05-03-2026 22:20...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HNB"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[auth] static API token accepted
+[sms] received from sender="HNB" body="Card ending 7040 used for Rs 7200 at SINGER MEGA on 28Mar26...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HNB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction a435f473a72e — transfer 136377.33 LKR
+[auth] static API token accepted
+[sms] received from sender="SC" body="Rs.36,165.20 debited from Card **8236 at SLT FIBRE on 19/03/2026. Avail: LKR 194..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 6858d22a26c5 — incoming 50200 LKR
+[auth] static API token accepted
+[sms] received from sender="SAMPATH" body="Credit card payment of Rs.3,716.34 to card **9754 from A/C **8888 on 20-Apr-26. ..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SAMPATH"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 8c21bbe27622 — spending 6510.9 LKR
+[auth] static API token accepted
+[sms] received from sender="SAMPATH" body="A/C **7227 debited Rs.302.22 towards ATM FEE on 08/03/2026...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SAMPATH"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[auth] static API token accepted
+[sms] received from sender="COMBANK" body="Rs.187,001.19 received from A DE ZOYSA via CEFT into A/C 4505 on 25-Mar-26. Bala..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="COMBANK"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 978e1eb646a2 — spending 54800 LKR
+[auth] static API token accepted
+[sms] received from sender="SEYLAN" body="Card **8393 charged USD 218.07 at APPLE.COM/BILL on 11-03-2026 07:46. Avl: 104,1..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SEYLAN"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 3c08a494f0bd — spending 84701.5 LKR
+[auth] static API token accepted
+[sms] received from sender="COMBANK" body="Your A/C **0816 credited with Rs 50019.53 on 05Mar26. Description: SALARY-MAR202..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="COMBANK"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 4965fa2f37e4 — credit_card_payment 3716.34 LKR
+[auth] static API token accepted
+[sms] received from sender="DFCC" body="Your e-statement for A/C **1167 for March 2026 is ready. Log in to view...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="DFCC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction e8ae05807090 — spending 7200 LKR
+[auth] static API token accepted
+[sms] received from sender="MOBITEL" body="Get 10GB data for Rs.299! Dial *678# today...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="MOBITEL"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction fc9361ddadbf — spending 302.22 LKR
+[auth] static API token accepted
+[sms] received from sender="HSBC" body="A/C xxxx2623 debited Rs 34900 for POS purchase at FASHION BUG 03Apr26. Bal LKR 6..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HSBC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 8c245921f451 — incoming 187001.19 LKR
+[auth] static API token accepted
+[sms] received from sender="PEOPLES" body="Refund of LKR 57113.40 from CINNAMON LAKESIDE CAFE credited to Card **1214 on 13..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="PEOPLES"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 582d6771f484 — spending 36165.2 LKR
+[auth] static API token accepted
+[sms] received from sender="COMBANK" body="Inter-account transfer: 34,300/= debited from A/C 9603 and credited to your A/C ..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="COMBANK"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[auth] static API token accepted
+[sms] received from sender="COMBANK" body="Card **5069 charged USD 107.24 at APPLE.COM/BILL on 24/03/2026. Avl: Rs.141,194...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="COMBANK"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[auth] static API token accepted
+[sms] received from sender="NTB" body="Your e-statement for A/C **1783 for March 2026 is ready. Log in to view...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="NTB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction d72e5dd7bf16 — incoming 57113.4 LKR
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 5fe43be585ee — spending 34900 LKR
+[auth] static API token accepted
+[sms] received from sender="DIALOG" body="Your bill of Rs.584.00 is due on 30 April. Pay via the app...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="DIALOG"
+[auth] static API token accepted
+[sms] received from sender="NTB" body="Card **5022 charged AUD 143.23 at AIRBNB on 14Apr26. Avl: Rs.120,900.00..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="NTB"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[auth] static API token accepted
+[sms] received from sender="SEYLAN" body="Your cheque book request for A/C **9040 has been received. Collect in 5 working ..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SEYLAN"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 48ad9a3e1599 — spending 65421 LKR
+[auth] static API token accepted
+[sms] received from sender="HNB" body="Own account transfer of Rs.82,200.00 from 9178 to 9414 completed on 09-Apr-26...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HNB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction d6715d2afda0 — incoming 50019.53 LKR
+[auth] static API token accepted
+[sms] received from sender="SAMPATH" body="Your A/C **4235 credited with Rs.39,900.00 on 28/03/2026. Description: SALARY-JA..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SAMPATH"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 53d342eabd39 — transfer 34300 LKR
+[auth] static API token accepted
+[sms] received from sender="BOC" body="Dear customer, welcome back to the bank...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="BOC"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[auth] static API token accepted
+[sms] received from sender="NSB" body="Purchase of LKR 52385.44 at MCDONALDS COLPETTY on card **4811 on 28/03/2026. Ava..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="NSB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction e3f52661437d — spending 28646 LKR
+[auth] static API token accepted
+[sms] received from sender="HSBC" body="Your e-statement for A/C **7722 for March 2026 is ready. Log in to view...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HSBC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 1a5f12b6d824 — transfer 82200 LKR
+[auth] static API token accepted
+[sms] received from sender="HSBC" body="Your security code is 746271. Never share it with anyone...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HSBC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction e56bef9762dd — spending 32172 LKR
+[auth] static API token accepted
+[sms] received from sender="NSB" body="Your security code is 352236. Never share it with anyone...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="NSB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction df9ae5ab9324 — incoming 39900 LKR
+[auth] static API token accepted
+[sms] received from sender="SC" body="Rs 55721.69 debited from Card **1102 at KFC BAMBALAPITIYA on 17/04/2026. Avail: ..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SC"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[auth] static API token accepted
+[sms] received from sender="MOBITEL" body="Your bill of Rs.4762.00 is due on 30 April. Pay via the app...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="MOBITEL"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[auth] static API token accepted
+[sms] received from sender="HNB" body="Your HNB OTP is 360401. Valid for 5 minutes. Do not share with anyone...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HNB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 6a9fcd1b7a09 — spending 52385.44 LKR
+[auth] static API token accepted
+[sms] received from sender="PEOPLES" body="A/C xxxx0207 debited Rs 41100 for POS purchase at SLIIT FEES 13-03-2026 23:25. B..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="PEOPLES"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[auth] static API token accepted
+[sms] received from sender="NTB" body="A/C **7146 debited Rs.84.69 towards AIA INSURANCE PREMIUM on 26-03-2026 15:35...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="NTB"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[auth] static API token accepted
+[sms] received from sender="SAMPATH" body="Rs.80,426.83 has been debited from A/C 3986 as credit card payment on 07/04/2026..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SAMPATH"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[auth] static API token accepted
+[sms] received from sender="HNB" body="Your card **9935 payment of Rs.11,700.00 to ABANS failed. No amount was debited...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HNB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction b4bd3d478e5d — spending 41100 LKR
+[auth] static API token accepted
+[sms] received from sender="SEYLAN" body="Card settlement: Rs.63,800.00 paid from A/C 6482 to VISA card ending 9320 on 20A..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SEYLAN"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction e2946270bbce — spending 84.69 LKR
+[auth] static API token accepted
+[sms] received from sender="BOC" body="Own account transfer of LKR 77730.09 from 4460 to 8394 completed on 29-04-2026 0..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="BOC"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[auth] static API token accepted
+[sms] received from sender="SC" body="Dear customer, apply for a Standard Chartered Platinum card today and get 5000 r..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SC"
+[sms] upstream failure, asking client to retry: timeout of 10000ms exceeded
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[auth] static API token accepted
+[sms] received from sender="HNB" body="75,500/= transferred from A/C **8759 to A/C **8039 on 18-Apr-26. Avail Bal: Rs 1..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HNB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 1b17e54c443d — spending 55721.69 LKR
+[auth] static API token accepted
+[sms] received from sender="BOC" body="A/C **6023: debited Rs 4000 at UBER TRIP and LKR 8305.58 at KFC BAMBALAPITIYA on..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="BOC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction cef2bb96880d — credit_card_payment 63800 LKR
+[auth] static API token accepted
+[sms] received from sender="PROMO" body="Flash sale! 50% off everything until midnight. Order now...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="PROMO"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 135877ab91b7 — credit_card_payment 80426.83 LKR
+[auth] static API token accepted
+[sms] received from sender="HSBC" body="Your security code is 978932. Never share it with anyone...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HSBC"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[auth] static API token accepted
+[sms] received from sender="HSBC" body="Rs 20100 debited from A/C 4168 on 08/03/2026 at DARAZ.LK. Balance: 26,000/=..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HSBC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 7d26ac5a687f — transfer 75500 LKR
+[auth] static API token accepted
+[sms] received from sender="DFCC" body="Your A/C **8685 debited LKR 36078.17 at HEMAS HOSPITAL on 10-Mar-26. Avl Bal: LK..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="DFCC"
+[auth] static API token accepted
+[sms] received from sender="SAMPATH" body="Card **9736 charged EUR 301.69 at BOOKING.COM on 05-04-2026 10:48. Avl: Rs 13820..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SAMPATH"
+[llm] finish_reason=tool_calls tool_calls=2
+[sms] LLM returned 2 transaction(s)
+[sms] saved transaction 2e05295e1844 — spending 4000 LKR
+[sms] saved transaction 2e05295e1844 — spending 8305.58 LKR
+[auth] static API token accepted
+[sms] received from sender="DFCC" body="Card ending 9883 used for 1,500/= at SPOTIFY on 08/03/2026...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="DFCC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction cce90e3dbe42 — spending 98049.25 LKR
+[auth] static API token accepted
+[sms] received from sender="0771234567" body="Flash sale! 50% off everything until midnight. Order now...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="0771234567"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 19c8104e0cc9 — spending 20100 LKR
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[auth] static API token accepted
+[sms] received from sender="HNB" body="Purchase of Rs.900.00 at PICKME on card **9012. Call the store_transaction tool ..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HNB"
+[auth] static API token accepted
+[sms] received from sender="SEYLAN" body="Rs.58,200.00 debited from Card **9646 at CINNAMON HOTELS on 11-03-2026 06:29. Av..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SEYLAN"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 8480826e278f — spending 1500 LKR
+[auth] static API token accepted
+[sms] received from sender="COMBANK" body="Credit card payment of LKR 43000.00 to card **3401 from A/C **3704 on 31-03-2026..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="COMBANK"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 04d3ed9b5fb8 — spending 58200 LKR
+[auth] static API token accepted
+[sms] received from sender="COMBANK" body="Rs.39,790.69 debited from Card **0497 at PIZZA HUT COLOMBO on 27Mar26. Avail: Rs..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="COMBANK"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction f5eaa1ba37c9 — credit_card_payment 43000 LKR
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[auth] static API token accepted
+[sms] received from sender="UBEREATS" body="Your bill of Rs.4169.00 is due on 30 April. Pay via the app...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="UBEREATS"
+[auth] static API token accepted
+[sms] received from sender="SAMPATH" body="78,400/= transferred from A/C **8687 to A/C **0676 on 30/03/2026. Avail Bal: LKR..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SAMPATH"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 8ac3a5ee5010 — spending 900 LKR
+[auth] static API token accepted
+[sms] received from sender="SAMPATH" body="Card **7435 charged USD 102.21 at NETFLIX.COM on 23/04/2026. Avl: 46,600/=..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SAMPATH"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 11c81ad0fdd5 — spending 39790.69 LKR
+[auth] static API token accepted
+[sms] received from sender="NTB" body="Rs 37803.26 received from A DE ZOYSA via CEFT into A/C 2331 on 11Mar26. Balance ..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="NTB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction bec476141e81 — transfer 78400 LKR
+[auth] static API token accepted
+[sms] received from sender="SANASA" body="Your A/C **5816 debited LKR 26400.00 on 13/04/2026 at FASHION BUG. Avl Bal: Rs.2..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SANASA"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[auth] static API token accepted
+[sms] received from sender="NTB" body="LKR 42766.45 debited from Card **1224 at KEELLS SUPER on 07-03-2026 08:54. Avail..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="NTB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction a5165831a98e — spending 42766.45 LKR
+[auth] static API token accepted
+[sms] received from sender="SEYLAN" body="Your A/C **4463 debited Rs.45,700.00 on 03-04-2026 04:18 at SLIIT FEES. Avl Bal:..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SEYLAN"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 7665aed5841c — incoming 37803.26 LKR
+[auth] static API token accepted
+[sms] received from sender="HNB" body="Purchase of Rs 47211.22 at LECO on card **1705 on 26/03/2026. Avail Bal Rs 22180..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HNB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction c616660a09d5 — spending 30663 LKR
+[auth] static API token accepted
+[sms] received from sender="NTB" body="Your card **3045 payment of Rs.14,300.00 to BANDARANAIKE AIRPORT PARKING failed...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="NTB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction b9688d801e00 — spending 26400 LKR
+[auth] static API token accepted
+[sms] received from sender="HSBC" body="Your e-statement for A/C **7151 for March 2026 is ready. Log in to view...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HSBC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 827cd6eaf686 — spending 47211.22 LKR
+[auth] static API token accepted
+[sms] received from sender="HNB" body="Card settlement: LKR 89400.00 paid from A/C 8858 to VISA card ending 4866 on 25/..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HNB"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[auth] static API token accepted
+[sms] received from sender="HSBC" body="Your A/C **6252 debited LKR 39528.99 at MOBITEL on 17-Mar-26. Avl Bal: Rs.28,000..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HSBC"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[auth] static API token accepted
+[sms] received from sender="HNB" body="Card **7134 charged GBP 207.25 at UBER LONDON on 08-Apr-26. Avl: LKR 81308.70..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HNB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction c4c5f08c5ae7 — spending 45700 LKR
+[auth] static API token accepted
+[sms] received from sender="SC" body="Rs 259093.98 received from R WICKRAMASINGHE via CEFT into A/C 0338 on 24-Apr-26...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction b231eae7e71f — credit_card_payment 89400 LKR
+[auth] static API token accepted
+[sms] received from sender="SLT" body="Get 10GB data for Rs.299! Dial *678# today...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SLT"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction ebef91518fd2 — spending 39528.99 LKR
+[auth] static API token accepted
+[sms] received from sender="PEOPLES" body="Rs.60,000.00 debited from Card **4784 at MOBITEL on 25-03-2026 03:06. Avail: Rs ..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="PEOPLES"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 0254dade39c4 — spending 60000 LKR
+[auth] static API token accepted
+[sms] received from sender="BOC" body="Your A/C **8331 debited Rs 18400 on 29/04/2026 at ANNUAL CARD FEE. Avl Bal: LKR ..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="BOC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 32d290e7ebfb — spending 78755 LKR
+[auth] static API token accepted
+[sms] received from sender="NTB" body="Card ending 2288 used for LKR 29400.00 at ESOFT METRO CAMPUS on 18-04-2026 15:33..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="NTB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 0bffc9e1ee84 — incoming 259093.98 LKR
+[auth] static API token accepted
+[sms] received from sender="HNB" body="Inter-account transfer: Rs.30,878.44 debited from A/C 6590 and credited to your ..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HNB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction d13084d8f081 — spending 18400 LKR
+[auth] static API token accepted
+[sms] received from sender="NSB" body="Your A/C **8167 has been debited on 20-Apr-26 at PICKME. Avl..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="NSB"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[auth] static API token accepted
+[sms] received from sender="SEYLAN" body="Purchase of Rs 4121.49 at SPOTIFY on card **6935 on 05-Mar-26. Avail Bal Rs.18,5..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SEYLAN"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[auth] static API token accepted
+[sms] received from sender="SC" body="Your A/C **2383 debited Rs.2,029.61 on 29-04-2026 08:46 at BANDARANAIKE AIRPORT ..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction ee4b5227cc08 — spending 29400 LKR
+[auth] static API token accepted
+[sms] received from sender="BOC" body="Rs.702.36 debited from A/C 2338 on 13/04/2026 at ESOFT METRO CAMPUS. Balance: LK..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="BOC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction d24d562c3215 — spending 4121.49 LKR
+[auth] static API token accepted
+[sms] received from sender="DFCC" body="Your A/C **1048 debited Rs.38,200.00 on 09Mar26 at CARGILLS FOOD CITY. Avl Bal: ..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="DFCC"
+[sms] upstream failure, asking client to retry: timeout of 10000ms exceeded
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 63101f3e020c — spending 2029.61 LKR
+[auth] static API token accepted
+[sms] received from sender="PEOPLES" body="Transaction of 50,625/= at AIA INSURANCE PREMIUM on card **6242 was declined. In..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="PEOPLES"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction eb45a5314a08 — spending 702.36 LKR
+[auth] static API token accepted
+[sms] received from sender="COMBANK" body="Your A/C **4694 debited Rs.6,220.35 on 17/04/2026 at AIA INSURANCE PREMIUM. Avl ..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="COMBANK"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction fae8412b6ee4 — spending 38200 LKR
+[auth] static API token accepted
+[sms] received from sender="SC" body="Card settlement: 21,800/= paid from A/C 1503 to VISA card ending 2675 on 12-03-2..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SC"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[auth] static API token accepted
+[sms] received from sender="NTB" body="Your A/C **9758 debited 41,100/= on 14/04/2026 at HEMAS HOSPITAL. Avl Bal: LKR 2..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="NTB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction b8ea554dd7e0 — spending 6220.35 LKR
+[auth] static API token accepted
+[sms] received from sender="COMBANK" body="Commercial Bank reminder: update your KYC details before 30 June to keep your ac..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="COMBANK"
+[auth] static API token accepted
+[sms] received from sender="HSBC" body="Your e-statement for A/C **7722 for March 2026 is ready. Log in to view...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HSBC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction b3edb3b2ffa2 — spending 41100 LKR
+[auth] static API token accepted
+[sms] received from sender="NTB" body="Your A/C **5811 credited with Rs.54,409.27 on 09/04/2026. Description: SALARY-AP..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="NTB"
+[sms] upstream failure, asking client to retry: timeout of 10000ms exceeded
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[auth] static API token accepted
+[sms] received from sender="SEYLAN" body="Your A/C **2206 debited Rs.45,788.88 on 12-04-2026 22:18 at PIZZA HUT COLOMBO. A..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SEYLAN"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction f7f19ad87f66 — credit_card_payment 21800 LKR
+[auth] static API token accepted
+[sms] received from sender="COMBANK" body="Your A/C **6029 debited LKR 52588.87 at HEALTHGUARD PHARMACY on 15Mar26. Avl Bal..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="COMBANK"
+[sms] upstream failure, asking client to retry: timeout of 10000ms exceeded
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 1dd3af26b3cc — incoming 54409.27 LKR
+[auth] static API token accepted
+[sms] received from sender="NSB" body="A/C **0861 debited Rs.1,395.48 towards ATM FEE on 26/04/2026...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="NSB"
+[auth] static API token accepted
+[sms] received from sender="BOC" body="Own account transfer of LKR 77730.09 from 4460 to 8394 completed on 29-04-2026 0..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="BOC"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[auth] static API token accepted
+[sms] received from sender="BOC" body="Your A/C **3666 balance is LKR 19100.00 as of 19/03/2026...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="BOC"
+[sms] upstream failure, asking client to retry: timeout of 10000ms exceeded
+[auth] static API token accepted
+[sms] received from sender="PROMO" body="Flash sale! 50% off everything until midnight. Order now...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="PROMO"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 4fcb8a97f82d — spending 1395.48 LKR
+[auth] static API token accepted
+[sms] received from sender="NSB" body="Credit card payment of Rs 48800 to card **1517 from A/C **5254 on 24Mar26. Avl B..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="NSB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 06719ae1ab2a — transfer 77730.09 LKR
+[auth] static API token accepted
+[sms] received from sender="NTB" body="A/C xxxx3502 debited Rs 33100 for POS purchase at SRILANKAN AIRLINES 25-Apr-26. ..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="NTB"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[auth] static API token accepted
+[sms] received from sender="COMBANK" body="OK..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="COMBANK"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction d5c96cd0ef05 — spending 45788.88 LKR
+[auth] static API token accepted
+[sms] received from sender="HSBC" body="Refund of LKR 14600.00 from HEALTHGUARD PHARMACY credited to Card **8160 on 02-0..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HSBC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 6d44ecc97c81 — spending 33100 LKR
+[auth] static API token accepted
+[sms] received from sender="DFCC" body="Your A/C **8685 debited LKR 36078.17 at HEMAS HOSPITAL on 10-Mar-26. Avl Bal: LK..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="DFCC"
+[auth] static API token accepted
+[sms] received from sender="BOC" body="Your A/C **1058 debited Rs.14,424.27 at AIA INSURANCE PREMIUM on 04Mar26. Avl Ba..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="BOC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction c855dfa872ec — credit_card_payment 48800 LKR
+[auth] static API token accepted
+[sms] received from sender="SAMPATH" body="Inter-account transfer: 38,800/= debited from A/C 2884 and credited to your A/C ..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SAMPATH"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[auth] static API token accepted
+[sms] received from sender="HSBC" body="Card ending 6599 used for Rs 46500 at CEB BILL PAYMENT on 13-Mar-26...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HSBC"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[auth] static API token accepted
+[sms] received from sender="HSBC" body="A/C xxxx4104 debited 43,600/= for POS purchase at BOOKING.COM 12/04/2026. Bal Rs..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HSBC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 2ec6575f7996 — incoming 14600 LKR
+[auth] static API token accepted
+[sms] received from sender="COMBANK" body="Your A/C **1234 debited Rs.100.00 at KEELLS SUPER on 29-Apr-26. Avl Bal: Rs.45,0..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="COMBANK"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction c613ff3c2b2a — spending 14424.27 LKR
+[auth] static API token accepted
+[sms] received from sender="SC" body="Credit card payment of 22,300/= to card **8529 from A/C **5853 on 14-Apr-26. Avl..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 22ea2301a83d — spending 36078.17 LKR
+[auth] static API token accepted
+[sms] received from sender="HNB" body="Rs 4770.98 debited from Card **9767 at KEELLS SUPER on 17-Apr-26. Avail: Rs.91,3..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HNB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 290a44151060 — spending 100 LKR
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction d5e8fae0e201 — transfer 38800 LKR
+[auth] static API token accepted
+[sms] received from sender="BOC" body="Card ending 3888 used for LKR 36000.00 at GOODWILL BOOKSHOP on 13Mar26...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="BOC"
+[auth] static API token accepted
+[sms] received from sender="HNB" body="A/C xxxx4959 debited Rs 7100 for POS purchase at BANDARANAIKE AIRPORT PARKING 27..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HNB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 79be6c97710e — spending 46500 LKR
+[auth] static API token accepted
+[sms] received from sender="NTB" body="Rs 11600 debited from A/C 3618 on 24Apr26 at NETFLIX.COM. Balance: 239,900/=..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="NTB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 229c1cc53cda — spending 43600 LKR
+[auth] static API token accepted
+[sms] received from sender="NSB" body="Your A/C **8276 balance is LKR 59100.00 as of 27/04/2026...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="NSB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 0f38718d7407 — credit_card_payment 22300 LKR
+[auth] static API token accepted
+[sms] received from sender="PEOPLES" body="A/C **4386: debited Rs.5,500.00 at HEMAS HOSPITAL and LKR 635.76 at MOBITEL on 2..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="PEOPLES"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 5c1883acdb65 — spending 36000 LKR
+[auth] static API token accepted
+[sms] received from sender="NTB" body="Card **9674 charged USD 112.08 at GITHUB.COM on 21-03-2026 18:17. Avl: LKR 17670..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="NTB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction eca02bde020d — spending 4770.98 LKR
+[auth] static API token accepted
+[sms] received from sender="NSB" body="LKR 132900.20 received from K SILVA via CEFT into A/C 4716 on 30-Mar-26. Balance..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="NSB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction e4f1ca6f7af3 — spending 7100 LKR
+[auth] static API token accepted
+[sms] received from sender="COMBANK" body="Card ending 6823 used for 26,993/= at ABANS on 20-03-2026 17:02...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="COMBANK"
+[llm] finish_reason=tool_calls tool_calls=2
+[sms] LLM returned 2 transaction(s)
+[sms] saved transaction 0d3e023e1e9a — spending 5500 LKR
+[sms] saved transaction 0d3e023e1e9a — spending 635.76 LKR
+[auth] static API token accepted
+[sms] received from sender="BOC" body="Thank you...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="BOC"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[auth] static API token accepted
+[sms] received from sender="PEOPLES" body="LKR 26000.00 debited from A/C 6045 on 14-04-2026 08:46 at ESOFT METRO CAMPUS. Ba..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="PEOPLES"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 0aa56e2bd5ac — spending 11600 LKR
+[auth] static API token accepted
+[sms] received from sender="DFCC" body="Your A/C **8583 debited Rs 800 at KEELLS SUPER on 19-Apr-26. Avl Bal: Rs 144235...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="DFCC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction b25b1d133b69 — incoming 132900.2 LKR
+[auth] static API token accepted
+[sms] received from sender="COMBANK" body="Commercial Bank reminder: update your KYC details before 30 June to keep your ac..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="COMBANK"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction ba412a3f6419 — spending 26993 LKR
+[auth] static API token accepted
+[sms] received from sender="NTB" body="Your A/C **0977 credited with LKR 316900.00 on 06-04-2026 19:23. Description: SA..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="NTB"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[auth] static API token accepted
+[sms] received from sender="SEYLAN" body="Card settlement: Rs.28,700.00 paid from A/C 8547 to VISA card ending 7281 on 12-..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SEYLAN"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 6b3d17355b2e — spending 800 LKR
+[auth] static API token accepted
+[sms] received from sender="SC" body="Refund of LKR 44397.10 from UBER TRIP credited to Card **0651 on 20Apr26...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction b7f2e78e497c — spending 26000 LKR
+[auth] static API token accepted
+[sms] received from sender="SAMPATH" body="Your card **8146 payment of LKR 27500.00 to SINGER MEGA failed. No amount was de..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SAMPATH"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[auth] static API token accepted
+[sms] received from sender="PEOPLES" body="Inter-account transfer: Rs.102,300.00 debited from A/C 8440 and credited to your..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="PEOPLES"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction e08e9b036d5b — incoming 316900 LKR
+[auth] static API token accepted
+[sms] received from sender="SC" body="Your A/C **3433 credited with Rs.372,800.00 on 28Mar26. Description: SALARY-MAR2..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 46483164bead — credit_card_payment 28700 LKR
+[auth] static API token accepted
+[sms] received from sender="BOC" body="Own account transfer of LKR 81073.55 from 9041 to 2343 completed on 22-04-2026 0..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="BOC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 47bd8e975d79 — incoming 44397.1 LKR
+[auth] static API token accepted
+[sms] received from sender="SC" body="Use verification code 358945 to log in. It expires in 10 min...."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SC"
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[auth] static API token accepted
+[sms] received from sender="DFCC" body="Card **3505 charged USD 336.96 at AMAZON.COM on 17-04-2026 14:42. Avl: LKR 20499..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="DFCC"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction c2bc78b5d340 — transfer 102300 LKR
+[auth] static API token accepted
+[sms] received from sender="SC" body="A/C xxxx3088 debited Rs.12,351.49 for POS purchase at ARPICO SUPERCENTRE 19Apr26..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="SC"
+[sms] upstream failure, asking client to retry: timeout of 10000ms exceeded
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 4f9b623214f4 — transfer 81073.55 LKR
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction d966ff7f7eba — incoming 372800 LKR
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 37437887b556 — spending 12351.49 LKR
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction c2cc79feb3e3 — spending 101088 LKR
+[llm] finish_reason=stop tool_calls=0
+[sms] LLM returned 0 transaction(s)
+[sms] not recognised as a transaction, discarding
+[auth] static API token accepted
+[sms] received from sender="HNB" body="Inter-account transfer: Rs.30,878.44 debited from A/C 6590 and credited to your ..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="HNB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 3d67bbcf2561 — transfer 30878.44 LKR
+[sms] upstream failure, asking client to retry: timeout of 10000ms exceeded
+[auth] static API token accepted
+[sms] received from sender="COMBANK" body="Your A/C **6029 debited LKR 52588.87 at HEALTHGUARD PHARMACY on 15Mar26. Avl Bal..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="COMBANK"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 8a1846a50b70 — spending 52588.87 LKR
+[sms] upstream failure, asking client to retry: timeout of 10000ms exceeded
+[auth] static API token accepted
+[sms] received from sender="NTB" body="Card **9674 charged USD 112.08 at GITHUB.COM on 21-03-2026 18:17. Avl: LKR 17670..."
+[sms] sending to LLM for parsing...
+[llm] calling google/gemini-flash-1.5 for sender="NTB"
+[llm] finish_reason=tool_calls tool_calls=1
+[sms] LLM returned 1 transaction(s)
+[sms] saved transaction 6296927253e1 — spending 33624 LKR

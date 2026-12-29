@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "V0": [],
+    "V1": [
+      "LLM_TIMEOUT_MS=10000"
+    ],
+    "V2": [
+      "LLM_TIMEOUT_MS=10000",
+      "STRICT_PARSE=1"
+    ]
+  },
+  "conditions": {
+    "clean": "--latency-median-ms 900 --latency-sigma 0.35",
+    "error10": "--latency-median-ms 900 --latency-sigma 0.35 --error-rate 0.10 --error-status 503",
+    "badjson": "--latency-median-ms 900 --latency-sigma 0.35 --bad-body-rate 0.05 --bad-args-rate 0.05",
+    "hang": "--latency-median-ms 900 --latency-sigma 0.35 --timeout-rate 0.05 --hang-ms 45000"
+  },
+  "modes": {
+    "noretry": "",
+    "retry3": "--retries 3 --backoff-ms 1000"
+  }
+}

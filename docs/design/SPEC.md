@@ -31,14 +31,16 @@ Android device (UI)
 ## Repository Layout
 
 ```
-budgetlk/
-├── android/          # Android app (Kotlin)
-├── server/           # Server (to be created)
-├── docs/
-│   ├── android-spec.md
-│   ├── server-spec.md
-│   └── transaction-classification.md
-└── SPEC.md           # This file
+MobileComputing26_ID1_ID2/      (rename once student IDs are known)
+├── mobile_app/                 # Android app (Kotlin, Compose)
+├── backend/                    # Node/TypeScript server
+├── experiments/                # scripts, data, results per experiment
+└── docs/
+    ├── design/                 # this file, android-spec, server-spec, transaction-classification
+    ├── experiment-plan.md      # experiments, statuses, decisions
+    ├── mock-stack.md           # test stack and every experiment switch
+    ├── setup-and-limitations.md
+    └── report-draft.md
 ```
 
 ---
@@ -84,8 +86,12 @@ budgetlk/
 
 ---
 
+## Course project layer (added)
+
+The original spec above describes the app as first built. For the course it is evaluated as a distributed mobile system (resilience, batching and energy, security, pagination, offline sync). Each experiment adds switches that default to the original behaviour; see `../experiment-plan.md`, `../mock-stack.md` and the "Changes since this spec" notes at the end of `android-spec.md`, `server-spec.md` and `transaction-classification.md`. Non-goals above still hold; "Budgeting rules or alerts" is being reconsidered as the planned UI redesign with budgets (U1).
+
 ## Detailed Specs
 
-- [Android App](docs/android-spec.md)
-- [Server](docs/server-spec.md)
-- [Transaction Classification](docs/transaction-classification.md)
+- [Android App](android-spec.md)
+- [Server](server-spec.md)
+- [Transaction Classification](transaction-classification.md)

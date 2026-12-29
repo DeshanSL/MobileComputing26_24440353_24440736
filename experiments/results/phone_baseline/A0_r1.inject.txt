@@ -1,0 +1,3 @@
+injected 169/169 in 169.2s (0 failed)
+waiting 25s for the jobs to finish...
+saved 764 log lines to ../results/phone_baseline/A0_r1.logcat

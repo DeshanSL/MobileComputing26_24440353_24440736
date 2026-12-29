@@ -1,0 +1,32 @@
+[
+ {
+  "case": "C1 edit after remote delete",
+  "passed": true,
+  "note": "conflicts counted: 1; record gone on both sides"
+ },
+ {
+  "case": "C2 delete vs remote edit (delete wins)",
+  "passed": true,
+  "note": "record deleted everywhere"
+ },
+ {
+  "case": "C3a duplicate SMS keeps the user's category",
+  "passed": true,
+  "note": "POST codes 201,200; category Education"
+ },
+ {
+  "case": "C3b a deleted transaction does not come back when its SMS is re-sent",
+  "passed": true,
+  "note": "POST code 200"
+ },
+ {
+  "case": "C4 cursor older than the forgotten tombstones forces a resync",
+  "passed": true,
+  "note": "resyncs 1; cache equals server: True"
+ },
+ {
+  "case": "C5 malformed cursor answered with 410, oversized cursor with 400",
+  "passed": true,
+  "note": "410, 400"
+ }
+]

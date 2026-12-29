@@ -1,0 +1,6 @@
+SMS seen: 169; blocked by filter: 33; forwarded: 136
+final HTTP codes: {-1: 5, 200: 104, 422: 27}
+retried (attempts > 1): 28 | queued to Room: 0
+queue delay ms p50/p95: 7.0 15.2
+end-to-end ms p50/p95/p99: 2333.5 43143.0 95102.7
+wrote ..\results\phone_baseline\A0_r3.csv

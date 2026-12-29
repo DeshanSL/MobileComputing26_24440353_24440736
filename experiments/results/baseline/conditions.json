@@ -1,0 +1,27 @@
+{
+  "clean": {
+    "mock": "--latency-median-ms 900 --latency-sigma 0.35",
+    "replay": "--concurrency 4",
+    "what": "no faults, 4 requests in flight"
+  },
+  "error10": {
+    "mock": "--latency-median-ms 900 --latency-sigma 0.35 --error-rate 0.10 --error-status 503",
+    "replay": "--concurrency 4",
+    "what": "10% LLM answers HTTP 503"
+  },
+  "badjson": {
+    "mock": "--latency-median-ms 900 --latency-sigma 0.35 --bad-body-rate 0.05 --bad-args-rate 0.05",
+    "replay": "--concurrency 4",
+    "what": "5% non-JSON body, 5% broken tool-call JSON"
+  },
+  "hang": {
+    "mock": "--latency-median-ms 900 --latency-sigma 0.35 --timeout-rate 0.05 --hang-ms 45000",
+    "replay": "--concurrency 8 --timeout 30",
+    "what": "5% LLM calls hang 45 s; client gives up after 30 s"
+  },
+  "burst": {
+    "mock": "--latency-median-ms 900 --latency-sigma 0.35",
+    "replay": "--rate 20",
+    "what": "no faults, open-loop 20 requests/s"
+  }
+}

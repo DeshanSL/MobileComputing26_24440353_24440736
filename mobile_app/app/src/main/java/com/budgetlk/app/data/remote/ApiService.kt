@@ -9,6 +9,9 @@ interface ApiService {
     @POST("sms")
     suspend fun submitSms(@Body payload: SmsPayload)
 
+    @POST("sms/batch")
+    suspend fun submitSmsBatch(@Body payload: BatchPayload): BatchResponse
+
     @GET("transactions")
     suspend fun getTransactions(
         @Query("from") from: String? = null,
@@ -19,6 +22,13 @@ interface ApiService {
         @Query("limit") limit: Int? = null,
         @Query("cursor") cursor: String? = null,
     ): TransactionsResponse
+
+    // E7: 200 = changes since the cursor, 410 = cursor too old (full resync), 404/501 = server has no change feed
+    @GET("transactions/changes")
+    suspend fun getChanges(
+        @Query("cursor") cursor: String? = null,
+        @Query("limit") limit: Int? = null,
+    ): Response<ChangesResponse>
 
     @GET("transactions/summary")
     suspend fun getSummary(

@@ -18,15 +18,26 @@ and what does each choice cost in accuracy, latency, battery and privacy?
 | `experiments/scripts/` | Test harnesses, dataset tools, analysis scripts |
 | `experiments/data/` | Labelled SMS dataset and other inputs |
 | `experiments/results/` | Raw measurements, charts, notes per experiment |
-| `docs/` | Design docs (`docs/design/`), setup and limitations, experiment plans |
+| `docs/` | Design docs (`docs/design/`, original spec plus a "changes since" note in each), setup and limitations, experiment plan, mock stack and switches |
+| `docs/report-draft.md` | Detailed report draft with all results so far and the list of pending measurements (hand this to the report writer) |
 
 ## Status
 - [x] 0.1 Repository structure
-- [~] 0.2 Test setup and limitations (`docs/setup-and-limitations.md`, fill the TODOs)
+- [~] 0.2 Test setup and limitations (`docs/setup-and-limitations.md`; device and laptop filled in, carrier/router/real-LLM items still open)
+- [x] Mock stack, env switches and experiment scripts documented in `docs/mock-stack.md`
 - [~] 0.3 Labelled SMS dataset (synthetic done; real set needs your phone, see `experiments/data/README.md`)
 - [x] 0.4 Mock LLM and fault injection (`experiments/scripts/mock_llm_server.py`)
-- [~] 0.5 Instrumentation: server side done, Android side todo
-- [ ] 0.6+ see `docs/experiment-plan.md`
+- [x] 0.5 Instrumentation: server metrics log, app `BLK_PIPE` log (also written to a file on the phone), adb SMS injection; run on the phone
+- [x] 0.6 Baseline run (`experiments/results/baseline/`)
+- [x] E1 resilience (`experiments/results/e1/`, `e1b/`)
+- [ ] E2 (batching, battery): backend `/sms/batch`, app variants A0/A1 and trace player built and dry-run; unplugged sessions pending (see `docs/mock-stack.md`)
+- [x] E5 security hardening: 4 of 22 probes secure before, 22 of 22 after (`experiments/results/e5/`); app-side filter and network config changes are in the source but not yet installed on the phone
+- [x] E6 pagination and summary: reads per page 100,000 to 51 and summary 400 ms to 2 ms at 100k records (`experiments/results/e6/`); Firestore path written, not run
+- [x] E9 (backend part) 36 unit tests, mutation-checked (`backend/test/`); UI tests and frame timing still to do
+- [x] E7a delta sync: refresh bytes 5.2 MB to 6 KB at 10k records, 0 mismatches in 2,400 random operations, 6/6 conflict cases (`experiments/results/e7/`)
+- [ ] E7b app cache: written and compiled, not installed or measured yet (after E2): `experiments/scripts/e7_phone.py`
+- [ ] E3, E4 (need real labelled SMS and Week 12 design), E8 (network conditions), U1 UI redesign with budgets: see `docs/experiment-plan.md`
+- [ ] Report: `docs/report-draft.md` (draft, pending measurements listed in its section 11)
 
 ## Secrets
 `mobile_app/app/google-services.json` and `backend/.env` are needed locally but are git-ignored.

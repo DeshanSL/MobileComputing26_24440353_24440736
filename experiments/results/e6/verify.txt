@@ -1,0 +1,4 @@
+size 10000; queries compared: list_first_30d, list_first_all, list_deep_all, list_filtered_all, summary_30d, summary_all, summary_custom, list_custom, list_bank, list_type, all_ids
+V1: identical
+V2: identical
+V3: identical

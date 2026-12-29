@@ -1,0 +1,10 @@
+[
+ {
+  "id": "AU3",
+  "area": "auth",
+  "probe": "static API token while NODE_ENV=production",
+  "secure_behaviour": "401 (static token disabled in production)",
+  "result": "PASS",
+  "observed": "HTTP 401"
+ }
+]

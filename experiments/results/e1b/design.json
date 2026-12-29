@@ -1,0 +1,117 @@
+{
+  "storm": {
+    "mock": "--latency-median-ms 900 --latency-sigma 0.35 --rate-limit-per-s 10 --retry-after-s 1",
+    "replay": "--rate 6 --timeout 60",
+    "variants": {
+      "S0": [
+        "LLM_TIMEOUT_MS=10000",
+        "STRICT_PARSE=1",
+        "LLM_RETRY_BASE_MS=200"
+      ],
+      "S1": [
+        "LLM_TIMEOUT_MS=10000",
+        "STRICT_PARSE=1",
+        "LLM_RETRY_BASE_MS=200",
+        "LLM_RETRIES=3",
+        "LLM_RETRY_JITTER=0"
+      ],
+      "S2": [
+        "LLM_TIMEOUT_MS=10000",
+        "STRICT_PARSE=1",
+        "LLM_RETRY_BASE_MS=200",
+        "LLM_RETRIES=3"
+      ]
+    }
+  },
+  "storm_hard": {
+    "mock": "--latency-median-ms 900 --latency-sigma 0.35 --rate-limit-per-s 10 --retry-after-s 1 --rate-limit-counts-rejected 1",
+    "replay": "--rate 6 --timeout 60",
+    "variants": {
+      "S0": [
+        "LLM_TIMEOUT_MS=10000",
+        "STRICT_PARSE=1",
+        "LLM_RETRY_BASE_MS=200"
+      ],
+      "S1": [
+        "LLM_TIMEOUT_MS=10000",
+        "STRICT_PARSE=1",
+        "LLM_RETRY_BASE_MS=200",
+        "LLM_RETRIES=3",
+        "LLM_RETRY_JITTER=0"
+      ],
+      "S2": [
+        "LLM_TIMEOUT_MS=10000",
+        "STRICT_PARSE=1",
+        "LLM_RETRY_BASE_MS=200",
+        "LLM_RETRIES=3"
+      ]
+    }
+  },
+  "burst": {
+    "mock": "--latency-median-ms 900 --latency-sigma 0.35 --rate-limit-per-s 10 --retry-after-s 1",
+    "replay": "--concurrency 20 --timeout 60",
+    "variants": {
+      "S0": [
+        "LLM_TIMEOUT_MS=10000",
+        "STRICT_PARSE=1",
+        "LLM_RETRY_BASE_MS=200"
+      ],
+      "S1": [
+        "LLM_TIMEOUT_MS=10000",
+        "STRICT_PARSE=1",
+        "LLM_RETRY_BASE_MS=200",
+        "LLM_RETRIES=3",
+        "LLM_RETRY_JITTER=0"
+      ],
+      "S2": [
+        "LLM_TIMEOUT_MS=10000",
+        "STRICT_PARSE=1",
+        "LLM_RETRY_BASE_MS=200",
+        "LLM_RETRIES=3"
+      ]
+    }
+  },
+  "race": {
+    "mock": "--latency-median-ms 900 --latency-sigma 0.35",
+    "replay": "--concurrency 4 --dup 2 --timeout 60",
+    "variants": {
+      "D0": [
+        "LLM_TIMEOUT_MS=10000",
+        "STRICT_PARSE=1",
+        "LLM_RETRY_BASE_MS=200"
+      ],
+      "D1": [
+        "LLM_TIMEOUT_MS=10000",
+        "STRICT_PARSE=1",
+        "LLM_RETRY_BASE_MS=200",
+        "SINGLE_FLIGHT=1"
+      ]
+    }
+  },
+  "outage": {
+    "mock": "--latency-median-ms 900 --latency-sigma 0.35 --hang-ms 45000",
+    "replay": "--rate 5 --timeout 60 --mock-schedule 5:timeout_rate=1;20:timeout_rate=0",
+    "variants": {
+      "B0": [
+        "LLM_TIMEOUT_MS=10000",
+        "STRICT_PARSE=1",
+        "LLM_RETRY_BASE_MS=200"
+      ],
+      "B1": [
+        "LLM_TIMEOUT_MS=10000",
+        "STRICT_PARSE=1",
+        "LLM_RETRY_BASE_MS=200",
+        "CB_FAILURES=5",
+        "CB_OPEN_MS=5000",
+        "CB_STALE_GUARD=0"
+      ],
+      "B2": [
+        "LLM_TIMEOUT_MS=10000",
+        "STRICT_PARSE=1",
+        "LLM_RETRY_BASE_MS=200",
+        "CB_FAILURES=5",
+        "CB_OPEN_MS=5000"
+      ]
+    }
+  }
+}

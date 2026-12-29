@@ -37,26 +37,39 @@ class SmsForwardWorker @AssistedInject constructor(
             }
         } catch (_: DateTimeParseException) { /* proceed anyway */ }
 
+        val id = PipelineLog.id(sender, body, receivedAt)
+        val enq = inputData.getLong(KEY_ENQUEUED_WALL, 0L)
+        PipelineLog.log(
+            "attempt", id, "n" to (runAttemptCount + 1),
+            "queue_delay_ms" to if (enq > 0) System.currentTimeMillis() - enq else -1,
+        )
+
         val deviceId = sha256(
             Settings.Secure.getString(applicationContext.contentResolver, Settings.Secure.ANDROID_ID)
                 ?: "unknown"
         )
 
+        val t0 = android.os.SystemClock.elapsedRealtime()
+        fun took() = android.os.SystemClock.elapsedRealtime() - t0
         return try {
             apiService.submitSms(SmsPayload(sender, body, receivedAt, deviceId))
+            PipelineLog.log("http", id, "code" to 200, "ms" to took(), "payload_chars" to (sender.length + body.length + receivedAt.length))
             Result.success()
         } catch (e: HttpException) {
+            PipelineLog.log("http", id, "code" to e.code(), "ms" to took())
             when (e.code()) {
-                401 -> saveToQueue(sender, body, receivedAt) // auth failure — don't retry
+                401 -> saveToQueue(sender, body, receivedAt, id) // auth failure — don't retry
                 422 -> Result.success() // not a transaction — not an error
-                else -> if (runAttemptCount < 3) Result.retry() else saveToQueue(sender, body, receivedAt)
+                else -> if (runAttemptCount < 3) Result.retry() else saveToQueue(sender, body, receivedAt, id)
             }
         } catch (e: Exception) {
-            if (runAttemptCount < 3) Result.retry() else saveToQueue(sender, body, receivedAt)
+            PipelineLog.log("http", id, "code" to -1, "ms" to took(), "error" to e.javaClass.simpleName)
+            if (runAttemptCount < 3) Result.retry() else saveToQueue(sender, body, receivedAt, id)
         }
     }
 
-    private suspend fun saveToQueue(sender: String, body: String, receivedAt: String): Result {
+    private suspend fun saveToQueue(sender: String, body: String, receivedAt: String, id: String): Result {
+        PipelineLog.log("queued_room", id)
         smsQueueDao.enqueue(SmsQueueEntity(sender = sender, body = body, receivedAt = receivedAt))
         return Result.failure()
     }
@@ -70,5 +83,6 @@ class SmsForwardWorker @AssistedInject constructor(
         const val KEY_SENDER = "sender"
         const val KEY_BODY = "body"
         const val KEY_RECEIVED_AT = "received_at"
+        const val KEY_ENQUEUED_WALL = "enqueued_wall_ms" // experiment logging only
     }
 }

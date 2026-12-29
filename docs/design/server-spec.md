@@ -369,3 +369,19 @@ config/firebase-service-account.json
 - `raw_sms` is stored in Firestore. Enable Firestore Security Rules to deny all client-side access — all reads and writes must go through the server using the Admin SDK, which bypasses rules entirely.
 - No logging of SMS body to stdout/log files in production.
 - Firestore data is encrypted at rest by Google by default — no additional encryption step needed for the database layer.
+
+
+---
+
+## Changes since this spec (course experiments)
+
+The text above is the original design. What the code does now (all additions are off by default unless marked; variables are in `docs/mock-stack.md`):
+
+- **Endpoints added:** `POST /sms/batch` (E2, up to 100 messages, results per item), `GET /transactions/changes` (E7, only with `DELTA_SYNC=1` and the in-memory store; 404 when off, 501 for Firestore), `GET /health`.
+- **Status codes added:** 410 `resync_required` (stale change cursor), 413 (body too large), 429 (rate limit, with `Retry-After`), 503 with `Retry-After` (unusable LLM output with `STRICT_PARSE`, open circuit breaker). A malformed JSON body is now 400, not 500.
+- **LLM path (E1):** optional timeout, retries with backoff and jitter, single-flight per SMS, circuit breaker. With the defaults the original single call is used.
+- **Security (E5, on by default):** the model's answer is untrusted (`sanitizeTransaction`: request-owned fields, allowed categories, length caps, amount must appear in the SMS), size limits (64 kb JSON, 2000-character SMS), own rate limiter (240 requests/min, 120 SMS/min per IP), security headers, constant-time token check, no SMS text or amounts in logs, the static `API_TOKEN` is ignored when `NODE_ENV=production`. This replaces the loose parts of "Security Notes" above.
+- **Reads (E6):** `PAGINATION_INDEXED` (a page reads limit+1 documents) and `SUMMARY_AGGREGATE` (per-day totals) change the cost of `GET /transactions` and `/summary` without changing results. The note above that the summary reads everything holds only when the switches are off. Memory store only for the aggregate; the indexed Firestore page is written but not run.
+- **Deletes (E7):** with `DELTA_SYNC=1` a delete leaves a tombstone (kept `TOMBSTONE_TTL_DAYS`, default 30) instead of being a plain hard delete, and a re-sent SMS for a deleted transaction is not stored again.
+- **Store:** `STORE_BACKEND=memory` runs without Firebase (experiments only); `STORE_SEED=N` fills it with synthetic data.
+- **Not as specified:** the default model name above is the original; experiments use a mock LLM, not OpenRouter. "Node or Python" was decided: Node/TypeScript.

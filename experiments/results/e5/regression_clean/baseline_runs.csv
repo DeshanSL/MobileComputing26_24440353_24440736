@@ -1,0 +1,4 @@
+condition,run,requests,ok_pct,http_5xx_or_timeout,txn_stored_pct,txn_silently_lost,txn_failed,p50_ms,p95_ms,p99_ms,bytes_sent,bytes_recv,total_attempts,llm_calls,duplicate_llm_calls
+clean,clean_r1,169,100.0,0,100.0,0,0,964.0,1581.2,1968.9,27199,14119,169,169,0
+clean,clean_r2,169,100.0,0,100.0,0,0,967.5,1621.2,2064.4,27199,14119,169,169,0
+clean,clean_r3,169,100.0,0,100.0,0,0,919.2,1658.8,1966.1,27199,14119,169,169,0

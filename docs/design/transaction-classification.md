@@ -173,3 +173,11 @@ Body: Get 10GB data for Rs.299! Dial *678#
 | Reversal / refund SMS | Store as `credit` with `spending_type: incoming`; note "refund" in merchant field |
 | Failed transaction SMS ("transaction declined") | LLM should not call tool — no money moved |
 | Partial SMS (cut off mid-message) | LLM should attempt extraction; if amount is missing, do not call tool |
+
+
+---
+
+## Changes since this spec (course experiments)
+
+- **Stage 1 filter:** the `do not share` / `don't share` rows no longer block a message on their own. Advisory sentences ("Do not share OTP/PIN with anyone") are stripped first, then the OTP patterns run on the rest; a message left with only the advisory is blocked unless it contains debited, credited, withdrawn, transferred or payment received. PIN or password followed by digits is blocked outright. SANASA and AMANA were added to the whitelist. Measured on the synthetic set: transaction loss 12 of 127 to 0, OTP leaks 0 of 10 and 0 of 12 adversarial texts in both versions (`experiments/results/e5/README.md`; the rule was tuned on the synthetic data and needs a re-check on real SMS).
+- **Stage 2 output:** the server no longer trusts the model's fields. Category must be one of the allowed values (else "Other"), `received_at`, sender and raw SMS come from the request, and the amount must appear in the SMS text.

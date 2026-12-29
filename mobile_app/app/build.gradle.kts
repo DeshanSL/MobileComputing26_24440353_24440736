@@ -42,6 +42,12 @@ android {
         }
     }
 
+    // The E2 trace is bundled in experiment builds only
+    sourceSets {
+        getByName("debug") { assets.srcDir("src/exp/assets") }
+        getByName("profile") { assets.srcDir("src/exp/assets") }
+    }
+
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17

@@ -128,6 +128,40 @@ export const TransactionInputSchema = z.object({
 
 export type TransactionInput = z.infer<typeof TransactionInputSchema>;
 
+// E5: the model's answer is untrusted input (a crafted SMS can try to steer it). Before anything is stored:
+//  - received_at, sender and raw_sms always come from the request, never from the model;
+//  - category must be one of the categories in the prompt (else "Other"); free text fields are length-capped;
+//  - amount must be sane (below 1e9) and "grounded": the amount (or original_amount) has to appear as a number in the SMS text,
+//    so a manipulated model cannot invent a transaction or a different amount.
+export const ALLOWED_CATEGORIES = ['Groceries', 'Dining', 'Transport', 'Utilities', 'Healthcare', 'Shopping', 'Entertainment', 'Education', 'Travel', 'Financial Services', 'Transfers', 'Credit Card Payment', 'Incoming', 'Other'];
+const MAX_AMOUNT = 1e9;
+
+function numbersIn(text: string): number[] {
+  return (text.match(/\d[\d,]*(?:\.\d+)?/g) ?? []).map((m) => parseFloat(m.replace(/,/g, ''))).filter((n) => !isNaN(n));
+}
+
+export function sanitizeTransaction(t: TransactionInput, sender: string, body: string, receivedAt: string): TransactionInput | null {
+  if (!(t.amount < MAX_AMOUNT)) return null;
+  const nums = numbersIn(body);
+  const grounded = (v: number | null | undefined) => v != null && nums.some((n) => Math.abs(n - v) < 0.01);
+  if (!grounded(t.amount) && !grounded(t.original_amount)) return null;
+  return {
+    ...t,
+    received_at: receivedAt,
+    sender,
+    raw_sms: body,
+    bank: t.bank.slice(0, 80),
+    currency: t.currency.slice(0, 8),
+    account_last4: t.account_last4 && /^\d{4}$/.test(t.account_last4) ? t.account_last4 : null,
+    merchant: t.merchant ? t.merchant.slice(0, 120) : t.merchant,
+    original_currency: t.original_currency ? t.original_currency.slice(0, 8) : t.original_currency,
+    category: t.category ? (ALLOWED_CATEGORIES.includes(t.category) ? t.category : 'Other') : t.category,
+  };
+}
+
+/** The LLM answer could not be used (strict mode). Retrying the request may succeed. */
+export class LlmUpstreamError extends Error {}
+
 /** Optional details about one LLM call, filled in for metrics only. */
 export interface LlmCallInfo {
   status?: number;
@@ -137,6 +171,7 @@ export interface LlmCallInfo {
   toolCalls?: number;
   badArgs?: number;   // tool calls whose arguments were not valid JSON (silently skipped)
   invalid?: number;   // tool calls that failed schema validation (silently skipped)
+  rejected?: number;  // tool calls refused by sanitizeTransaction (not grounded in the SMS, absurd amount)
   parsed?: number;    // transactions returned
   bodyIsJson?: boolean;
 }
@@ -160,6 +195,7 @@ export async function parseSms(
       tool_choice: 'auto',
     },
     {
+      timeout: config.llmTimeoutMs, // 0 = none (axios default)
       headers: {
         Authorization: `Bearer ${config.openrouter.apiKey}`,
         'HTTP-Referer': config.openrouter.siteUrl,
@@ -180,9 +216,13 @@ export async function parseSms(
     info.toolCalls = message?.tool_calls?.length ?? 0;
     info.parsed = 0;
   }
+  if (config.strictParse && (typeof response.data !== 'object' || response.data === null || !Array.isArray(response.data.choices))) {
+    throw new LlmUpstreamError('LLM returned a body that is not a chat completion');
+  }
   if (!message?.tool_calls?.length) return [];
 
   const transactions: TransactionInput[] = [];
+  let secRejected = 0;
 
   for (const toolCall of message.tool_calls) {
     if (toolCall.function?.name !== 'store_transaction') continue;
@@ -200,12 +240,21 @@ export async function parseSms(
 
     const parsed = TransactionInputSchema.safeParse(withContext);
     if (parsed.success) {
-      transactions.push(parsed.data);
+      const clean = sanitizeTransaction(parsed.data, sender, body, receivedAt);
+      if (clean) {
+        transactions.push(clean);
+      } else {
+        secRejected++;
+        if (info) info.rejected = (info.rejected ?? 0) + 1;
+      }
     } else if (info) {
       info.invalid = (info.invalid ?? 0) + 1;
     }
   }
 
   if (info) info.parsed = transactions.length;
+  if (config.strictParse && ((info?.badArgs ?? 0) > 0 || (info?.invalid ?? 0) > 0 || transactions.length + secRejected < message.tool_calls.length)) {
+    throw new LlmUpstreamError('LLM tool call was unusable (invalid JSON or failed validation)');
+  }
   return transactions;
 }

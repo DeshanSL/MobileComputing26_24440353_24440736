@@ -1,6 +1,7 @@
 import { Request, Response, NextFunction } from 'express';
 import { OAuth2Client } from 'google-auth-library';
 import { config } from '../config';
+import { safeEqual } from '../security';
 
 const oauthClient = new OAuth2Client(config.google.clientId);
 
@@ -14,8 +15,7 @@ export async function requireAuth(req: Request, res: Response, next: NextFunctio
   }
 
   // Accept static dev token if configured (useful for curl testing)
-  if (config.apiToken && token === config.apiToken) {
-    console.log('[auth] static API token accepted');
+  if (config.allowStaticToken && config.apiToken && safeEqual(token, config.apiToken)) {
     next();
     return;
   }
@@ -29,11 +29,10 @@ export async function requireAuth(req: Request, res: Response, next: NextFunctio
     const payload = ticket.getPayload();
     if (!payload) throw new Error('Empty payload');
     const email = payload.email ?? '';
-    console.log(`[auth] verified Google token for ${email}`);
     (req as Request & { user: { email: string } }).user = { email };
     next();
   } catch (err) {
-    console.error('[auth] token verification failed:', err);
+    console.error('[auth] token verification failed:', (err as Error).message);
     res.status(401).json({ error: 'Unauthorized' });
   }
 }
